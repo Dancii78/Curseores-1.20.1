@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "staff_of_power1"
+      },
+      "name": "default"
+    }
+  }
+}

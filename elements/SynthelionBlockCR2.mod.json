@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      },
+      {
+        "value": "CUSTOM:SynthelionIngot"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:SynthelionBlock"
+    },
+    "name": "synthelion_block_cr_2",
+    "namespace": "mod"
+  }
+}

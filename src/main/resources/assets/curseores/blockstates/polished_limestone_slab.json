@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/polished_limestone_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/polished_limestone_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/polished_limestone_slab_full"
+    }
+  }
+}

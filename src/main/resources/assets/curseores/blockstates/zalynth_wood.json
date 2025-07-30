@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "curseores:block/zalynth_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "curseores:block/zalynth_wood"
+    },
+    "axis=z": {
+      "model": "curseores:block/zalynth_wood",
+      "x": 90
+    }
+  }
+}

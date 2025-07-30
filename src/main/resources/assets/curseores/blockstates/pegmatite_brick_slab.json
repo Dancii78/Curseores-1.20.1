@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/pegmatite_brick_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/pegmatite_brick_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/pegmatite_brick_slab_full"
+    }
+  }
+}

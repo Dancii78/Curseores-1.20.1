@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/cerborion_block",
+    "up": "curseores:block/cerborion_block",
+    "north": "curseores:block/cerborion_block",
+    "east": "curseores:block/cerborion_block",
+    "south": "curseores:block/cerborion_block",
+    "west": "curseores:block/cerborion_block",
+    "particle": "curseores:block/cerborion_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "curseores:stellantis_block"
+    }
+  ],
+  "result": {
+    "item": "curseores:stellantis_alloy",
+    "count": 9
+  }
+}

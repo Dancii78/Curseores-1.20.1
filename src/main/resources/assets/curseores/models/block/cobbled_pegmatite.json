@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/cobbled_pegmatite",
+    "up": "curseores:block/cobbled_pegmatite",
+    "north": "curseores:block/cobbled_pegmatite",
+    "east": "curseores:block/cobbled_pegmatite",
+    "south": "curseores:block/cobbled_pegmatite",
+    "west": "curseores:block/cobbled_pegmatite",
+    "particle": "curseores:block/cobbled_pegmatite"
+  },
+  "render_type": "solid"
+}

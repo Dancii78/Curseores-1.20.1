@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "curseores:block/cindrake_pyrella",
+    "particle": "curseores:block/cindrake_pyrella"
+  },
+  "render_type": "cutout"
+}

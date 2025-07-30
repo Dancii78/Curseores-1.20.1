@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/eclipsium_ore",
+    "up": "curseores:block/eclipsium_ore",
+    "north": "curseores:block/eclipsium_ore",
+    "east": "curseores:block/eclipsium_ore",
+    "south": "curseores:block/eclipsium_ore",
+    "west": "curseores:block/eclipsium_ore",
+    "particle": "curseores:block/eclipsium_ore"
+  },
+  "render_type": "solid"
+}

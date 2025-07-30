@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "curseores:block/thermocline_block",
+    "bottom": "curseores:block/thermocline_block",
+    "top": "curseores:block/thermocline_block",
+    "side": "curseores:block/thermocline_block"
+  },
+  "render_type": "solid"
+}

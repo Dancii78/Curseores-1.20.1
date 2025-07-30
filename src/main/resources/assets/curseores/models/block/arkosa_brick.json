@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/arkosa_brick",
+    "up": "curseores:block/arkosa_brick",
+    "north": "curseores:block/arkosa_brick",
+    "east": "curseores:block/arkosa_brick",
+    "south": "curseores:block/arkosa_brick",
+    "west": "curseores:block/arkosa_brick",
+    "particle": "curseores:block/arkosa_brick"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "curseores:custom/kyanite_chunk",
+  "textures": {
+    "all": "curseores:block/kyanite_chunk",
+    "particle": "curseores:block/kyanite_chunk",
+    "0": "curseores:block/kyanite_chunk"
+  },
+  "render_type": "solid"
+}

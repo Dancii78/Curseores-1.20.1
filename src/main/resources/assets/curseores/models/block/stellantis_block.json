@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/stellantis_block",
+    "up": "curseores:block/stellantis_block",
+    "north": "curseores:block/stellantis_block",
+    "east": "curseores:block/stellantis_block",
+    "south": "curseores:block/stellantis_block",
+    "west": "curseores:block/stellantis_block",
+    "particle": "curseores:block/stellantis_block"
+  },
+  "render_type": "solid"
+}

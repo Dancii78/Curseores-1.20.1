@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "curseores:block/lirion_planks",
+    "bottom": "curseores:block/lirion_planks",
+    "top": "curseores:block/lirion_planks",
+    "side": "curseores:block/lirion_planks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "deep_lukewarm_ocean",
+    "lukewarm_ocean"
+  ],
+  "features": "curseores:pegmatite_iron_stone",
+  "step": "underground_ores"
+}

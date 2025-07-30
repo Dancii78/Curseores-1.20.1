@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "curseores:blocks/pegmatite_brick",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "curseores:pegmatite_brick"
+        }
+      ]
+    }
+  ]
+}

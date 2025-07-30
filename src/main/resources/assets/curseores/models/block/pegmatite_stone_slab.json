@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "curseores:block/pegmatite_stone",
+    "bottom": "curseores:block/pegmatite_stone",
+    "top": "curseores:block/pegmatite_stone",
+    "side": "curseores:block/pegmatite_stone"
+  },
+  "render_type": "solid"
+}

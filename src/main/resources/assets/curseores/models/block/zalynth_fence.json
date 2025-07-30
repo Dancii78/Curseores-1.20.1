@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_side",
+  "textures": {
+    "texture": "curseores:block/zalynth_plank",
+    "particle": "curseores:block/zalynth_plank"
+  },
+  "render_type": "solid"
+}

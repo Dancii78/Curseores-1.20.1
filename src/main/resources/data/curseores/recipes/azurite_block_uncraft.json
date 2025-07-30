@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "curseores:azurite_block"
+    }
+  ],
+  "result": {
+    "item": "curseores:azurite_ingot",
+    "count": 9
+  }
+}

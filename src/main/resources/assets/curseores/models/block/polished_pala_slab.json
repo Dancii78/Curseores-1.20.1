@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "curseores:block/polished_pala",
+    "bottom": "curseores:block/polished_pala",
+    "top": "curseores:block/polished_pala",
+    "side": "curseores:block/polished_pala"
+  },
+  "render_type": "solid"
+}

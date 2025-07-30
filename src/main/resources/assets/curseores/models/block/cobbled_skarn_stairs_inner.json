@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "curseores:block/cobbled_skarn",
+    "bottom": "curseores:block/cobbled_skarn",
+    "top": "curseores:block/cobbled_skarn",
+    "side": "curseores:block/cobbled_skarn"
+  },
+  "render_type": "solid"
+}

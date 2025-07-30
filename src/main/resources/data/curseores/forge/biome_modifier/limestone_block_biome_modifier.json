@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "curseores:limestone_block",
+  "step": "underground_ores"
+}

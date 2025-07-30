@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "curseores:lirion_wood"
+    }
+  ],
+  "result": {
+    "item": "curseores:lirion_planks",
+    "count": 4
+  }
+}

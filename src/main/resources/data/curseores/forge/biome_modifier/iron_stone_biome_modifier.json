@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "desert",
+  "features": "curseores:iron_stone",
+  "step": "underground_ores"
+}

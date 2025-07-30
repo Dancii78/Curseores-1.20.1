@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "curseores:dimmed_koroit_metal"
+    }
+  },
+  "result": {
+    "item": "curseores:dimmed_koroit_block",
+    "count": 1
+  }
+}

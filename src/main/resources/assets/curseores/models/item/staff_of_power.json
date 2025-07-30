@@ -1,0 +1,7 @@
+{
+  "parent": "curseores:custom/staff_of_power",
+  "textures": {
+    "0": "curseores:block/staff_of_power1",
+    "particle": "curseores:item/staff_of_power"
+  }
+}

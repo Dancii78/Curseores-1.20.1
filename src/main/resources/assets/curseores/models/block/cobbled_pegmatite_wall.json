@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "curseores:block/cobbled_pegmatite",
+    "particle": "curseores:block/cobbled_pegmatite"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "curseores:permafrost_block"
+  },
+  "result": "curseores:permafrost_slab"
+}

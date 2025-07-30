@@ -1,0 +1,12 @@
+{
+  "type": "curseores:structure_feature",
+  "config": {
+    "structure": "curseores:zalynth_tree",
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      -9,
+      -1,
+      -9
+    ]
+  }
+}

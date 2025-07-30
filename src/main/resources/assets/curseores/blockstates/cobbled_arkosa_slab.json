@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/cobbled_arkosa_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/cobbled_arkosa_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/cobbled_arkosa_slab_full"
+    }
+  }
+}

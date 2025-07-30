@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "curseores",
+  "version": "1.0alpha_test_fabric",
+  "name": "CurseOres",
+  "description": "Share your ideas on Discord! @dorii78",
+  "authors": [
+    "curseores"
+  ],
+  "contact": {
+    "homepage": "https://curseforge.com",
+    "sources": ""
+  },
+  "license": "Mozilla Public License 2.0",
+  "icon": "assets/curseores/icon.png",
+  "accessWidener": "curseores.accesswidener",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mcreator.curseores.CurseoresMod"
+    ],
+    "client": [
+      "net.mcreator.curseores.ClientInit"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric": "*",
+    "minecraft": "~1.20",
+    "java": ">=17"
+  },
+  "mixins": [
+    "curseores.mixins.json"
+  ]
+}

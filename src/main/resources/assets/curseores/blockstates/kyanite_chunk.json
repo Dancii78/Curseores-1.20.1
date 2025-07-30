@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "curseores:block/kyanite_chunk"
+    },
+    "facing=east": {
+      "model": "curseores:block/kyanite_chunk",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "curseores:block/kyanite_chunk",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "curseores:block/kyanite_chunk",
+      "y": 270
+    }
+  }
+}

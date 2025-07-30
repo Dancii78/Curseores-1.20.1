@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:netherite_axe",
+    "minecraft:diamond_axe",
+    "minecraft:iron_axe",
+    "curseores:kyanite_axe"
+  ]
+}

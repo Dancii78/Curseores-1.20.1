@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "curseores:lirion_planks"
+    }
+  ],
+  "result": {
+    "item": "curseores:lirion_button",
+    "count": 1
+  }
+}

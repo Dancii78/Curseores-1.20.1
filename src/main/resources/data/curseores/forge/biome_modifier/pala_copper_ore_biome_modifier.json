@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "features": "curseores:pala_copper_ore",
+  "step": "underground_ores"
+}

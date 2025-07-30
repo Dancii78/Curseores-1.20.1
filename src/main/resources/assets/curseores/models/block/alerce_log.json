@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/alerce_log_top",
+    "up": "curseores:block/alerce_log_top",
+    "north": "curseores:block/alerca_log",
+    "east": "curseores:block/alerca_log",
+    "south": "curseores:block/alerca_log",
+    "west": "curseores:block/alerca_log",
+    "particle": "curseores:block/alerce_log_top"
+  },
+  "render_type": "solid"
+}

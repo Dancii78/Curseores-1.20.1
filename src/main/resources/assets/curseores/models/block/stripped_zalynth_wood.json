@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "curseores:block/stripped_zalynt_log",
+    "particle": "curseores:block/stripped_zalynt_log"
+  },
+  "render_type": "solid"
+}

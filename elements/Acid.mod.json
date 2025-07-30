@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s underestimated the acid flows",
+    "itemDeathMessage": "%1$s drowned in the sulfur bucket. (LMAO how is that possible?!)",
+    "playerDeathMessage": "%1$s underestimated the acid flows"
+  }
+}

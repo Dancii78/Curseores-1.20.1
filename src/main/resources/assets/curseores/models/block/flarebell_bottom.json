@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "curseores:block/flarebell_bottom",
+    "particle": "curseores:block/flarebell_top"
+  },
+  "render_type": "cutout"
+}

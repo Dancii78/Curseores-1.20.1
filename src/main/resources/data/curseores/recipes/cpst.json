@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "curseores:cobbled_pegmatite"
+  },
+  "result": "curseores:cobbled_pegmatite_stairs"
+}

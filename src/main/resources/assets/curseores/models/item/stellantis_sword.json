@@ -1,0 +1,14 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "curseores:item/stellantis_sword"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "kinetivox_active": 1
+      },
+      "model": "curseores:item/stellantis_sword_animated"
+    }
+  ]
+}

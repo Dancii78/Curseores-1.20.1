@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "curseores:nether_star_dust"
+    },
+    {
+      "item": "curseores:nether_star_dust"
+    },
+    {
+      "item": "curseores:nether_star_dust"
+    },
+    {
+      "item": "curseores:nether_star_dust"
+    }
+  ],
+  "result": {
+    "item": "minecraft:nether_star",
+    "count": 1
+  }
+}

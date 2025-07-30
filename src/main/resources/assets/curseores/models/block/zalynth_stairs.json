@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "curseores:block/zalynth_plank",
+    "bottom": "curseores:block/zalynth_plank",
+    "top": "curseores:block/zalynth_plank",
+    "side": "curseores:block/zalynth_plank"
+  },
+  "render_type": "solid"
+}

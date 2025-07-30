@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/zalynth_roots_top",
+    "up": "curseores:block/zalynth_roots_top",
+    "north": "curseores:block/zalynth_roots_side",
+    "east": "curseores:block/zalynth_roots_side",
+    "south": "curseores:block/zalynth_roots_side",
+    "west": "curseores:block/zalynth_roots_side",
+    "particle": "curseores:block/zalynth_roots_top"
+  },
+  "render_type": "cutout_mipped"
+}

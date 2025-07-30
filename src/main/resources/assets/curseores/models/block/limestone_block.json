@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/limestone_block",
+    "up": "curseores:block/limestone_block",
+    "north": "curseores:block/limestone_block",
+    "east": "curseores:block/limestone_block",
+    "south": "curseores:block/limestone_block",
+    "west": "curseores:block/limestone_block",
+    "particle": "curseores:block/limestone_block"
+  },
+  "render_type": "solid"
+}

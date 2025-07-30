@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "curseores:block/permafrost_block",
+    "bottom": "curseores:block/permafrost_block",
+    "top": "curseores:block/permafrost_block",
+    "side": "curseores:block/permafrost_block"
+  },
+  "render_type": "solid"
+}

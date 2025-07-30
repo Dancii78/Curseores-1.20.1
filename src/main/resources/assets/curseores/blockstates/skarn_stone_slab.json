@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/skarn_stone_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/skarn_stone_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/skarn_stone_slab_full"
+    }
+  }
+}

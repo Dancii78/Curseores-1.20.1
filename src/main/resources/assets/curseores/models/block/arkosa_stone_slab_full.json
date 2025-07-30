@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "curseores:block/arkosa_stone",
+    "bottom": "curseores:block/arkosa_stone",
+    "top": "curseores:block/arkosa_stone",
+    "side": "curseores:block/arkosa_stone"
+  },
+  "render_type": "solid"
+}

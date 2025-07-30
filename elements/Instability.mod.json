@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Instability",
+    "icon": "instability_effect",
+    "color": {
+      "value": -3381505,
+      "falpha": 0.0
+    },
+    "onAddedSound": {
+      "value": ""
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": true,
+    "modifiers": [],
+    "onActiveTick": {
+      "name": "InstabilityOnEffectActiveTick"
+    },
+    "onExpired": {
+      "name": "InstabilityEffectExpires"
+    }
+  }
+}

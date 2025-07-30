@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Custom license"
+
+[[mods]]
+modId="curseores"
+version="2.0"
+displayName="CurseOres"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/curseores"
+logoFile="logo.png"
+credits="dorii78"
+authors="curseores"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.curseores]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

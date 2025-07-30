@@ -1,0 +1,127 @@
+{
+  "_fv": 79,
+  "_type": "structure",
+  "definition": {
+    "structure": "start_arkosa_islands",
+    "projection": "rigid",
+    "ignoredBlocks": [
+      {
+        "value": "Blocks.STRUCTURE_BLOCK"
+      }
+    ],
+    "spacing": 12,
+    "separation": 6,
+    "restrictionBiomes": [
+      {
+        "value": "warm_ocean"
+      }
+    ],
+    "terrainAdaptation": "beard_thin",
+    "generationStep": "RAW_GENERATION",
+    "surfaceDetectionType": "OCEAN_FLOOR",
+    "useStartHeight": false,
+    "startHeightProviderType": "UNIFORM",
+    "startHeightMin": 35,
+    "startHeightMax": 52,
+    "size": 1,
+    "maxDistanceFromCenter": 116,
+    "jigsawPools": [
+      {
+        "poolName": "arkosa_islands",
+        "fallbackPool": "",
+        "poolParts": [
+          {
+            "weight": 3,
+            "structure": "arkosa_small_islands_1",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 4,
+            "structure": "arkosa_medium_islands_1",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 4,
+            "structure": "arkosa_medium_islands_2",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "structure": "arkosa_medium_islands_4",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 4,
+            "structure": "arkosa_medium_islands_5",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 4,
+            "structure": "arkosa_medium_islands_6",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "structure": "arkosa_big_islands_1",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "structure": "arkosa_big_islands_2",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "structure": "arkosa_big_islands_3",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

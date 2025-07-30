@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "curseores:thermocline_block"
+  },
+  "result": "curseores:thermocline_stairs"
+}

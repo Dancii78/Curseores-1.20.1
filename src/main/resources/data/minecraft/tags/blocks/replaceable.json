@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "curseores:vintershade_extract",
+    "curseores:boosting_mixture",
+    "curseores:refined_boosting_mixture",
+    "curseores:solaris_extract",
+    "curseores:sulfuric_acid",
+    "curseores:caustisolv",
+    "curseores:solshade_essence",
+    "curseores:pyrella_extract",
+    "curseores:solpyra_essence",
+    "curseores:koroideum",
+    "curseores:mystical_water"
+  ]
+}

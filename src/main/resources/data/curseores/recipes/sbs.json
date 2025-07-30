@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "curseores:skarn_brick"
+  },
+  "result": "curseores:skarn_brick_slab"
+}

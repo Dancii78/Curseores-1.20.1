@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="curseores"
+version="1.1"
+displayName="CurseOres"
+displayURL="https://curseforge.com"
+logoFile="logo.png"
+credits="dorii78"
+authors="curseores"
+description="Share your ideas on Discord! @dorii78"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.curseores]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.65,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.curseores]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

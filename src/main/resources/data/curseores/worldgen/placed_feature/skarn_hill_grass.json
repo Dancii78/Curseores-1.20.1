@@ -1,0 +1,28 @@
+{
+  "feature": "curseores:skarn_hill_grass",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 100
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "curseores:skarn_overgrown_stone",
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  ]
+}

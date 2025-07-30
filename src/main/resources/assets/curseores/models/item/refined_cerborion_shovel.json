@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "curseores:item/refined_cerborion_shovel"
+  }
+}

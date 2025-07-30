@@ -1,0 +1,153 @@
+{
+  "_fv": 79,
+  "_type": "structure",
+  "definition": {
+    "structure": "start_pegmatite_islands",
+    "projection": "rigid",
+    "ignoredBlocks": [
+      {
+        "value": "Blocks.STRUCTURE_BLOCK"
+      }
+    ],
+    "spacing": 12,
+    "separation": 6,
+    "restrictionBiomes": [
+      {
+        "value": "deep_lukewarm_ocean"
+      },
+      {
+        "value": "lukewarm_ocean"
+      }
+    ],
+    "terrainAdaptation": "beard_thin",
+    "generationStep": "RAW_GENERATION",
+    "surfaceDetectionType": "OCEAN_FLOOR",
+    "useStartHeight": false,
+    "startHeightProviderType": "UNIFORM",
+    "startHeightMin": 35,
+    "startHeightMax": 52,
+    "size": 1,
+    "maxDistanceFromCenter": 115,
+    "jigsawPools": [
+      {
+        "poolName": "pegmatite_islands",
+        "fallbackPool": "",
+        "poolParts": [
+          {
+            "weight": 2,
+            "structure": "pegmatite_big_islands_1",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_big_islands_2",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_big_islands_3",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_medium_islands_1",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_medium_islands_2",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_medium_islands_4",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_medium_islands_5",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "structure": "pegmatite_medium_islands_6",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              },
+              {
+                "value": "CUSTOM:SkarnStoneSlab"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "structure": "pegmatite_small_islands_1",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "structure": "pegmatite_small_islands_2",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "structure": "pegmatite_small_islands_3",
+            "projection": "rigid",
+            "ignoredBlocks": [
+              {
+                "value": "Blocks.STRUCTURE_BLOCK"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

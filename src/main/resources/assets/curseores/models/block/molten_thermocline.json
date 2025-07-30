@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/molten_thermocline",
+    "up": "curseores:block/molten_thermocline",
+    "north": "curseores:block/molten_thermocline",
+    "east": "curseores:block/molten_thermocline",
+    "south": "curseores:block/molten_thermocline",
+    "west": "curseores:block/molten_thermocline",
+    "particle": "curseores:block/molten_thermocline"
+  },
+  "render_type": "solid"
+}

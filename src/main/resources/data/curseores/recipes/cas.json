@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "curseores:cobbled_arkosa"
+  },
+  "result": "curseores:cobbled_arkosa_slab"
+}

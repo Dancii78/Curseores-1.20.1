@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "curseores:raw_thermocline_azurite"
+  },
+  "result": "curseores:azurite_ingot"
+}

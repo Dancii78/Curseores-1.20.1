@@ -1,0 +1,49 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:NetherStarDust"
+      },
+      {
+        "value": "CUSTOM:NetherStarDust"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:NetherStarDust"
+      },
+      {
+        "value": "CUSTOM:NetherStarDust"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "Items.NETHER_STAR"
+    },
+    "name": "nether_star_craft",
+    "namespace": "mod"
+  }
+}

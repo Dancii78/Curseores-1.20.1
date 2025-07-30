@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/polished_thermocline_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/polished_thermocline_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/polished_thermocline_slab_full"
+    }
+  }
+}

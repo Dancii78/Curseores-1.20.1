@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "curseores:cobbled_skarn_slab",
+    "curseores:permafrost_slab",
+    "curseores:polished_pala_slab",
+    "curseores:cobbled_pegmatite_slab",
+    "curseores:thermocline_slab",
+    "curseores:polished_limestone_slab",
+    "curseores:skarn_brick_slab",
+    "curseores:pala_slab",
+    "curseores:polished_permafrost_slab",
+    "curseores:arkosa_stone_slab",
+    "curseores:cobbled_arkosa_slab",
+    "curseores:arkosa_brick_slab",
+    "curseores:pegmatite_stone_slab",
+    "curseores:lirion_slab",
+    "curseores:skarn_stone_slab",
+    "curseores:limestone_slab",
+    "curseores:polished_thermocline_slab",
+    "curseores:pegmatite_brick_slab",
+    "curseores:alerce_slab",
+    "curseores:zalynth_slab"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/pala_block",
+    "up": "curseores:block/pala_block",
+    "north": "curseores:block/pala_block",
+    "east": "curseores:block/pala_block",
+    "south": "curseores:block/pala_block",
+    "west": "curseores:block/pala_block",
+    "particle": "curseores:block/pala_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/skarn_stone",
+    "up": "curseores:block/skarn_stone",
+    "north": "curseores:block/skarn_stone",
+    "east": "curseores:block/skarn_stone",
+    "south": "curseores:block/skarn_stone",
+    "west": "curseores:block/skarn_stone",
+    "particle": "curseores:block/skarn_stone"
+  },
+  "render_type": "solid"
+}

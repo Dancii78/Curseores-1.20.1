@@ -1,0 +1,9 @@
+{
+  "parent": "curseores:custom/engineering_worktable",
+  "textures": {
+    "all": "curseores:block/engineering_table",
+    "particle": "minecraft:block/copper_block",
+    "0": "curseores:block/engineering_table"
+  },
+  "render_type": "solid"
+}

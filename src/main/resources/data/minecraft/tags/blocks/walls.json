@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "curseores:arkosa_brick_wall",
+    "curseores:arkosa_stone_wall",
+    "curseores:pegmatite_stone_wall",
+    "curseores:cobbled_arkosa_wall",
+    "curseores:polished_thermocline_wall",
+    "curseores:limestone_wall",
+    "curseores:pegmatite_brick_wall",
+    "curseores:cobbled_skarn_wall",
+    "curseores:skarn_stone_wall",
+    "curseores:cobbled_pegmatite_wall",
+    "curseores:polished_pala_wall",
+    "curseores:skarn_brick_wall",
+    "curseores:thermocline_wall",
+    "curseores:polished_limestone_wall",
+    "curseores:polished_permafrost_wall",
+    "curseores:pala_wall",
+    "curseores:permafrost_wall"
+  ]
+}

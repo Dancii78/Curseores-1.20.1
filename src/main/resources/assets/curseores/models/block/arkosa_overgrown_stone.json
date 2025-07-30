@@ -1,0 +1,11 @@
+{
+  "parent": "block/grass_block",
+  "textures": {
+    "bottom": "curseores:block/arkosa_stone",
+    "top": "curseores:block/arkosa_grass_top",
+    "side": "curseores:block/arkosa_stone",
+    "overlay": "curseores:block/arkosa_grass_side_overlay",
+    "particle": "curseores:block/arkosa_stone"
+  },
+  "render_type": "cutout_mipped"
+}

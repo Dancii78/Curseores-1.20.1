@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "curseores:block/arkosa_brick",
+    "bottom": "curseores:block/arkosa_brick",
+    "top": "curseores:block/arkosa_brick",
+    "side": "curseores:block/arkosa_brick"
+  },
+  "render_type": "solid"
+}

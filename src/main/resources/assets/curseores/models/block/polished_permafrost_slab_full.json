@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "curseores:block/polished_permafrost",
+    "bottom": "curseores:block/polished_permafrost",
+    "top": "curseores:block/polished_permafrost",
+    "side": "curseores:block/polished_permafrost"
+  },
+  "render_type": "solid"
+}

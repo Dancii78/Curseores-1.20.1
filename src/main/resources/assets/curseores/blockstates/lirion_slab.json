@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/lirion_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/lirion_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/lirion_slab_full"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "curseores:zalynth_wood"
+    }
+  ],
+  "result": {
+    "item": "curseores:zalynth_planks",
+    "count": 4
+  }
+}

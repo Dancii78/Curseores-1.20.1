@@ -1,0 +1,14 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "curseores:item/koroit_shovel"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "broken": 1
+      },
+      "model": "curseores:item/dimmed_koroit_shovel"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "curseores:block/cobbled_pegmatite",
+    "bottom": "curseores:block/cobbled_pegmatite",
+    "top": "curseores:block/cobbled_pegmatite",
+    "side": "curseores:block/cobbled_pegmatite"
+  },
+  "render_type": "solid"
+}

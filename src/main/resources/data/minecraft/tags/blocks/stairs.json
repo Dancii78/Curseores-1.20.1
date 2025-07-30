@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "curseores:thermocline_stairs",
+    "curseores:pegmatite_stone_stairs",
+    "curseores:lirion_stairs",
+    "curseores:cobbled_arkosa_stairs",
+    "curseores:cobbled_pegmatite_stairs",
+    "curseores:skarn_stone_stairs",
+    "curseores:polished_permafrost_stairs",
+    "curseores:arkosa_stone_stairs",
+    "curseores:polished_limestone_stairs",
+    "curseores:pegmatite_brick_stairs",
+    "curseores:cobbled_skarn_stairs",
+    "curseores:pala_stairs",
+    "curseores:permafrost_stairs",
+    "curseores:alerce_stairs",
+    "curseores:skarn_brick_stairs",
+    "curseores:arkosa_brick_stairs",
+    "curseores:limestone_stairs",
+    "curseores:zalynth_stairs",
+    "curseores:polished_thermocline_stairs",
+    "curseores:polished_pala_stairs"
+  ]
+}

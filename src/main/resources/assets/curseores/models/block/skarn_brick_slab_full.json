@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "curseores:block/skarn_brick",
+    "bottom": "curseores:block/skarn_brick",
+    "top": "curseores:block/skarn_brick",
+    "side": "curseores:block/skarn_brick"
+  },
+  "render_type": "solid"
+}

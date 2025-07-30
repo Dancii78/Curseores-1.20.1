@@ -1,0 +1,9 @@
+{
+  "parent": "curseores:custom/cursed_table_full",
+  "textures": {
+    "all": "curseores:block/cursed_table_texture",
+    "particle": "minecraft:block/red_wool",
+    "0": "curseores:block/cursed_table_texture"
+  },
+  "render_type": "solid"
+}

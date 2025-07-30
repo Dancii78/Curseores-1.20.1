@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "curseores:block/alerce_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "curseores:block/alerce_log"
+    },
+    "axis=z": {
+      "model": "curseores:block/alerce_log",
+      "x": 90
+    }
+  }
+}

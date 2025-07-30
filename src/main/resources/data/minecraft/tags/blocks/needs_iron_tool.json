@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "curseores:thermocline_azurit_ore",
+    "curseores:crystallized_stone_emerald",
+    "curseores:azurite_block",
+    "curseores:pala_block",
+    "curseores:pala_redstone_ore",
+    "curseores:crystallized_deepslate",
+    "curseores:permafrost_block",
+    "curseores:thermocline_block",
+    "curseores:molten_thermocline",
+    "curseores:pala_emerald_ore",
+    "curseores:permafrost_azurite_ore",
+    "curseores:kyanite_block",
+    "curseores:kyanite_ore",
+    "curseores:pala_diamond_ore"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "curseores:block/polished_limestone",
+    "bottom": "curseores:block/polished_limestone",
+    "top": "curseores:block/polished_limestone",
+    "side": "curseores:block/polished_limestone"
+  },
+  "render_type": "solid"
+}

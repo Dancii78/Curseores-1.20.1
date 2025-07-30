@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_post",
+  "textures": {
+    "wall": "curseores:block/cobbled_skarn",
+    "particle": "curseores:block/cobbled_skarn"
+  },
+  "render_type": "solid"
+}

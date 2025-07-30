@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "curseores:cobbled_skarn"
+  },
+  "result": "curseores:cobbled_skarn_wall"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "curseores:block/solar_vernix",
+    "particle": "curseores:block/solar_vernix"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/azurite_block",
+    "up": "curseores:block/azurite_block",
+    "north": "curseores:block/azurite_block",
+    "east": "curseores:block/azurite_block",
+    "south": "curseores:block/azurite_block",
+    "west": "curseores:block/azurite_block",
+    "particle": "curseores:block/azurite_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "curseores:block/thermocline_block",
+    "particle": "curseores:block/thermocline_block"
+  },
+  "render_type": "solid"
+}

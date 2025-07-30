@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/synthelion_block",
+    "up": "curseores:block/synthelion_block",
+    "north": "curseores:block/synthelion_block",
+    "east": "curseores:block/synthelion_block",
+    "south": "curseores:block/synthelion_block",
+    "west": "curseores:block/synthelion_block",
+    "particle": "curseores:block/synthelion_block"
+  },
+  "render_type": "solid"
+}

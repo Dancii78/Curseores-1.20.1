@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "curseores:block/alerca_palnk",
+    "bottom": "curseores:block/alerca_palnk",
+    "top": "curseores:block/alerca_palnk",
+    "side": "curseores:block/alerca_palnk"
+  },
+  "render_type": "solid"
+}

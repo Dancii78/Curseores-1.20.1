@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "curseores:tenorite_stone",
+  "step": "underground_ores"
+}

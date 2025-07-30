@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "curseores:pile_of_iron"
+    }
+  },
+  "result": {
+    "item": "minecraft:iron_nugget",
+    "count": 1
+  }
+}

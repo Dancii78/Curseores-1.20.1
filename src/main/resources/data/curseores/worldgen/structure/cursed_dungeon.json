@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "curseores:cursed_dungeon",
+  "size": 5,
+  "max_distance_from_center": 116,
+  "spawn_overrides": {},
+  "step": "underground_structures",
+  "terrain_adaptation": "bury",
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": -40
+    },
+    "max_inclusive": {
+      "absolute": 30
+    }
+  },
+  "biomes": "#minecraft:is_overworld",
+  "use_expansion_hack": false
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "curseores:block/polished_permafrost",
+    "particle": "curseores:block/polished_permafrost"
+  },
+  "render_type": "solid"
+}

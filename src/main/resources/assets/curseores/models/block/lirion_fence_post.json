@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_post",
+  "textures": {
+    "texture": "curseores:block/lirion_planks",
+    "particle": "curseores:block/lirion_planks"
+  },
+  "render_type": "solid"
+}

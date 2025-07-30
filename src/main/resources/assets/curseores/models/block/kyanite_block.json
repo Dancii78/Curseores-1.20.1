@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/kyanite_block",
+    "up": "curseores:block/kyanite_block",
+    "north": "curseores:block/kyanite_block",
+    "east": "curseores:block/kyanite_block",
+    "south": "curseores:block/kyanite_block",
+    "west": "curseores:block/kyanite_block",
+    "particle": "curseores:block/kyanite_block"
+  },
+  "render_type": "solid"
+}

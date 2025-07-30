@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0,
+  "cookingtime": 65,
+  "ingredient": {
+    "item": "curseores:iron_stone"
+  },
+  "result": "curseores:pile_of_iron"
+}

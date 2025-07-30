@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "curseores:block/flarebell"
+    },
+    "half=lower": {
+      "model": "curseores:block/flarebell_bottom"
+    }
+  }
+}

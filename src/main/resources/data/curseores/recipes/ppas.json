@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "curseores:polished_pala"
+  },
+  "result": "curseores:polished_pala_slab"
+}

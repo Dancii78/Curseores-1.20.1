@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "curseores:polished_limestone"
+  },
+  "result": "curseores:polished_limestone_stairs"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/permafrost_block",
+    "up": "curseores:block/permafrost_block",
+    "north": "curseores:block/permafrost_block",
+    "east": "curseores:block/permafrost_block",
+    "south": "curseores:block/permafrost_block",
+    "west": "curseores:block/permafrost_block",
+    "particle": "curseores:block/permafrost_block"
+  },
+  "render_type": "solid"
+}

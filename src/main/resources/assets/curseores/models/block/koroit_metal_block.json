@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/koroit_metal_block",
+    "up": "curseores:block/koroit_metal_block",
+    "north": "curseores:block/koroit_metal_block",
+    "east": "curseores:block/koroit_metal_block",
+    "south": "curseores:block/koroit_metal_block",
+    "west": "curseores:block/koroit_metal_block",
+    "particle": "curseores:block/koroit_metal_block"
+  },
+  "render_type": "solid"
+}

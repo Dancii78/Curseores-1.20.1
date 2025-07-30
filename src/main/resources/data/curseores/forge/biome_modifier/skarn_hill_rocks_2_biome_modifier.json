@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cold_ocean",
+    "deep_cold_ocean"
+  ],
+  "features": "curseores:skarn_hill_rocks_2",
+  "step": "vegetal_decoration"
+}

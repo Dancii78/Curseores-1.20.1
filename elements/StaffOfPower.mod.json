@@ -1,0 +1,33 @@
+{
+  "_fv": 79,
+  "_type": "tool",
+  "definition": {
+    "toolType": "MultiTool",
+    "renderType": 1,
+    "blockingRenderType": 0,
+    "texture": "staff_of_power",
+    "customModelName": "staff_of_power:default",
+    "blockingModelName": "Normal blocking",
+    "name": "Staff Of Power",
+    "specialInformation": {
+      "fixedValue": [
+        "Creative-Only"
+      ]
+    },
+    "creativeTabs": [],
+    "efficiency": 100000.0,
+    "attackSpeed": 4.0,
+    "enchantability": 120,
+    "damageVsEntity": 118.0,
+    "usageCount": 56000,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

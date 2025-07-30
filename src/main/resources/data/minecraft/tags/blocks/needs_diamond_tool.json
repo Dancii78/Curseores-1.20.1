@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "curseores:tenorite_stone",
+    "curseores:scorchite_ore",
+    "curseores:dimmed_koroit_block",
+    "curseores:koroit_metal_block",
+    "curseores:ancient_block",
+    "curseores:koroit_ore",
+    "curseores:cerborion_ore",
+    "curseores:eclipsium_block"
+  ]
+}

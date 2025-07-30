@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "curseores:block/alerce_pressure_plate"
+    },
+    "powered=true": {
+      "model": "curseores:block/alerce_pressure_plate_down"
+    }
+  }
+}

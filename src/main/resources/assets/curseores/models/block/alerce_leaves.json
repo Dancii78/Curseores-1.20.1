@@ -1,0 +1,7 @@
+{
+  "parent": "block/leaves",
+  "textures": {
+    "all": "curseores:block/alerce_leaves",
+    "particle": "curseores:block/alerce_leaves"
+  }
+}

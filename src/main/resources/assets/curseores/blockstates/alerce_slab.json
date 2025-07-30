@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/alerce_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/alerce_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/alerce_slab_full"
+    }
+  }
+}

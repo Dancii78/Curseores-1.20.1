@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/polished_pala_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/polished_pala_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/polished_pala_slab_full"
+    }
+  }
+}

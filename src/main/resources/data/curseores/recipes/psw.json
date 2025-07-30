@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "curseores:pegmatite_stone"
+  },
+  "result": "curseores:pegmatite_stone_wall"
+}

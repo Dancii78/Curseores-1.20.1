@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "curseores:limestone_block"
+  },
+  "result": "curseores:limestone_slab"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/sulfurnew",
+    "up": "curseores:block/sulfurnew",
+    "north": "curseores:block/sulfurnew",
+    "east": "curseores:block/sulfurnew",
+    "south": "curseores:block/sulfurnew",
+    "west": "curseores:block/sulfurnew",
+    "particle": "curseores:block/sulfurnew"
+  },
+  "render_type": "solid"
+}

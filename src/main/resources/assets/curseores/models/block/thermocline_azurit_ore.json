@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/thermocline_azurite",
+    "up": "curseores:block/thermocline_azurite",
+    "north": "curseores:block/thermocline_azurite",
+    "east": "curseores:block/thermocline_azurite",
+    "south": "curseores:block/thermocline_azurite",
+    "west": "curseores:block/thermocline_azurite",
+    "particle": "curseores:block/thermocline_azurite"
+  },
+  "render_type": "solid"
+}

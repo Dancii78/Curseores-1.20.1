@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/stripped_zalynth_log_middle",
+    "up": "curseores:block/stripped_zalynth_log_middle",
+    "north": "curseores:block/stripped_zalynt_log",
+    "east": "curseores:block/stripped_zalynt_log",
+    "south": "curseores:block/stripped_zalynt_log",
+    "west": "curseores:block/stripped_zalynt_log",
+    "particle": "curseores:block/stripped_zalynth_log_middle"
+  },
+  "render_type": "solid"
+}

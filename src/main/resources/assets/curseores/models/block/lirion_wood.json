@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "curseores:block/lirion_log_side",
+    "particle": "curseores:block/lirion_log_side"
+  },
+  "render_type": "solid"
+}

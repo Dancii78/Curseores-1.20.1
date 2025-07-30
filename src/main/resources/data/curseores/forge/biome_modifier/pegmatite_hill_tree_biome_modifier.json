@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "lukewarm_ocean",
+    "deep_lukewarm_ocean"
+  ],
+  "features": "curseores:pegmatite_hill_tree",
+  "step": "vegetal_decoration"
+}

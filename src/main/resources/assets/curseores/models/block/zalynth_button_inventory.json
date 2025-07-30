@@ -1,0 +1,8 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "particle": "curseores:block/zalynth_plank",
+    "texture": "curseores:block/zalynth_plank"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "curseores:dimmed_koroit_block"
+    }
+  ],
+  "result": {
+    "item": "curseores:dimmed_koroit_metal",
+    "count": 9
+  }
+}

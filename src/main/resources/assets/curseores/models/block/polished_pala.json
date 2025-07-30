@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/polished_pala",
+    "up": "curseores:block/polished_pala",
+    "north": "curseores:block/polished_pala",
+    "east": "curseores:block/polished_pala",
+    "south": "curseores:block/polished_pala",
+    "west": "curseores:block/polished_pala",
+    "particle": "curseores:block/polished_pala"
+  },
+  "render_type": "solid"
+}

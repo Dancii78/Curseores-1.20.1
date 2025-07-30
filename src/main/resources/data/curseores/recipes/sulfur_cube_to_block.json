@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "curseores:sulfur_cube"
+    },
+    {
+      "item": "minecraft:magma_block"
+    },
+    {
+      "item": "minecraft:magma_block"
+    },
+    {
+      "item": "curseores:sulfur_cube"
+    }
+  ],
+  "result": {
+    "item": "curseores:sulfur_block",
+    "count": 1
+  }
+}

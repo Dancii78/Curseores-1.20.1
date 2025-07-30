@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/crystallizedstonediamond",
+    "up": "curseores:block/crystallizedstonediamond",
+    "north": "curseores:block/crystallizedstonediamond",
+    "east": "curseores:block/crystallizedstonediamond",
+    "south": "curseores:block/crystallizedstonediamond",
+    "west": "curseores:block/crystallizedstonediamond",
+    "particle": "curseores:block/crystallizedstonediamond"
+  },
+  "render_type": "solid"
+}

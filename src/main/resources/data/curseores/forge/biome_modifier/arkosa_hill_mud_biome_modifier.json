@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "warm_ocean",
+  "features": "curseores:arkosa_hill_mud",
+  "step": "vegetal_decoration"
+}

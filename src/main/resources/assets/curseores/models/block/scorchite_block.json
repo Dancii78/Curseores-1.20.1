@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "curseores:block/scorchite_block",
+    "up": "curseores:block/scorchite_block",
+    "north": "curseores:block/scorchite_block",
+    "east": "curseores:block/scorchite_block",
+    "south": "curseores:block/scorchite_block",
+    "west": "curseores:block/scorchite_block",
+    "particle": "curseores:block/scorchite_block"
+  },
+  "render_type": "solid"
+}

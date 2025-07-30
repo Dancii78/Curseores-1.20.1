@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "ddd"
+  ],
+  "key": {
+    "a": {
+      "item": "curseores:kyanite_chunk"
+    },
+    "b": {
+      "item": "minecraft:red_wool"
+    },
+    "c": {
+      "item": "curseores:mystflare_dust"
+    },
+    "d": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "item": "curseores:cursed_table",
+    "count": 1
+  }
+}

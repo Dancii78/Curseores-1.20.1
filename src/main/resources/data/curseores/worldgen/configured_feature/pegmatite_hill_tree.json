@@ -1,0 +1,12 @@
+{
+  "type": "curseores:structure_feature",
+  "config": {
+    "structure": "curseores:lirion_tree",
+    "ignored_blocks": "minecraft:structure_block",
+    "offset": [
+      -4,
+      -1,
+      -4
+    ]
+  }
+}
