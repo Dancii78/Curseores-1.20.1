@@ -45,7 +45,7 @@
     },
     "resistance": 100.0,
     "luminance": 5,
-    "lightOpacity": 13,
+    "lightOpacity": 0,
     "emissiveRendering": false,
     "tickRate": 0,
     "ignitedByLava": false,

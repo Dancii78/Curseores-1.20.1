@@ -38,7 +38,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:stableeclipsium",
+          "name": "curseores:stable_eclipsium",
           "weight": 5,
           "functions": [
             {

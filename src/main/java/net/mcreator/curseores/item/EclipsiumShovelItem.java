@@ -32,7 +32,7 @@ public class EclipsiumShovelItem extends ShovelItem {
 			}
 
 			public Ingredient getRepairIngredient() {
-				return Ingredient.of(new ItemStack(CurseoresModItems.STABLEECLIPSIUM.get()));
+				return Ingredient.of(new ItemStack(CurseoresModItems.STABLE_ECLIPSIUM.get()));
 			}
 		}, 1, -3f, new Item.Properties());
 	}

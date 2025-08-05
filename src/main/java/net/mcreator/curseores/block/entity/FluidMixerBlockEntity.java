@@ -6,6 +6,8 @@ import net.minecraftforge.fluids.capability.templates.FluidTank;
 import net.minecraftforge.common.util.LazyOptional;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.common.capabilities.Capability;
+import net.minecraftforge.fluids.capability.IFluidHandler;
+import net.minecraftforge.fluids.FluidStack;
 
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.entity.RandomizableContainerBlockEntity;
@@ -21,138 +23,310 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.SimpleContainer;
 
 import net.mcreator.curseores.world.inventory.FluidMixerGUIMenu;
 import net.mcreator.curseores.init.CurseoresModBlockEntities;
+import net.mcreator.curseores.init.CurseoresModRecipes;
+import net.mcreator.curseores.recipe.FluidMixerRecipe;
 
 import javax.annotation.Nullable;
-
 import java.util.stream.IntStream;
+import java.util.Optional;
 
 import io.netty.buffer.Unpooled;
 
 public class FluidMixerBlockEntity extends RandomizableContainerBlockEntity implements WorldlyContainer {
-	private NonNullList<ItemStack> stacks = NonNullList.<ItemStack>withSize(5, ItemStack.EMPTY);
-	private final LazyOptional<? extends IItemHandler>[] handlers = SidedInvWrapper.create(this, Direction.values());
 
-	public FluidMixerBlockEntity(BlockPos position, BlockState state) {
-		super(CurseoresModBlockEntities.FLUID_MIXER.get(), position, state);
-	}
+    private NonNullList<ItemStack> stacks = NonNullList.withSize(5, ItemStack.EMPTY);
+    private final LazyOptional<? extends IItemHandler>[] handlers = SidedInvWrapper.create(this, Direction.values());
 
-	@Override
-	public void load(CompoundTag compound) {
-		super.load(compound);
-		if (!this.tryLoadLootTable(compound))
-			this.stacks = NonNullList.withSize(this.getContainerSize(), ItemStack.EMPTY);
-		ContainerHelper.loadAllItems(compound, this.stacks);
-		if (compound.get("fluidTank") instanceof CompoundTag compoundTag)
-			fluidTank.readFromNBT(compoundTag);
-	}
+    // --- Három külön fluid tank ---
+    public final FluidTank tankA = new FluidTank(6000) {
+        @Override
+        protected void onContentsChanged() {
+            setChanged();
+            if (level != null)
+                level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 2);
+        }
+    };
 
-	@Override
-	public void saveAdditional(CompoundTag compound) {
-		super.saveAdditional(compound);
-		if (!this.trySaveLootTable(compound)) {
-			ContainerHelper.saveAllItems(compound, this.stacks);
-		}
-		compound.put("fluidTank", fluidTank.writeToNBT(new CompoundTag()));
-	}
+    public final FluidTank tankB = new FluidTank(6000) {
+        @Override
+        protected void onContentsChanged() {
+            setChanged();
+            if (level != null)
+                level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 2);
+        }
+    };
 
-	@Override
-	public ClientboundBlockEntityDataPacket getUpdatePacket() {
-		return ClientboundBlockEntityDataPacket.create(this);
-	}
+    public final FluidTank tankC = new FluidTank(8000) {
+        @Override
+        protected void onContentsChanged() {
+            setChanged();
+            if (level != null)
+                level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 2);
+        }
+    };
 
-	@Override
-	public CompoundTag getUpdateTag() {
-		return this.saveWithFullMetadata();
-	}
+    public FluidMixerBlockEntity(BlockPos position, BlockState state) {
+        super(CurseoresModBlockEntities.FLUID_MIXER.get(), position, state);
+    }
 
-	@Override
-	public int getContainerSize() {
-		return stacks.size();
-	}
+    // --- Getterek ---
+    public FluidTank getTankA() { return tankA; }
+    public FluidTank getTankB() { return tankB; }
+    public FluidTank getTankC() { return tankC; }
 
-	@Override
-	public boolean isEmpty() {
-		for (ItemStack itemstack : this.stacks)
-			if (!itemstack.isEmpty())
-				return false;
-		return true;
-	}
+    @Override
+    public void load(CompoundTag compound) {
+        super.load(compound);
+        if (!this.tryLoadLootTable(compound))
+            this.stacks = NonNullList.withSize(this.getContainerSize(), ItemStack.EMPTY);
+        ContainerHelper.loadAllItems(compound, this.stacks);
 
-	@Override
-	public Component getDefaultName() {
-		return Component.literal("fluid_mixer");
-	}
+        if (compound.contains("tankA")) tankA.readFromNBT(compound.getCompound("tankA"));
+        if (compound.contains("tankB")) tankB.readFromNBT(compound.getCompound("tankB"));
+        if (compound.contains("tankC")) tankC.readFromNBT(compound.getCompound("tankC"));
+    }
 
-	@Override
-	public int getMaxStackSize() {
-		return 64;
-	}
+    @Override
+    public void saveAdditional(CompoundTag compound) {
+        super.saveAdditional(compound);
+        if (!this.trySaveLootTable(compound)) {
+            ContainerHelper.saveAllItems(compound, this.stacks);
+        }
+        compound.put("tankA", tankA.writeToNBT(new CompoundTag()));
+        compound.put("tankB", tankB.writeToNBT(new CompoundTag()));
+        compound.put("tankC", tankC.writeToNBT(new CompoundTag()));
+    }
 
-	@Override
-	public AbstractContainerMenu createMenu(int id, Inventory inventory) {
-		return new FluidMixerGUIMenu(id, inventory, new FriendlyByteBuf(Unpooled.buffer()).writeBlockPos(this.worldPosition));
-	}
+    @Override
+    public ClientboundBlockEntityDataPacket getUpdatePacket() {
+        return ClientboundBlockEntityDataPacket.create(this);
+    }
 
-	@Override
-	public Component getDisplayName() {
-		return Component.literal("Fluid Mixer");
-	}
+    @Override
+    public CompoundTag getUpdateTag() {
+        return this.saveWithFullMetadata();
+    }
 
-	@Override
-	protected NonNullList<ItemStack> getItems() {
-		return this.stacks;
-	}
+    @Override
+    public int getContainerSize() {
+        return stacks.size();
+    }
 
-	@Override
-	protected void setItems(NonNullList<ItemStack> stacks) {
-		this.stacks = stacks;
-	}
+    @Override
+    public boolean isEmpty() {
+        for (ItemStack itemstack : this.stacks)
+            if (!itemstack.isEmpty())
+                return false;
+        return true;
+    }
 
-	@Override
-	public boolean canPlaceItem(int index, ItemStack stack) {
-		return true;
-	}
+    @Override
+    public Component getDefaultName() {
+        return Component.literal("fluid_mixer");
+    }
 
-	@Override
-	public int[] getSlotsForFace(Direction side) {
-		return IntStream.range(0, this.getContainerSize()).toArray();
-	}
+    @Override
+    public int getMaxStackSize() {
+        return 64;
+    }
 
-	@Override
-	public boolean canPlaceItemThroughFace(int index, ItemStack itemstack, @Nullable Direction direction) {
-		return this.canPlaceItem(index, itemstack);
-	}
+    @Override
+    public AbstractContainerMenu createMenu(int id, Inventory inventory) {
+        return new FluidMixerGUIMenu(id, inventory, new FriendlyByteBuf(Unpooled.buffer()).writeBlockPos(this.worldPosition));
+    }
 
-	@Override
-	public boolean canTakeItemThroughFace(int index, ItemStack itemstack, Direction direction) {
-		return true;
-	}
+    @Override
+    public Component getDisplayName() {
+        return Component.literal("Fluid Mixer");
+    }
 
-	private final FluidTank fluidTank = new FluidTank(8000) {
-		@Override
-		protected void onContentsChanged() {
-			super.onContentsChanged();
-			setChanged();
-			level.sendBlockUpdated(worldPosition, level.getBlockState(worldPosition), level.getBlockState(worldPosition), 2);
-		}
-	};
+    @Override
+    protected NonNullList<ItemStack> getItems() {
+        return this.stacks;
+    }
 
-	@Override
-	public <T> LazyOptional<T> getCapability(Capability<T> capability, @Nullable Direction facing) {
-		if (!this.remove && facing != null && capability == ForgeCapabilities.ITEM_HANDLER)
-			return handlers[facing.ordinal()].cast();
-		if (!this.remove && capability == ForgeCapabilities.FLUID_HANDLER)
-			return LazyOptional.of(() -> fluidTank).cast();
-		return super.getCapability(capability, facing);
-	}
+    @Override
+    protected void setItems(NonNullList<ItemStack> stacks) {
+        this.stacks = stacks;
+    }
 
-	@Override
-	public void setRemoved() {
-		super.setRemoved();
-		for (LazyOptional<? extends IItemHandler> handler : handlers)
-			handler.invalidate();
-	}
+    @Override
+    public boolean canPlaceItem(int index, ItemStack stack) {
+        return true;
+    }
+
+    @Override
+    public int[] getSlotsForFace(Direction side) {
+        return IntStream.range(0, this.getContainerSize()).toArray();
+    }
+
+    @Override
+    public boolean canPlaceItemThroughFace(int index, ItemStack itemstack, @Nullable Direction direction) {
+        return this.canPlaceItem(index, itemstack);
+    }
+
+    public static void tick(Level level, BlockPos pos, BlockState state, FluidMixerBlockEntity blockEntity) {
+    if (level.isClientSide) return;
+
+    FluidStack fluidA = blockEntity.getTankA().getFluid();
+    FluidStack fluidB = blockEntity.getTankB().getFluid();
+
+    if (fluidA.isEmpty() && fluidB.isEmpty()) return;
+
+    Optional<FluidMixerRecipe> recipeOpt = level.getRecipeManager()
+            .getAllRecipesFor(CurseoresModRecipes.FLUID_MIXER_TYPE.get())
+            .stream()
+            .filter(recipe -> {
+                FluidStack recipeA = recipe.getFluidInputA();
+                FluidStack recipeB = recipe.getFluidInputB();
+                boolean strict = recipe.isStrictOrder();
+
+                boolean fluidMatch;
+                if (strict) {
+                    fluidMatch = fluidA.isFluidEqual(recipeA) && fluidB.isFluidEqual(recipeB)
+                            && fluidA.getAmount() >= recipeA.getAmount()
+                            && fluidB.getAmount() >= recipeB.getAmount();
+                } else {
+                    boolean matchNormal = fluidA.isFluidEqual(recipeA) && fluidB.isFluidEqual(recipeB)
+                            && fluidA.getAmount() >= recipeA.getAmount()
+                            && fluidB.getAmount() >= recipeB.getAmount();
+                    boolean matchSwapped = fluidA.isFluidEqual(recipeB) && fluidB.isFluidEqual(recipeA)
+                            && fluidA.getAmount() >= recipeB.getAmount()
+                            && fluidB.getAmount() >= recipeA.getAmount();
+                    fluidMatch = matchNormal || matchSwapped;
+                }
+
+                if (!fluidMatch)
+                    return false;
+
+                // Item slot check
+                SimpleContainer inv = new SimpleContainer(blockEntity.getContainerSize());
+                for (int i = 0; i < blockEntity.getContainerSize(); i++) {
+                    inv.setItem(i, blockEntity.getItem(i));
+                }
+
+                return recipe.matches(inv, level);
+            })
+            .findFirst();
+
+    if (recipeOpt.isPresent()) {
+        FluidMixerRecipe recipe = recipeOpt.get();
+
+        FluidStack output = recipe.getFluidOutput();
+        if (blockEntity.getTankC().fill(output, IFluidHandler.FluidAction.SIMULATE) == output.getAmount()) {
+
+            FluidStack recipeA = recipe.getFluidInputA();
+            FluidStack recipeB = recipe.getFluidInputB();
+
+            if (recipe.isStrictOrder()) {
+                blockEntity.getTankA().drain(recipeA, IFluidHandler.FluidAction.EXECUTE);
+                blockEntity.getTankB().drain(recipeB, IFluidHandler.FluidAction.EXECUTE);
+            } else {
+                if (fluidA.isFluidEqual(recipeA)) {
+                    blockEntity.getTankA().drain(recipeA, IFluidHandler.FluidAction.EXECUTE);
+                    blockEntity.getTankB().drain(recipeB, IFluidHandler.FluidAction.EXECUTE);
+                } else {
+                    blockEntity.getTankA().drain(recipeB, IFluidHandler.FluidAction.EXECUTE);
+                    blockEntity.getTankB().drain(recipeA, IFluidHandler.FluidAction.EXECUTE);
+                }
+            }
+
+            blockEntity.getTankC().fill(output, IFluidHandler.FluidAction.EXECUTE);
+
+            // 🔻 Item elfogyasztása (pl. 3. slot: index 2)
+            ItemStack inputStack = blockEntity.getItem(2);
+            inputStack.shrink(1);
+            blockEntity.setItem(2, inputStack);
+        }
+    }
+}
+
+
+
+    // --- Capability kezelés ---
+    @Override
+    public <T> LazyOptional<T> getCapability(Capability<T> capability, @Nullable Direction facing) {
+        if (!this.remove && capability == ForgeCapabilities.FLUID_HANDLER) {
+            return LazyOptional.of(() -> new IFluidHandler() {
+                @Override
+                public int getTanks() {
+                    return 3;
+                }
+
+                @Override
+                public FluidStack getFluidInTank(int tank) {
+                    return switch (tank) {
+                        case 0 -> tankA.getFluid();
+                        case 1 -> tankB.getFluid();
+                        case 2 -> tankC.getFluid();
+                        default -> FluidStack.EMPTY;
+                    };
+                }
+
+                @Override
+                public int getTankCapacity(int tank) {
+                    return switch (tank) {
+                        case 0 -> tankA.getCapacity();
+                        case 1 -> tankB.getCapacity();
+                        case 2 -> tankC.getCapacity();
+                        default -> 0;
+                    };
+                }
+
+                @Override
+                public boolean isFluidValid(int tank, FluidStack stack) {
+                    return true;
+                }
+
+                @Override
+                public int fill(FluidStack resource, FluidAction action) {
+                    if (resource.isEmpty()) return 0;
+
+                    // Elsődlegesen próbáljon azonos típusú tankba tölteni
+                    if (tankA.isEmpty() || tankA.getFluid().isFluidEqual(resource)) return tankA.fill(resource, action);
+                    if (tankB.isEmpty() || tankB.getFluid().isFluidEqual(resource)) return tankB.fill(resource, action);
+
+                    // Output tankba csak recept tölthet
+                    return 0;
+                }
+
+                @Override
+                public FluidStack drain(FluidStack resource, FluidAction action) {
+                    if (tankA.getFluid().isFluidEqual(resource)) return tankA.drain(resource, action);
+                    if (tankB.getFluid().isFluidEqual(resource)) return tankB.drain(resource, action);
+                    if (tankC.getFluid().isFluidEqual(resource)) return tankC.drain(resource, action);
+                    return FluidStack.EMPTY;
+                }
+
+                @Override
+                public FluidStack drain(int maxDrain, FluidAction action) {
+                    if (!tankA.isEmpty()) return tankA.drain(maxDrain, action);
+                    if (!tankB.isEmpty()) return tankB.drain(maxDrain, action);
+                    if (!tankC.isEmpty()) return tankC.drain(maxDrain, action);
+                    return FluidStack.EMPTY;
+                }
+            }).cast();
+        }
+        if (!this.remove && facing != null && capability == ForgeCapabilities.ITEM_HANDLER)
+            return handlers[facing.ordinal()].cast();
+        return super.getCapability(capability, facing);
+    }
+
+    @Override
+    public void setRemoved() {
+        super.setRemoved();
+        for (LazyOptional<? extends IItemHandler> handler : handlers)
+            handler.invalidate();
+    }
+
+@Override
+public boolean canTakeItemThroughFace(int index, ItemStack stack, Direction direction) {
+    return true; // vagy testreszabható logika
+}
+    
 }

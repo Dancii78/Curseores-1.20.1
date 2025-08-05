@@ -4,9 +4,9 @@
   "definition": {
     "type": 1,
     "width": 176,
-    "height": 186,
+    "height": 215,
     "inventoryOffsetX": 0,
-    "inventoryOffsetY": 10,
+    "inventoryOffsetY": 25,
     "renderBgLayer": true,
     "doesPauseGame": false,
     "components": [
@@ -24,8 +24,8 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 169,
-          "y": 99,
+          "x": 142,
+          "y": 33,
           "locked": false
         }
       },
@@ -43,8 +43,8 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 223,
-          "y": 99,
+          "x": 142,
+          "y": 87,
           "locked": false
         }
       },
@@ -62,8 +62,8 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 259,
-          "y": 99,
+          "x": 232,
+          "y": 46,
           "locked": false
         }
       },
@@ -79,7 +79,7 @@
             "falpha": 0.0
           },
           "x": 134,
-          "y": 33,
+          "y": 18,
           "locked": false
         }
       },
@@ -95,7 +95,7 @@
             "falpha": 0.0
           },
           "x": 134,
-          "y": 121,
+          "y": 136,
           "locked": false
         }
       },
@@ -107,8 +107,8 @@
           "isUndecorated": false,
           "width": 28,
           "height": 20,
-          "x": 191,
-          "y": 98,
+          "x": 137,
+          "y": 54,
           "locked": false
         }
       },
@@ -121,7 +121,7 @@
           "width": 28,
           "height": 20,
           "x": 137,
-          "y": 98,
+          "y": 108,
           "locked": false
         }
       },
@@ -131,8 +131,8 @@
           "image": "fluid_mixergui.png",
           "use1Xscale": false,
           "x": 126,
-          "y": 27,
-          "locked": true
+          "y": 13,
+          "locked": false
         }
       },
       {
@@ -149,8 +149,8 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "x": 241,
-          "y": 77,
+          "x": 279,
+          "y": 95,
           "locked": false
         }
       }

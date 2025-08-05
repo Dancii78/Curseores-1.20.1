@@ -165,7 +165,7 @@
     "openGUIOnRightClick": true,
     "inventorySize": 14,
     "inventoryStackSize": 64,
-    "inventoryDropWhenDestroyed": false,
+    "inventoryDropWhenDestroyed": true,
     "inventoryComparatorPower": true,
     "inventoryOutSlotIDs": [
       13
@@ -190,8 +190,8 @@
     "energyCapacity": 550000,
     "energyMaxReceive": 2500,
     "energyMaxExtract": 2500,
-    "isFluidTank": false,
-    "fluidCapacity": 8000,
+    "isFluidTank": true,
+    "fluidCapacity": 6000,
     "fluidRestrictions": [],
     "generateFeature": false,
     "restrictionBiomes": [],

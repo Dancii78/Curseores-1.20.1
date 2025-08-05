@@ -148,7 +148,7 @@ public class CurseoresModItems {
 	public static final RegistryObject<Item> KYANITE_ARMOR_LEGGINGS = REGISTRY.register("kyanite_armor_leggings", () -> new KyaniteArmorItem.Leggings());
 	public static final RegistryObject<Item> KYANITE_ARMOR_BOOTS = REGISTRY.register("kyanite_armor_boots", () -> new KyaniteArmorItem.Boots());
 	public static final RegistryObject<Item> KYANITE_AXE = REGISTRY.register("kyanite_axe", () -> new KyaniteAxeItem());
-	public static final RegistryObject<Item> KYANITE_P_ICKAXE = REGISTRY.register("kyanite_p_ickaxe", () -> new KyanitePIckaxeItem());
+	public static final RegistryObject<Item> KYANITE_PICKAXE = REGISTRY.register("kyanite_pickaxe", () -> new KyanitePIckaxeItem());
 	public static final RegistryObject<Item> KYANITE_SHOVEL = REGISTRY.register("kyanite_shovel", () -> new KyaniteShoverItem());
 	public static final RegistryObject<Item> THERMOCLINE_BLOCK = block(CurseoresModBlocks.THERMOCLINE_BLOCK);
 	public static final RegistryObject<Item> PALA_BLOCK = block(CurseoresModBlocks.PALA_BLOCK);
@@ -169,7 +169,7 @@ public class CurseoresModItems {
 	public static final RegistryObject<Item> ELDEN_GUARDIAN_EYE = REGISTRY.register("elden_guardian_eye", () -> new EldenGuardianEyeItem());
 	public static final RegistryObject<Item> ECLIPSIUM_ORE = block(CurseoresModBlocks.ECLIPSIUM_ORE);
 	public static final RegistryObject<Item> UNSTABLE_ECLIPSIUM = REGISTRY.register("unstable_eclipsium", () -> new UnstableeclipsiumItem());
-	public static final RegistryObject<Item> STABLEECLIPSIUM = REGISTRY.register("stableeclipsium", () -> new StableeclipsiumItem());
+	public static final RegistryObject<Item> STABLE_ECLIPSIUM = REGISTRY.register("stable_eclipsium", () -> new StableeclipsiumItem());
 	public static final RegistryObject<Item> PERMAFROST_AZURITE_ORE = block(CurseoresModBlocks.PERMAFROST_AZURITE_ORE);
 	public static final RegistryObject<Item> THERMOCLINE_AZURIT_ORE = block(CurseoresModBlocks.THERMOCLINE_AZURIT_ORE);
 	public static final RegistryObject<Item> AZURITE_HELMET_BASE = REGISTRY.register("azurite_helmet_base", () -> new AzuriteHelmetBaseItem());

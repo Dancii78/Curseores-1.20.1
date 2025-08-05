@@ -1,0 +1,17 @@
+{
+  "type": "curseores:fluid_mixing",
+  "ingredients": [
+  { "item": "curseores:koroit_metal_block" }
+  ],
+  "fluid_input_a": {
+    "fluid": "curseores:sulfuric_acid",
+    "amount": 3000
+  },
+  "fluid_output": {
+    "fluid": "curseores:koroideum",
+    "amount": 2000
+  },
+  "strict_order": false
+}
+
+

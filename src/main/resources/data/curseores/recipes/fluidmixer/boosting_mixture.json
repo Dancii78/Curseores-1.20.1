@@ -1,0 +1,18 @@
+{
+  "type": "curseores:fluid_mixing",
+  "fluid_input_a": {
+    "fluid": "curseores:mystical_water",
+    "amount": 2000
+  },
+  "fluid_input_b": {
+    "fluid": "curseores:caustisolv",
+    "amount": 400
+  },
+  "fluid_output": {
+    "fluid": "curseores:boosting_mixture",
+    "amount": 500
+  },
+  "strict_order": false
+}
+
+

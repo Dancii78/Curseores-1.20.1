@@ -1,0 +1,17 @@
+{
+  "type": "curseores:fluid_mixing",
+  "ingredients": [
+  { "item": "curseores:cindrake_pyrella" }
+  ],
+  "fluid_input_a": {
+    "fluid": "minecraft:water",
+    "amount": 2000
+  },
+  "fluid_output": {
+    "fluid": "curseores:pyrella_extract",
+    "amount": 500
+  },
+  "strict_order": false
+}
+
+

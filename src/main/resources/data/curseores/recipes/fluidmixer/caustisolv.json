@@ -1,0 +1,21 @@
+{
+  "type": "curseores:fluid_mixing",
+  "ingredients": [
+  { "item": "curseores:stable_eclipsium" }
+  ],
+  "fluid_input_a": {
+    "fluid": "curseores:sulfuric_acid",
+    "amount": 1000
+  },
+  "fluid_input_b": {
+    "fluid": "curseores:koroideum",
+    "amount": 1500
+  },
+  "fluid_output": {
+    "fluid": "curseores:caustisolv",
+    "amount": 200
+  },
+  "strict_order": false
+}
+
+

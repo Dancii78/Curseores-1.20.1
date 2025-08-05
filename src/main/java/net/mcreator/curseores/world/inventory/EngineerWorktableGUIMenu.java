@@ -21,6 +21,12 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.SimpleContainer;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraftforge.fluids.capability.IFluidHandler;
 
 import net.mcreator.curseores.init.CurseoresModMenus;
 import net.mcreator.curseores.init.CurseoresModRecipes;
@@ -222,30 +228,52 @@ this.customSlots.put(11, this.addSlot(new SlotItemHandler(internal, 11, 152, 55)
 
 
 	private void consumeInputs() {
-		SimpleContainer container = new SimpleContainer(12);
+	SimpleContainer container = new SimpleContainer(12);
+	for (int i = 0; i < 12; i++) {
+		container.setItem(i, internal.getStackInSlot(i));
+	}
+
+	world.getRecipeManager().getRecipeFor(CurseoresModRecipes.ENGINEERING_TYPE.get(), container, world).ifPresent(recipeRaw -> {
+		EngineeringRecipe recipe = (EngineeringRecipe) recipeRaw;
+
+		// Tárgyak fogyasztása
 		for (int i = 0; i < 12; i++) {
-			container.setItem(i, internal.getStackInSlot(i));
+			ItemStack input = internal.getStackInSlot(i);
+			if (!input.isEmpty()) {
+				input.shrink(1);
+				((IItemHandlerModifiable) internal).setStackInSlot(i, input);
+			}
 		}
 
-		world.getRecipeManager().getRecipeFor(CurseoresModRecipes.ENGINEERING_TYPE.get(), container, world).ifPresent(recipeRaw -> {
-			EngineeringRecipe recipe = (EngineeringRecipe) recipeRaw;
-			for (int i = 0; i < 12; i++) {
-				ItemStack input = internal.getStackInSlot(i);
-				if (!input.isEmpty()) {
-					input.shrink(1);
-					((IItemHandlerModifiable) internal).setStackInSlot(i, input);
-				}
-			}
+		// Fluid fogyasztása + hang lejátszása
+		if (blockEntity != null) {
+			FluidStack fluid = recipe.getFluid();
+			if (!fluid.isEmpty()) {
+				blockEntity.getFluidTank().drain(fluid, IFluidHandler.FluidAction.EXECUTE);
 
-			if (blockEntity != null) {
-				FluidStack fluid = recipe.getFluid();
-				if (!fluid.isEmpty()) {
-					blockEntity.getFluidTank().drain(fluid, net.minecraftforge.fluids.capability.IFluidHandler.FluidAction.EXECUTE);
+				if (blockEntity.getLevel() instanceof ServerLevel serverLevel) {
+					String fluidName = BuiltInRegistries.FLUID.getKey(fluid.getFluid()).getPath();
+					var sound = fluidName.contains("lava")
+						? SoundEvents.BUCKET_EMPTY_LAVA
+						: SoundEvents.BUCKET_EMPTY;
+
+					serverLevel.playSound(
+						null,
+						blockEntity.getBlockPos(),
+						sound,
+						SoundSource.BLOCKS,
+						0.5f, // hangerő → 8 blokkos sugárban hallható
+						1.0f
+					);
 				}
 			}
-			updateResult();
-		});
-	}
+		}
+
+		updateResult();
+	});
+}
+
+
 
 	@Override
 	public void broadcastChanges() {

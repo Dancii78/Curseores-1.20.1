@@ -32,7 +32,7 @@ public class EclipsiumPickaxeItem extends PickaxeItem {
 			}
 
 			public Ingredient getRepairIngredient() {
-				return Ingredient.of(new ItemStack(CurseoresModItems.STABLEECLIPSIUM.get()));
+				return Ingredient.of(new ItemStack(CurseoresModItems.STABLE_ECLIPSIUM.get()));
 			}
 		}, 1, -2.8f, new Item.Properties());
 	}

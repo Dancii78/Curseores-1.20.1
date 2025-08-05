@@ -8,6 +8,7 @@
     "texture": "kyanite_pickaxe",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
+    "guiTexture": "",
     "name": "Kyanite Pickaxe",
     "specialInformation": {
       "fixedValue": []

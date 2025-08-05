@@ -33,15 +33,17 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
 
     private static final ResourceLocation texture = ResourceLocation.parse("curseores:textures/screens/engineer_worktable_gui.png");
 
+    private float displayedFluid = 0;
+
     public EngineerWorktableGUIScreen(EngineerWorktableGUIMenu container, Inventory inventory, Component text) {
         super(container, inventory, text);
-        this.world       = container.world;
-        this.x           = container.x;
-        this.y           = container.y;
-        this.z           = container.z;
-        this.entity      = container.entity;
+        this.world = container.world;
+        this.x = container.x;
+        this.y = container.y;
+        this.z = container.z;
+        this.entity = container.entity;
         this.blockEntity = container.blockEntity;
-        this.imageWidth  = 176;
+        this.imageWidth = 176;
         this.imageHeight = 166;
     }
 
@@ -55,23 +57,19 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
     public void render(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
         this.renderBackground(guiGraphics);
         super.render(guiGraphics, mouseX, mouseY, partialTicks);
-        // Custom fluid tooltip at the end
         renderFluidTooltip(guiGraphics, mouseX, mouseY);
     }
 
     @Override
     protected void renderBg(GuiGraphics guiGraphics, float partialTicks, int mouseX, int mouseY) {
-        // Blending setup
         RenderSystem.setShaderColor(1, 1, 1, 1);
         RenderSystem.enableBlend();
         RenderSystem.defaultBlendFunc();
 
-        // Background textures
         guiGraphics.blit(texture, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight);
         guiGraphics.blit(ResourceLocation.parse("curseores:textures/screens/engineering_worktable_gui.png"),
-            this.leftPos, this.topPos, 0, 0, 176, 166, 176, 166);
+                this.leftPos, this.topPos, 0, 0, 176, 166, 176, 166);
 
-        // --- Fluid render (TANK: (8,21)-(23,68), size: 16x48 px) ---
         FluidStack fluid = blockEntity.getFluidTank().getFluid();
         if (!fluid.isEmpty()) {
             int tankX = leftPos + 8;
@@ -79,14 +77,15 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
             int tankWidth = 16;
             int tankHeight = 48;
 
-            int amount = fluid.getAmount();
+            float target = fluid.getAmount();
             int capacity = blockEntity.getFluidTank().getCapacity();
-            int scaledHeight = (int) Math.ceil(Math.min(amount, capacity) * (tankHeight / (float) capacity));
+            displayedFluid = smoothStep(displayedFluid, target, 0.08f);
+
+            int scaledHeight = (int) Math.ceil(displayedFluid * (tankHeight / (float) capacity));
             if (scaledHeight > 0) {
                 TextureAtlasSprite sprite = this.minecraft.getTextureAtlas(TextureAtlas.LOCATION_BLOCKS)
-                    .apply(IClientFluidTypeExtensions.of(fluid.getFluid()).getStillTexture());
+                        .apply(IClientFluidTypeExtensions.of(fluid.getFluid()).getStillTexture());
 
-                // If rendering water, tint according to biome color
                 if (fluid.getFluid() == Fluids.WATER) {
                     BlockPos pos = new BlockPos(x, y, z);
                     Biome biome = world.getBiome(pos).value();
@@ -98,20 +97,18 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
                     RenderSystem.setShaderColor(r, g, b, 1f);
                 }
 
-                // Draw fluid by tiling sprite segments
                 for (int dy = 0; dy < scaledHeight; dy += 16) {
                     int drawHeight = Math.min(16, scaledHeight - dy);
                     guiGraphics.blit(
-                        tankX,
-                        tankY + (tankHeight - scaledHeight) + dy,
-                        0,
-                        tankWidth,
-                        drawHeight,
-                        sprite
+                            tankX,
+                            tankY + (tankHeight - scaledHeight) + dy,
+                            0,
+                            tankWidth,
+                            drawHeight,
+                            sprite
                     );
                 }
 
-                // Reset tint to white
                 RenderSystem.setShaderColor(1f, 1f, 1f, 1f);
             }
         }
@@ -119,7 +116,7 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
         RenderSystem.disableBlend();
     }
 
-    private void renderFluidTooltip(GuiGraphics guiGraphics, int mouseX, int mouseY) {
+   private void renderFluidTooltip(GuiGraphics guiGraphics, int mouseX, int mouseY) {
         int tankX = leftPos + 8;
         int tankY = topPos + 21;
         int tankWidth = 16;
@@ -132,8 +129,8 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
                 String name = fluid.getDisplayName().getString();
                 String amount = fluid.getAmount() + " / " + blockEntity.getFluidTank().getCapacity() + " mB";
                 tooltip = List.of(
-                    Component.literal(name).getVisualOrderText(),
-                    Component.literal(amount).getVisualOrderText()
+                        Component.literal(name).getVisualOrderText(),
+                        Component.literal(amount).getVisualOrderText()
                 );
             } else {
                 tooltip = List.of(Component.literal("Empty").getVisualOrderText());
@@ -141,7 +138,6 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
             guiGraphics.renderTooltip(this.font, tooltip, mouseX, mouseY);
         }
     }
-
     @Override
     public boolean keyPressed(int key, int b, int c) {
         if (key == 256) {
@@ -154,17 +150,22 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
     @Override
     protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
         guiGraphics.drawString(this.font,
-          Component.translatable("gui.curseores.engineer_worktable_gui.label_inventory"),
-          8, 74, -12829636, false
+                Component.translatable("gui.curseores.engineer_worktable_gui.label_inventory"),
+                8, 74, -12829636, false
         );
         guiGraphics.drawString(this.font,
-          Component.translatable("gui.curseores.engineer_worktable_gui.label_engineering_worktable"),
-          8, 6, -12829636, false
+                Component.translatable("gui.curseores.engineer_worktable_gui.label_engineering_worktable"),
+                8, 6, -12829636, false
         );
     }
 
     @Override
     public void init() {
         super.init();
+    }
+
+    private float smoothStep(float start, float end, float deltaTime) {
+        float t = 1.0f - (float) Math.pow(1.0f - deltaTime, 3.5);
+        return start + (end - start) * (t * 0.1f);
     }
 }

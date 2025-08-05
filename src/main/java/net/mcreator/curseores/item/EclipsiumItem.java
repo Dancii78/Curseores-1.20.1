@@ -39,7 +39,7 @@ public abstract class EclipsiumItem extends ArmorItem {
 
 			@Override
 			public Ingredient getRepairIngredient() {
-				return Ingredient.of(new ItemStack(CurseoresModItems.STABLEECLIPSIUM.get()));
+				return Ingredient.of(new ItemStack(CurseoresModItems.STABLE_ECLIPSIUM.get()));
 			}
 
 			@Override

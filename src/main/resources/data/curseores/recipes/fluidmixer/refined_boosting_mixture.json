@@ -1,0 +1,17 @@
+{
+  "type": "curseores:fluid_mixing",
+  "ingredients": [
+  { "item": "curseores:ancient_dust" }
+  ],
+  "fluid_input_a": {
+    "fluid": "curseores:boosting_mixture",
+    "amount": 1000
+  },
+  "fluid_output": {
+    "fluid": "curseores:refined_boosting_mixture",
+    "amount": 1000
+  },
+  "strict_order": false
+}
+
+

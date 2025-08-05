@@ -32,7 +32,7 @@ public class EclipsiumSwordItem extends SwordItem {
 			}
 
 			public Ingredient getRepairIngredient() {
-				return Ingredient.of(new ItemStack(CurseoresModItems.STABLEECLIPSIUM.get()));
+				return Ingredient.of(new ItemStack(CurseoresModItems.STABLE_ECLIPSIUM.get()));
 			}
 		}, 3, -2.4f, new Item.Properties());
 	}

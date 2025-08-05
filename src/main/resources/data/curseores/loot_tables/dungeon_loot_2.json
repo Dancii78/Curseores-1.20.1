@@ -184,7 +184,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:kyanite_p_ickaxe",
+          "name": "curseores:kyanite_pickaxe",
           "weight": 12,
           "functions": [
             {

@@ -240,7 +240,6 @@
   "item.curseores.voxcell": "Voxcell",
   "item.curseores.unstable_eclipsium": "Unstable Eclipsium",
   "block.curseores.skarn_brick_stairs": "Skarn Brick Stairs",
-  "item.curseores.stableeclipsium": "Stable Eclipsium",
   "block.curseores.pala_redstone_ore.description_0": "It is only available for the full set, it is not generated.",
   "item.curseores.kyanite_armor_chestplate": "Kyanite Chestplate",
   "block.curseores.skarn_brick_slab": "Skarn Brick Slab",
@@ -282,7 +281,6 @@
   "item.curseores.stellantis_axe_animated": "Stellantis Axe",
   "item.curseores.synthelion_ingot": "Synthelion Ingot",
   "item.curseores.koroit_armor_chestplate": "Koroit Armor Chestplate",
-  "item.curseores.kyanite_p_ickaxe": "Kyanite Pickaxe",
   "block.curseores.polished_pala_slab": "Polished Pala Slab",
   "item.curseores.refined_cerborion_pickaxe": "Refined Cerborion Pickaxe",
   "item.curseores.koroit_armor_boots": "Koroit Armor Boots",
@@ -302,8 +300,8 @@
   "block.curseores.vintershade_bloom": "Vintershade Bloom",
   "block.curseores.cindrake_noctis": "Cindrake Noctis",
   "block.curseores.cindrake_solara": "Cindrake Solara",
-  "block.curseores.cindrake_pyrella": "Cindrake Noctis",
-  "block.curseores.solar_vernix": "Cindrake Noctis",
+  "block.curseores.cindrake_pyrella": "Cindrake Pyrella",
+  "block.curseores.solar_vernix": "Solar Vernix",
   "block.curseores.flarebell": "Flarebell",
   "fluid.curseores.solaris_extract": "Solaris Extract",
   "fluid_type.curseores.solaris_extract": "Solaris Extract",
@@ -355,5 +353,7 @@
   "effect.curseores.instability": "Instability",
   "death.attack.instability_death.item": "%1$s was reached critical instability by %2$s using %3$s",
   "death.attack.instability_death.player": "%1$s reached critical instability whilst trying to escape %2$s",
-  "death.attack.instability_death": "%1$s reached critical instability"
+  "death.attack.instability_death": "%1$s reached critical instability",
+  "item.curseores.kyanite_pickaxe": "Kyanite Pickaxe",
+  "item.curseores.stable_eclipsium": "Stable Eclipsium"
 }

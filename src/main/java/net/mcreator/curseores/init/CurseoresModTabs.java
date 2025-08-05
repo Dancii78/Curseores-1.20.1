@@ -26,7 +26,7 @@ public class CurseoresModTabs {
 				tabData.accept(CurseoresModItems.KYANITE.get());
 				tabData.accept(CurseoresModItems.KYANITE_SWORD.get());
 				tabData.accept(CurseoresModItems.KYANITE_AXE.get());
-				tabData.accept(CurseoresModItems.KYANITE_P_ICKAXE.get());
+				tabData.accept(CurseoresModItems.KYANITE_PICKAXE.get());
 				tabData.accept(CurseoresModItems.KYANITE_SHOVEL.get());
 				tabData.accept(CurseoresModItems.KYANITE_ARMOR_HELMET.get());
 				tabData.accept(CurseoresModItems.KYANITE_ARMOR_CHESTPLATE.get());
@@ -85,7 +85,7 @@ public class CurseoresModTabs {
 				tabData.accept(CurseoresModBlocks.ECLIPSIUM_BLOCK.get().asItem());
 				tabData.accept(CurseoresModBlocks.ECLIPSIUM_ORE.get().asItem());
 				tabData.accept(CurseoresModItems.UNSTABLE_ECLIPSIUM.get());
-				tabData.accept(CurseoresModItems.STABLEECLIPSIUM.get());
+				tabData.accept(CurseoresModItems.STABLE_ECLIPSIUM.get());
 				tabData.accept(CurseoresModItems.ECLIPSIUM_SWORD.get());
 				tabData.accept(CurseoresModItems.ECLIPSIUM_AXE.get());
 				tabData.accept(CurseoresModItems.ECLIPSIUM_PICKAXE.get());
