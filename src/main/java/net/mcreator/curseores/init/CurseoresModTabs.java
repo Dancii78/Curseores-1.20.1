@@ -19,6 +19,7 @@ public class CurseoresModTabs {
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.curseores.curse_ores")).icon(() -> new ItemStack(CurseoresModItems.KYANITE.get())).displayItems((parameters, tabData) -> {
 				tabData.accept(CurseoresModBlocks.ENGINEERING_WORKTABLE.get().asItem());
 				tabData.accept(CurseoresModBlocks.CURSED_TABLE.get().asItem());
+				tabData.accept(CurseoresModBlocks.FLUID_MIXER.get().asItem());
 				tabData.accept(CurseoresModBlocks.KYANITE_BLOCK.get().asItem());
 				tabData.accept(CurseoresModBlocks.KYANITE_CHUNK.get().asItem());
 				tabData.accept(CurseoresModBlocks.KYANITE_ORE.get().asItem());
@@ -290,7 +291,6 @@ public class CurseoresModTabs {
 				tabData.accept(CurseoresModItems.MYSTICAL_WATER_BUCKET.get());
 				tabData.accept(CurseoresModItems.SOLPYRA_ESSENCE_BUCKET.get());
 				tabData.accept(CurseoresModItems.SOLSHADE_ESSENCE_BUCKET.get());
-				tabData.accept(CurseoresModBlocks.FLUID_MIXER.get().asItem());
 				tabData.accept(CurseoresModBlocks.PEGMATITE_IRON_STONE.get().asItem());
 			}).withSearchBar().build());
 }

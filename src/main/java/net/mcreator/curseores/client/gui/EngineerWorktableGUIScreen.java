@@ -58,6 +58,7 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
         this.renderBackground(guiGraphics);
         super.render(guiGraphics, mouseX, mouseY, partialTicks);
         renderFluidTooltip(guiGraphics, mouseX, mouseY);
+        this.renderTooltip(guiGraphics, mouseX, mouseY); // <- EZ a sor biztosítja az item tooltipet
     }
 
     @Override
@@ -116,7 +117,7 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
         RenderSystem.disableBlend();
     }
 
-   private void renderFluidTooltip(GuiGraphics guiGraphics, int mouseX, int mouseY) {
+    private void renderFluidTooltip(GuiGraphics guiGraphics, int mouseX, int mouseY) {
         int tankX = leftPos + 8;
         int tankY = topPos + 21;
         int tankWidth = 16;
@@ -138,6 +139,7 @@ public class EngineerWorktableGUIScreen extends AbstractContainerScreen<Engineer
             guiGraphics.renderTooltip(this.font, tooltip, mouseX, mouseY);
         }
     }
+
     @Override
     public boolean keyPressed(int key, int b, int c) {
         if (key == 256) {

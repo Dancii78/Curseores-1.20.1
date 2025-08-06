@@ -17,6 +17,7 @@ import net.minecraft.world.level.biome.BiomeSpecialEffects;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraftforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.minecraftforge.fluids.FluidStack;
+
 import net.mcreator.curseores.block.entity.FluidMixerBlockEntity;
 import net.mcreator.curseores.client.gui.util.FluidAnimationRenderer;
 import net.mcreator.curseores.world.inventory.FluidMixerGUIMenu;
@@ -68,6 +69,9 @@ public class FluidMixerGUIScreen extends AbstractContainerScreen<FluidMixerGUIMe
             drawFluidTooltip(guiGraphics, blockEntity.getTankB().getFluid(), 6000, mouseX, mouseY, 44, 70, 16, 48);
             drawFluidTooltip(guiGraphics, blockEntity.getTankC().getFluid(), 8000, mouseX, mouseY, 134, 34, 16, 64);
         }
+
+        // 🔧 EZ HIÁNYZOTT – item tooltipek kirajzolása
+        this.renderTooltip(guiGraphics, mouseX, mouseY);
     }
 
     @Override
@@ -170,3 +174,4 @@ public class FluidMixerGUIScreen extends AbstractContainerScreen<FluidMixerGUIMe
         return start + (end - start) * (t * 0.1f);
     }
 }
+

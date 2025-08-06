@@ -20,6 +20,7 @@ import net.minecraftforge.fluids.FluidStack;
 import net.mcreator.curseores.world.inventory.CursedTableGuiMenu;
 import net.mcreator.curseores.block.entity.CursedTableBlockEntity;
 import net.mcreator.curseores.init.CurseoresModScreens;
+
 import java.util.List;
 
 public class CursedTableGuiScreen extends AbstractContainerScreen<CursedTableGuiMenu> implements CurseoresModScreens.ScreenAccessor {
@@ -57,6 +58,7 @@ public class CursedTableGuiScreen extends AbstractContainerScreen<CursedTableGui
         this.renderBackground(guiGraphics);
         super.render(guiGraphics, mouseX, mouseY, partialTicks);
         renderFluidTooltip(guiGraphics, mouseX, mouseY);
+        this.renderTooltip(guiGraphics, mouseX, mouseY); // <- Ez hiányzott korábban
     }
 
     @Override
@@ -67,7 +69,7 @@ public class CursedTableGuiScreen extends AbstractContainerScreen<CursedTableGui
 
         guiGraphics.blit(texture, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight);
         guiGraphics.blit(ResourceLocation.parse("curseores:textures/screens/cursedtablegui.png"),
-            this.leftPos, this.topPos, 0, 0, 176, 166, 176, 166);
+                this.leftPos, this.topPos, 0, 0, 176, 166, 176, 166);
 
         if (blockEntity != null) {
             FluidStack fluid = blockEntity.getFluidTank().getFluid();
@@ -75,7 +77,7 @@ public class CursedTableGuiScreen extends AbstractContainerScreen<CursedTableGui
             displayedFluid = smoothStep(displayedFluid, target, LERP_SPEED);
 
             renderFluidTank(guiGraphics, fluid, displayedFluid, blockEntity.getFluidTank().getCapacity(),
-                this.leftPos + 8, this.topPos + 20, 16, 48);
+                    this.leftPos + 8, this.topPos + 20, 16, 48);
         }
 
         RenderSystem.disableBlend();
@@ -123,8 +125,8 @@ public class CursedTableGuiScreen extends AbstractContainerScreen<CursedTableGui
                     String name = fluid.getDisplayName().getString();
                     String amount = fluid.getAmount() + " / " + blockEntity.getFluidTank().getCapacity() + " mB";
                     tooltip = List.of(
-                        Component.literal(name).getVisualOrderText(),
-                        Component.literal(amount).getVisualOrderText()
+                            Component.literal(name).getVisualOrderText(),
+                            Component.literal(amount).getVisualOrderText()
                     );
                 } else {
                     tooltip = List.of(Component.literal("Empty").getVisualOrderText());
@@ -151,11 +153,11 @@ public class CursedTableGuiScreen extends AbstractContainerScreen<CursedTableGui
     @Override
     protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
         guiGraphics.drawString(this.font,
-            Component.translatable("gui.curseores.cursed_table_gui.label_inventory"),
-            8, 74, -1509902, false);
+                Component.translatable("gui.curseores.cursed_table_gui.label_inventory"),
+                8, 74, -1509902, false);
         guiGraphics.drawString(this.font,
-            Component.translatable("gui.curseores.cursed_table_gui.label_cursed_table"),
-            8, 6, -1509902, false);
+                Component.translatable("gui.curseores.cursed_table_gui.label_cursed_table"),
+                8, 6, -1509902, false);
     }
 
     @Override
