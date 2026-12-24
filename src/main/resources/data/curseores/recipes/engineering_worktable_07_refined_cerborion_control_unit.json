@@ -1,0 +1,43 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "curseores:refined_cerborion"
+    },
+    "C": {
+      "item": "curseores:encrypted_circuit_slub"
+    },
+    "D": {
+      "item": "curseores:behavioral_system_component"
+    },
+    "E": {
+      "item": "minecraft:redstone_block"
+    },
+    "F": {
+      "item": "curseores:refined_cerborion_block"
+    }
+  },
+  "extras": {
+    "1": {
+      "item": "minecraft:shears",
+      "damage": 1
+    },
+    "2": {
+      "item": "minecraft:brush",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:refined_cerborion_control_unit",
+    "count": 1
+  }
+}

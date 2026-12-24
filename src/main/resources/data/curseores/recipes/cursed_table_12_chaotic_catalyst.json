@@ -1,0 +1,28 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:scorchite_block"
+    },
+    "B": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    },
+    "C": {
+      "item": "curseores:refined_cerborion"
+    },
+    "D": {
+      "item": "curseores:ancient_block"
+    }
+  },
+  "result": {
+    "item": "curseores:chaotic_catalyst",
+    "count": 1
+  }
+}

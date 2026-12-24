@@ -51,7 +51,7 @@
           "src/main/resources/data/curseores/worldgen/placed_feature/crystallized_deepslate.json"
         ]
       },
-      "path": "~/Blocks"
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
     },
     {
       "name": "CrystallizedStoneEmerald",
@@ -71,7 +71,7 @@
           "src/main/resources/data/curseores/worldgen/placed_feature/crystallized_stone_emerald.json"
         ]
       },
-      "path": "~/Blocks"
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
     },
     {
       "name": "IronStone",
@@ -597,41 +597,6 @@
       "path": "~/Ores/Eclipsium"
     },
     {
-      "name": "TestBlockBlockDestroyedByPlayer",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "eclipsium_ore_block_destroyed_by_player",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/TestBlockBlockDestroyedByPlayerProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium"
-    },
-    {
       "name": "Unstableeclipsium",
       "type": "item",
       "compiles": true,
@@ -1051,7 +1016,7 @@
           "src/main/resources/assets/curseores/models/block/sulfur_block.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "SulfurCube",
@@ -1065,7 +1030,7 @@
           "src/main/resources/assets/curseores/models/item/sulfur_cube.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "Sulfur",
@@ -1079,7 +1044,7 @@
           "src/main/resources/assets/curseores/models/item/sulfur.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "SulfurBlockToCube",
@@ -1092,7 +1057,7 @@
           "src/main/resources/data/curseores/recipes/sulfur_block_to_cube.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "SulfurCubeToBlock",
@@ -1105,7 +1070,7 @@
           "src/main/resources/data/curseores/recipes/sulfur_cube_to_block.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "SulfurCubeToSulfur",
@@ -1118,7 +1083,7 @@
           "src/main/resources/data/curseores/recipes/sulfur_cube_to_sulfur.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "PalladiumToLava",
@@ -1227,7 +1192,7 @@
           "src/main/java/net/mcreator/curseores/item/StellantisAlloyItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "AzuriteShaft",
@@ -1281,7 +1246,7 @@
       "name": "KoroitSword",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "koroit_sword",
       "metadata": {
         "files": [
@@ -1295,12 +1260,12 @@
       "name": "KoroitPickaxe",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "koroit_pickaxe",
       "metadata": {
         "files": [
-          "src/main/resources/assets/curseores/models/item/koroit_pickaxe.json",
-          "src/main/java/net/mcreator/curseores/item/KoroitPickaxeItem.java"
+          "src/main/java/net/mcreator/curseores/item/KoroitPickaxeItem.java",
+          "src/main/resources/assets/curseores/models/item/koroit_pickaxe.json"
         ]
       },
       "path": "~/Ores/Koroit"
@@ -1309,12 +1274,12 @@
       "name": "KoroitShovel",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "koroit_shovel",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/curseores/item/KoroitShovelItem.java",
-          "src/main/resources/assets/curseores/models/item/koroit_shovel.json"
+          "src/main/resources/assets/curseores/models/item/koroit_shovel.json",
+          "src/main/java/net/mcreator/curseores/item/KoroitShovelItem.java"
         ]
       },
       "path": "~/Ores/Koroit"
@@ -1323,12 +1288,12 @@
       "name": "KoroitAxe",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "koroit_axe",
       "metadata": {
         "files": [
-          "src/main/resources/assets/curseores/models/item/koroit_axe.json",
-          "src/main/java/net/mcreator/curseores/item/KoroitAxeItem.java"
+          "src/main/java/net/mcreator/curseores/item/KoroitAxeItem.java",
+          "src/main/resources/assets/curseores/models/item/koroit_axe.json"
         ]
       },
       "path": "~/Ores/Koroit"
@@ -1337,35 +1302,35 @@
       "name": "StellantisSword",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "stellantis_sword",
       "metadata": {
         "files": [
-          "src/main/resources/assets/curseores/models/item/stellantis_sword.json",
-          "src/main/java/net/mcreator/curseores/item/StellantisSwordItem.java"
+          "src/main/java/net/mcreator/curseores/item/StellantisSwordItem.java",
+          "src/main/resources/assets/curseores/models/item/stellantis_sword.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "StellantisAxe",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "stellantis_axe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/curseores/item/StellantisAxeItem.java",
-          "src/main/resources/assets/curseores/models/item/stellantis_axe.json"
+          "src/main/resources/assets/curseores/models/item/stellantis_axe.json",
+          "src/main/java/net/mcreator/curseores/item/StellantisAxeItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "StellantisPickaxe",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "stellantis_pickaxe",
       "metadata": {
         "files": [
@@ -1373,21 +1338,21 @@
           "src/main/java/net/mcreator/curseores/item/StellantisPickaxeItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "StellantisShovel",
       "type": "tool",
       "compiles": true,
-      "locked_code": true,
+      "locked_code": false,
       "registry_name": "stellantis_shovel",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/curseores/item/StellantisShovelItem.java",
-          "src/main/resources/assets/curseores/models/item/stellantis_shovel.json"
+          "src/main/resources/assets/curseores/models/item/stellantis_shovel.json",
+          "src/main/java/net/mcreator/curseores/item/StellantisShovelItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "StellantisPickaxeAnimated",
@@ -1401,7 +1366,7 @@
           "src/main/java/net/mcreator/curseores/item/StellantisPickaxeAnimatedItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "SkarnStone",
@@ -3606,7 +3571,7 @@
           "src/main/java/net/mcreator/curseores/item/StellantisAxeAnimatedItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "StellantisSwordAnimated",
@@ -3620,7 +3585,7 @@
           "src/main/resources/assets/curseores/models/item/stellantis_sword_animated.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "StellantisShovelAnimated",
@@ -3634,7 +3599,7 @@
           "src/main/java/net/mcreator/curseores/item/StellantisShovelAnimatedItem.java"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "EclipsiumSword",
@@ -3809,7 +3774,7 @@
           "src/main/resources/assets/curseores/models/block/stellantis_block.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "EtherniumCatalyst",
@@ -3942,204 +3907,6 @@
       "path": "~/Tables/CursedTable"
     },
     {
-      "name": "Whenitemtakenoutslot",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "whenitemtakenoutslot",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/WhenitemtakenoutslotProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Tables/CursedTable"
-    },
-    {
-      "name": "AzuriteHelmetBaseCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_helmet_base_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteHelmetBaseCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "CursedTableGuiWhileThisGUIIsOpenTick",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cursed_table_gui_while_this_gui_is_open_tick",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CursedTableGuiWhileThisGUIIsOpenTickProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Tables/CursedTable"
-    },
-    {
-      "name": "AzuriteLCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_lcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteLCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "AzuriteBCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_bcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteBCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "AzuriteBCR2",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_bcr_2",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteBCR2Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "AzuriteHCR2",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_hcr_2",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteHCR2Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "AzuriteShaftCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_shaft_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteShaftCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "AncientBlockCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "ancient_block_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AncientBlockCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Blocks"
-    },
-    {
-      "name": "StableEcCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stable_ec_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StableEcCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
       "name": "EcBlockCR",
       "type": "recipe",
       "compiles": true,
@@ -4151,26 +3918,6 @@
         ]
       },
       "path": "~/Ores/Eclipsium"
-    },
-    {
-      "name": "KoroitMetalCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_metal_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitMetalCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
     },
     {
       "name": "KoroitBlockCR",
@@ -4212,146 +3959,6 @@
       "path": "~/Ores/Scorchite"
     },
     {
-      "name": "ScorchiteHCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_hcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteHCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
-      "name": "ScorchiteHCR2",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_hcr_2",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteHCR2Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
-      "name": "ScorchiteCCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_ccr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteCCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
-      "name": "ScorchiteLCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_lcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteLCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
-      "name": "ScorchiteBCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_bcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteBCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
-      "name": "ScorchiteBCR2",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_bcr_2",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteBCR2Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
-      "name": "ScorchiteShaftCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchite_shaft_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiteShaftCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
-    },
-    {
       "name": "StellantisBlockCR",
       "type": "recipe",
       "compiles": true,
@@ -4362,7 +3969,7 @@
           "src/main/resources/data/curseores/recipes/stellantis_block_cr.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
+      "path": "~/Ores/Stellantis/CR"
     },
     {
       "name": "AzuriteBlockCR",
@@ -4376,326 +3983,6 @@
         ]
       },
       "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "KyaniteSwordCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_sword_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteSwordCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "KyaniteAxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_axe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteAxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "KyanitePickaxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_pickaxe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyanitePickaxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "KyaniteShovelCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_shovel_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteShovelCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "ESwordCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "e_sword_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ESwordCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "EAxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "e_axe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EAxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "EPickaxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "e_pickaxe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EPickaxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "EShovelCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "e_shovel_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EShovelCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "KoroitSwordCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_sword_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitSwordCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "KoroitAxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_axe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitAxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "KoroitPickaxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_pickaxe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitPickaxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "KoroitShovelCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_shovel_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitShovelCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "StellantisSwordCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_sword_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisSwordCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisAxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_axe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisAxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisPickaxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_pickaxe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisPickaxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisShovelCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_shovel_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisShovelCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
     },
     {
       "name": "DimmedKoroitBlock",
@@ -4911,27 +4198,7 @@
           "src/main/resources/data/curseores/recipes/stellantis_block_uncraft.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
+      "path": "~/Ores/Stellantis/CR"
     },
     {
       "name": "VillageWeapomSmithModified",
@@ -4971,46 +4238,6 @@
         ]
       },
       "path": "~/LootModifier"
-    },
-    {
-      "name": "AzuriteChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "azurite_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AzuriteChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "ScorchiceCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "scorchice_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ScorchiceCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/CR"
     },
     {
       "name": "Eclipture",
@@ -5058,7 +4285,7 @@
           "src/main/resources/data/curseores/worldgen/configured_feature/tenorite_stone.json"
         ]
       },
-      "path": "~/Blocks"
+      "path": "~/Blocks/TenoriteBlocks"
     },
     {
       "name": "CerborionIngot",
@@ -5073,62 +4300,6 @@
         ]
       },
       "path": "~/Ores/Cerborion"
-    },
-    {
-      "name": "Voxcell",
-      "type": "item",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "voxcell",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/item/VoxcellItem.java",
-          "src/main/resources/assets/curseores/models/item/voxcell.json"
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "VoxcellFocal",
-      "type": "item",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "voxcell_focal",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/curseores/models/item/voxcell_focal.json",
-          "src/main/java/net/mcreator/curseores/item/VoxcellFocalItem.java"
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "VoxcellFocalPrime",
-      "type": "item",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "voxcell_focal_prime",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/item/VoxcellFocalPrimeItem.java",
-          "src/main/resources/assets/curseores/models/item/voxcell_focal_prime.json"
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "VoxcellPrime",
-      "type": "item",
-      "compiles": true,
-      "locked_code": true,
-      "registry_name": "voxcell_prime",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/curseores/models/item/voxcell_prime.json",
-          "src/main/java/net/mcreator/curseores/item/VoxcellPrimeItem.java"
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
     },
     {
       "name": "RawCerborion",
@@ -5252,86 +4423,6 @@
       "path": "~/Ores/Cerborion"
     },
     {
-      "name": "KyaniteHelmetCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_helmet_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteHelmetCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "KyaniteChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "KyaniteLeggingsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_leggings_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteLeggingsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
-      "name": "KyaniteBootsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_boots_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteBootsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite/CR"
-    },
-    {
       "name": "TAZ",
       "type": "recipe",
       "compiles": true,
@@ -5356,26 +4447,6 @@
         ]
       },
       "path": "~/Ores/Azurite/CR"
-    },
-    {
-      "name": "CerborionCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cerborion_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CerborionCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
     },
     {
       "name": "CerborionBlockCR",
@@ -5404,26 +4475,6 @@
       "path": "~/Ores/Cerborion/CR"
     },
     {
-      "name": "CerborionCoreCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cerborion_core_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CerborionCoreCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
       "name": "NetherStarDust",
       "type": "item",
       "compiles": true,
@@ -5436,46 +4487,6 @@
         ]
       },
       "path": "~/MoreItems"
-    },
-    {
-      "name": "RefinedCerborionCoreCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_core_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionCoreCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionBlockCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_block_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionBlockCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
     },
     {
       "name": "RefinedCerborionBlockUnCR",
@@ -5499,46 +4510,6 @@
       "metadata": {
         "files": [
           "src/main/resources/data/curseores/recipes/refined_cerborion_block_cr_2.json"
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionCoreCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_core_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionCoreCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionBlockCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_block_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionBlockCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
         ]
       },
       "path": "~/Ores/Cerborion/CR"
@@ -5570,106 +4541,6 @@
       "path": "~/Ores/Cerborion/CR"
     },
     {
-      "name": "EtherniumCatalystCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "ethernium_catalyst_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EtherniumCatalystCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Catalysts/Ethernium"
-    },
-    {
-      "name": "AwakenedCatalystCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "awakened_catalyst_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AwakenedCatalystCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Catalysts/Awakened"
-    },
-    {
-      "name": "ImmortalCatalystCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "immortal_catalyst_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ImmortalCatalystCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Catalysts/Immortal"
-    },
-    {
-      "name": "ChaoticCatalystCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chaotic_catalyst_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ChaoticCatalystCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Catalysts/Chaotic"
-    },
-    {
-      "name": "CelestialCatalystCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "celestial_catalyst_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CelestialCatalystCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Catalysts/Celestial"
-    },
-    {
       "name": "NetherStarCraft",
       "type": "recipe",
       "compiles": true,
@@ -5699,15 +4570,15 @@
       "name": "KoroitArmor",
       "type": "armor",
       "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_armor",
+      "locked_code": true,
+      "registry_name": "koroit",
       "metadata": {
         "files": [
-          "src/main/resources/assets/curseores/models/item/koroit_armor_boots.json",
           "src/main/java/net/mcreator/curseores/item/KoroitArmorItem.java",
-          "src/main/resources/assets/curseores/models/item/koroit_armor_helmet.json",
-          "src/main/resources/assets/curseores/models/item/koroit_armor_chestplate.json",
-          "src/main/resources/assets/curseores/models/item/koroit_armor_leggings.json"
+          "src/main/resources/assets/curseores/models/item/koroit_helmet.json",
+          "src/main/resources/assets/curseores/models/item/koroit_leggings.json",
+          "src/main/resources/assets/curseores/models/item/koroit_chestplate.json",
+          "src/main/resources/assets/curseores/models/item/koroit_boots.json"
         ]
       },
       "path": "~/Ores/Koroit"
@@ -5738,7 +4609,7 @@
           "src/main/resources/data/curseores/worldgen/configured_feature/sulfur_pool.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "CerborionOre",
@@ -5780,7 +4651,7 @@
       "name": "Stellantis",
       "type": "armor",
       "compiles": true,
-      "locked_code": false,
+      "locked_code": true,
       "registry_name": "stellantis",
       "metadata": {
         "files": [
@@ -5791,247 +4662,7 @@
           "src/main/resources/assets/curseores/models/item/stellantis_chestplate.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Stellantis"
-    },
-    {
-      "name": "EclipsiumLeggingsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "eclipsium_leggings_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EclipsiumLeggingsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "EclipsiumBootsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "eclipsium_boots_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EclipsiumBootsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "EclipsiumChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "eclipsium_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EclipsiumChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "EclipsiumHelmetCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "eclipsium_helmet_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EclipsiumHelmetCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Eclipsium/CR"
-    },
-    {
-      "name": "KoroitBootsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_boots_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitBootsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "KoroitLeggings",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_leggings",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitLeggingsProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "KoroitChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "KoroitHelmetCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "koroit_helmet_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KoroitHelmetCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Koroit/CR"
-    },
-    {
-      "name": "StellantisHelmetCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_helmet_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisHelmetCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisLeggingsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_leggings_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisLeggingsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
-    },
-    {
-      "name": "StellantisBootsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stellantis_boots_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/StellantisBootsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/CR"
+      "path": "~/Ores/Stellantis"
     },
     {
       "name": "KyaniteFortune",
@@ -6148,7 +4779,7 @@
           "src/main/resources/data/curseores/loot_tables/blocks/crystallized_stone_emerald.json"
         ]
       },
-      "path": "~/Blocks"
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
     },
     {
       "name": "PalaCoal",
@@ -6390,60 +5021,6 @@
       "path": "~/Tables/EngineeringWorktable"
     },
     {
-      "name": "EngineeringWorktableGuiOpen",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "engineering_worktable_gui_open",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/EngineeringWorktableGuiOpenProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Tables/EngineeringWorktable"
-    },
-    {
-      "name": "WhenItemTakenOutEngineeringTable",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "when_item_taken_out_engineering_table",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/WhenItemTakenOutEngineeringTableProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Tables/EngineeringWorktable"
-    },
-    {
       "name": "RefinedCerborionControlUnit",
       "type": "item",
       "compiles": true,
@@ -6582,306 +5159,6 @@
       "path": "~/Circuit/Basic"
     },
     {
-      "name": "BehavioralSystemComponentCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "behavioral_system_component_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/BehavioralSystemComponentCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Behavioral"
-    },
-    {
-      "name": "BasicCircuitStubCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "basic_circuit_stub_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/BasicCircuitStubCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Basic"
-    },
-    {
-      "name": "AdvancedCircuitStubCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "advanced_circuit_stub_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AdvancedCircuitStubCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Advanced"
-    },
-    {
-      "name": "QuantumCircuitStubCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "quantum_circuit_stub_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/QuantumCircuitStubCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Quantum"
-    },
-    {
-      "name": "CerborionControlUnitCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cerborion_control_unit_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CerborionControlUnitCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionControlUnitCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_control_unit_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionControlUnitCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionControlUnitCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_control_unit_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionControlUnitCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "VoxcellCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "voxcell_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/VoxcellCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "VoxcellPrimeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "voxcell_prime_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/VoxcellPrimeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "VoxcellFocalCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "voxcell_focal_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/VoxcellFocalCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "VoxcellFocalPrimeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "voxcell_focal_prime_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/VoxcellFocalPrimeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Scorchite/Stellantis/Vox"
-    },
-    {
-      "name": "AdvancedCircuitStubBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "advanced_circuit_stub_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AdvancedCircuitStubBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Advanced"
-    },
-    {
-      "name": "BasicCircuitStubBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "basic_circuit_stub_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/BasicCircuitStubBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Basic"
-    },
-    {
-      "name": "BehavioralSystemComponentBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "behavioral_system_component_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/BehavioralSystemComponentBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Behavioral"
-    },
-    {
-      "name": "QuantumCircuitStubBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "quantum_circuit_stub_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/QuantumCircuitStubBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Circuit/Quantum"
-    },
-    {
       "name": "EngineeringWorktableCR",
       "type": "recipe",
       "compiles": true,
@@ -6893,206 +5170,6 @@
         ]
       },
       "path": "~/Tables/EngineeringWorktable"
-    },
-    {
-      "name": "CerborionControlUnitBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cerborion_control_unit_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CerborionControlUnitBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "CerborionCoreBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cerborion_core_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/CerborionCoreBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionControlUnitBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_control_unit_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionControlUnitBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionCoreBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_core_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionCoreBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionControlUnitBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_control_unit_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionControlUnitBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionCoreBMCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_core_bmcr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionCoreBMCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionBootsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_boots_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionBootsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionLeggingsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_leggings_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionLeggingsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionHelmet",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_helmet",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionHelmetProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
     },
     {
       "name": "RefinedCerborionArmor",
@@ -7110,66 +5187,6 @@
         ]
       },
       "path": "~/Ores/Cerborion"
-    },
-    {
-      "name": "RefinedCerborionSwordCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_sword_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionSwordCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionPickaxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_pickaxe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionPickaxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "RefinedCerborionShovelCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_shovel_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionShovelCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
     },
     {
       "name": "RefinedCerborionSword",
@@ -7214,26 +5231,6 @@
       "path": "~/Ores/Cerborion"
     },
     {
-      "name": "RefinedCerborionAxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "refined_cerborion_axe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/RefinedCerborionAxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
       "name": "RefinedCerborionAxe",
       "type": "tool",
       "compiles": true,
@@ -7263,121 +5260,6 @@
         ]
       },
       "path": "~/Tables/CursedTable"
-    },
-    {
-      "name": "KyaniteBlockOnBlockRightClicked",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "kyanite_block_on_block_right_clicked",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/KyaniteBlockOnBlockRightClickedProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Ores/Kyanite"
-    },
-    {
-      "name": "SynthelionSwordCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_sword_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionSwordCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionAxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_axe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionAxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionPickaxeCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_pickaxe_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionPickaxeCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionShovelCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_shovel_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionShovelCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
     },
     {
       "name": "Synthelion",
@@ -7453,86 +5335,6 @@
       "path": "~/Ores/Cerborion"
     },
     {
-      "name": "SynthelionHelmetCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_helmet_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionHelmetCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionChestplateCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_chestplate_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionChestplateCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionLeggingsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_leggings_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionLeggingsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
-      "name": "SynthelionBootsCR",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "synthelion_boots_cr",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/SynthelionBootsCRProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/Ores/Cerborion/CR"
-    },
-    {
       "name": "SkarnHillRocks",
       "type": "feature",
       "compiles": true,
@@ -7563,54 +5365,6 @@
       "path": "~/BiomeModification/Skarn"
     },
     {
-      "name": "SkarnHillSingle",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "skarn_hill_single",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/structure/skarn_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/skarn_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/structure_set/skarn_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/skarn_hill_single_skarn_single.json"
-        ]
-      },
-      "path": "~/BiomeModification/Skarn"
-    },
-    {
-      "name": "ArkosaHillSingle",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "arkosa_hill_single",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/structure/arkosa_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/structure_set/arkosa_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/arkosa_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/arkosa_hill_single_arkosa_single.json"
-        ]
-      },
-      "path": "~/BiomeModification/Arkosa"
-    },
-    {
-      "name": "PegmatiteHillSingle",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "pegmatite_hill_single",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/structure_set/pegmatite_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/pegmatite_hill_single_pegmatite_single.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/pegmatite_hill_single.json",
-          "src/main/resources/data/curseores/worldgen/structure/pegmatite_hill_single.json"
-        ]
-      },
-      "path": "~/BiomeModification/Pegmatite"
-    },
-    {
       "name": "PegmatiteHillTree",
       "type": "feature",
       "compiles": true,
@@ -7623,21 +5377,6 @@
           "src/main/resources/data/curseores/forge/biome_modifier/pegmatite_hill_tree_biome_modifier.json"
         ],
         "has_nbt_structure": true
-      },
-      "path": "~/BiomeModification/Pegmatite"
-    },
-    {
-      "name": "PegmatiteHillRocks",
-      "type": "feature",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "pegmatite_hill_rocks",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/configured_feature/pegmatite_hill_rocks.json",
-          "src/main/resources/data/curseores/forge/biome_modifier/pegmatite_hill_rocks_biome_modifier.json",
-          "src/main/resources/data/curseores/worldgen/placed_feature/pegmatite_hill_rocks.json"
-        ]
       },
       "path": "~/BiomeModification/Pegmatite"
     },
@@ -7683,21 +5422,6 @@
           "src/main/resources/data/curseores/worldgen/configured_feature/arkosa_hill_bush.json",
           "src/main/resources/data/curseores/forge/biome_modifier/arkosa_hill_bush_biome_modifier.json",
           "src/main/resources/data/curseores/worldgen/placed_feature/arkosa_hill_bush.json"
-        ]
-      },
-      "path": "~/BiomeModification/Arkosa"
-    },
-    {
-      "name": "ArkosaHillRocks",
-      "type": "feature",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "arkosa_hill_rocks",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/configured_feature/arkosa_hill_rocks.json",
-          "src/main/resources/data/curseores/worldgen/placed_feature/arkosa_hill_rocks.json",
-          "src/main/resources/data/curseores/forge/biome_modifier/arkosa_hill_rocks_biome_modifier.json"
         ]
       },
       "path": "~/BiomeModification/Arkosa"
@@ -7758,38 +5482,6 @@
           "src/main/resources/data/curseores/worldgen/placed_feature/arkosa_hill_tree_2.json",
           "src/main/resources/data/curseores/worldgen/configured_feature/arkosa_hill_tree_2.json",
           "src/main/resources/data/curseores/forge/biome_modifier/arkosa_hill_tree_2_biome_modifier.json"
-        ]
-      },
-      "path": "~/BiomeModification/Arkosa"
-    },
-    {
-      "name": "PegmatiteIslands",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "pegmatite_islands",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/template_pool/pegmatite_islands.json",
-          "src/main/resources/data/curseores/worldgen/structure/pegmatite_islands.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/pegmatite_islands_pegmatite_islands.json",
-          "src/main/resources/data/curseores/worldgen/structure_set/pegmatite_islands.json"
-        ]
-      },
-      "path": "~/BiomeModification/Pegmatite"
-    },
-    {
-      "name": "ArkosaIslands",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "arkosa_islands",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/template_pool/arkosa_islands_arkosa_islands.json",
-          "src/main/resources/data/curseores/worldgen/structure/arkosa_islands.json",
-          "src/main/resources/data/curseores/worldgen/structure_set/arkosa_islands.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/arkosa_islands.json"
         ]
       },
       "path": "~/BiomeModification/Arkosa"
@@ -7928,7 +5620,7 @@
           "src/main/resources/data/curseores/recipes/sulfur_to_sulfur_cube.json"
         ]
       },
-      "path": "~/Ores/Scorchite/Sulfur"
+      "path": "~/Ores/Sulfur"
     },
     {
       "name": "AlerceWood",
@@ -8242,41 +5934,6 @@
       "path": "~/Tree/Alerce/CR"
     },
     {
-      "name": "AlerceWoodStripped",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "alerce_wood_stripped",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/AlerceWoodStrippedProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      },
-      "path": "~/Tree/Alerce/CR"
-    },
-    {
       "name": "AlerceLeavesLootTable",
       "type": "loottable",
       "compiles": true,
@@ -8427,24 +6084,6 @@
         ]
       },
       "path": "~/BiomeModification/Skarn"
-    },
-    {
-      "name": "AlerceSapling",
-      "type": "plant",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "alerce_sapling",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/block/grower/AlerceSaplingTreeGrower.java",
-          "src/main/resources/data/curseores/loot_tables/blocks/alerce_sapling.json",
-          "src/main/resources/assets/curseores/models/item/alerce_sapling.json",
-          "src/main/resources/assets/curseores/models/block/alerce_sapling.json",
-          "src/main/java/net/mcreator/curseores/block/AlerceSaplingBlock.java",
-          "src/main/resources/assets/curseores/blockstates/alerce_sapling.json"
-        ]
-      },
-      "path": "~/Tree/Alerce"
     },
     {
       "name": "AlerceStairsE",
@@ -9531,22 +7170,6 @@
       "path": "~/BiomeModification/Pegmatite"
     },
     {
-      "name": "SkarnIslands",
-      "type": "structure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "skarn_islands",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/worldgen/structure/skarn_islands.json",
-          "src/main/resources/data/curseores/worldgen/structure_set/skarn_islands.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/skarn_islands.json",
-          "src/main/resources/data/curseores/worldgen/template_pool/skarn_islands_skarn_islands.json"
-        ]
-      },
-      "path": "~/BiomeModification/Skarn"
-    },
-    {
       "name": "ArkosaHillFlowers",
       "type": "feature",
       "compiles": true,
@@ -9622,62 +7245,6 @@
       "path": "~/BiomeModification/Arkosa"
     },
     {
-      "name": "StrippedZalynthLog",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stripped_zalynth_log",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/curseores/loot_tables/blocks/stripped_zalynth_log.json",
-          "src/main/resources/assets/curseores/models/block/stripped_zalynth_log.json",
-          "src/main/resources/assets/curseores/models/item/stripped_zalynth_log.json",
-          "src/main/resources/assets/curseores/blockstates/stripped_zalynth_log.json",
-          "src/main/java/net/mcreator/curseores/block/StrippedZalynthLogBlock.java"
-        ]
-      },
-      "path": "~/Tree/Zalynth"
-    },
-    {
-      "name": "StrippedZalynthWood",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stripped_zalynth_wood",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/curseores/block/StrippedZalynthWoodBlock.java",
-          "src/main/resources/assets/curseores/models/block/stripped_zalynth_wood.json",
-          "src/main/resources/assets/curseores/blockstates/stripped_zalynth_wood.json",
-          "src/main/resources/data/curseores/loot_tables/blocks/stripped_zalynth_wood.json",
-          "src/main/resources/assets/curseores/models/item/stripped_zalynth_wood.json"
-        ]
-      },
-      "path": "~/Tree/Zalynth"
-    },
-    {
-      "name": "StrippedZalynthWoodE",
-      "type": "itemextension",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stripped_zalynth_wood_e",
-      "metadata": {
-        "files": []
-      },
-      "path": "~/Tree/Zalynth/Burn"
-    },
-    {
-      "name": "StrippedZalynthLogE",
-      "type": "itemextension",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "stripped_zalynth_log_e",
-      "metadata": {
-        "files": []
-      },
-      "path": "~/Tree/Zalynth/Burn"
-    },
-    {
       "name": "LirionLeavesAdditionalHarvestCondition",
       "type": "procedure",
       "compiles": true,
@@ -9745,41 +7312,6 @@
         ],
         "files": [
           "src/main/java/net/mcreator/curseores/procedures/ZalynthLeavesAdditionalHarvestConditionProcedure.java"
-        ]
-      },
-      "path": "~/Tree/Zalynth"
-    },
-    {
-      "name": "ZalynthWoodStripped",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "zalynth_wood_stripped",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/net/mcreator/curseores/procedures/ZalynthWoodStrippedProcedure.java"
         ]
       },
       "path": "~/Tree/Zalynth"
@@ -10192,20 +7724,6 @@
         ]
       },
       "path": "~/Fluid/SolshadeEssence"
-    },
-    {
-      "name": "Solaris",
-      "type": "item",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "solaris",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/curseores/models/item/solaris.json",
-          "src/main/java/net/mcreator/curseores/item/SolarisItem.java"
-        ]
-      },
-      "path": "~/Fluid/SolarisExtract"
     },
     {
       "name": "MysticalWater",
@@ -10839,14 +8357,665 @@
         ]
       },
       "path": "~/Catalysts/Ethernium"
+    },
+    {
+      "name": "AwakenedCatalystTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "awakened_catalyst_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/AwakenedCatalystTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Catalysts/Awakened"
+    },
+    {
+      "name": "ImmortalCatalystTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "immortal_catalyst_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/ImmortalCatalystTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Catalysts/Immortal"
+    },
+    {
+      "name": "ChaoticCatalystTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chaotic_catalyst_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/ChaoticCatalystTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Catalysts/Chaotic"
+    },
+    {
+      "name": "CelestialCatalystTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "celestial_catalyst_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/CelestialCatalystTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Catalysts/Celestial"
+    },
+    {
+      "name": "ImmutableIntegrityUnit",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "immutable_integrity_unit",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/curseores/item/ImmutableIntegrityUnitItem.java",
+          "src/main/resources/assets/curseores/models/item/immutable_integrity_unit.json"
+        ]
+      }
+    },
+    {
+      "name": "UpgradeSlot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "upgrade_slot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/models/item/upgrade_slot.json",
+          "src/main/java/net/mcreator/curseores/item/UpgradeSlotItem.java"
+        ]
+      }
+    },
+    {
+      "name": "IntegrityUnit",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "integrity_unit",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/models/item/integrity_unit.json",
+          "src/main/java/net/mcreator/curseores/item/IntegrityUnitItem.java"
+        ]
+      }
+    },
+    {
+      "name": "EclipsiumBlockBlockDestroyedByPlayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eclipsium_block_block_destroyed_by_player",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/EclipsiumBlockBlockDestroyedByPlayerProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Eclipsium"
+    },
+    {
+      "name": "KyaniteChunkCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kyanite_chunk_cr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/kyanite_chunk_cr.json"
+        ]
+      },
+      "path": "~/Ores/Kyanite/CR"
+    },
+    {
+      "name": "AncientDustTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancient_dust_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/AncientDustTooltipProcedure.java"
+        ]
+      },
+      "path": "~/MoreItems"
+    },
+    {
+      "name": "MystflareDustTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mystflare_dust_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/MystflareDustTooltipProcedure.java"
+        ]
+      },
+      "path": "~/MoreItems"
+    },
+    {
+      "name": "FluidMixerCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fluid_mixer_cr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/fluid_mixer_cr.json"
+        ]
+      },
+      "path": "~/Tables/FluidMixer"
+    },
+    {
+      "name": "StellantisHelmetTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_helmet_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisHelmetTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisChestplateTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_chestplate_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisChestplateTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisLeggingsTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_leggings_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisLeggingsTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisBootsTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_boots_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisBootsTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisSwordTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_sword_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisSwordTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisAxeTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_axe_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisAxeTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisPickaxeTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_pickaxe_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisPickaxeTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "StellantisShovelTooltip",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stellantis_shovel_tooltip",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "tooltip",
+            "type": "tooltip"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/StellantisShovelTooltipProcedure.java"
+        ]
+      },
+      "path": "~/Ores/Stellantis"
+    },
+    {
+      "name": "TenoriteSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tenorite_slab",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/curseores/block/TenoriteSlabBlock.java",
+          "src/main/resources/data/curseores/loot_tables/blocks/tenorite_slab.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_slab_full.json",
+          "src/main/resources/assets/curseores/models/item/tenorite_slab.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_slab.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_slab_top.json",
+          "src/main/resources/assets/curseores/blockstates/tenorite_slab.json"
+        ]
+      },
+      "path": "~/Blocks/TenoriteBlocks"
+    },
+    {
+      "name": "TenoriteStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tenorite_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/models/block/tenorite_stairs.json",
+          "src/main/resources/assets/curseores/blockstates/tenorite_stairs.json",
+          "src/main/resources/data/curseores/loot_tables/blocks/tenorite_stairs.json",
+          "src/main/java/net/mcreator/curseores/block/TenoriteStairsBlock.java",
+          "src/main/resources/assets/curseores/models/item/tenorite_stairs.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_stairs_inner.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_stairs_outer.json"
+        ]
+      },
+      "path": "~/Blocks/TenoriteBlocks"
+    },
+    {
+      "name": "TenoriteWall",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tenorite_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/blockstates/tenorite_wall.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_wall.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_wall_inventory.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_wall_post.json",
+          "src/main/java/net/mcreator/curseores/block/TenoriteWallBlock.java",
+          "src/main/resources/data/curseores/loot_tables/blocks/tenorite_wall.json",
+          "src/main/resources/assets/curseores/models/item/tenorite_wall.json",
+          "src/main/resources/assets/curseores/models/block/tenorite_wall_side_tall.json"
+        ]
+      },
+      "path": "~/Blocks/TenoriteBlocks"
+    },
+    {
+      "name": "TSCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tscr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/tscr.json"
+        ]
+      },
+      "path": "~/Blocks/TenoriteBlocks"
+    },
+    {
+      "name": "TSlCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "t_sl_cr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/t_sl_cr.json"
+        ]
+      },
+      "path": "~/Blocks/TenoriteBlocks"
+    },
+    {
+      "name": "TWCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "twcr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/twcr.json"
+        ]
+      },
+      "path": "~/Blocks/TenoriteBlocks"
+    },
+    {
+      "name": "CrystallizedDeepslateStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystallized_deepslate_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_stairs_outer.json",
+          "src/main/resources/assets/curseores/models/item/crystallized_deepslate_stairs.json",
+          "src/main/resources/assets/curseores/blockstates/crystallized_deepslate_stairs.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_stairs.json",
+          "src/main/resources/data/curseores/loot_tables/blocks/crystallized_deepslate_stairs.json",
+          "src/main/java/net/mcreator/curseores/block/CrystallizedDeepslateStairsBlock.java",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_stairs_inner.json"
+        ]
+      },
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
+    },
+    {
+      "name": "CrystallizedDeepslateSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystallized_deepslate_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/blockstates/crystallized_deepslate_slab.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_slab.json",
+          "src/main/resources/data/curseores/loot_tables/blocks/crystallized_deepslate_slab.json",
+          "src/main/java/net/mcreator/curseores/block/CrystallizedDeepslateSlabBlock.java",
+          "src/main/resources/assets/curseores/models/item/crystallized_deepslate_slab.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_slab_full.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_slab_top.json"
+        ]
+      },
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
+    },
+    {
+      "name": "CrystallizedDeepslateWall",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystallized_deepslate_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_wall_post.json",
+          "src/main/resources/assets/curseores/models/item/crystallized_deepslate_wall.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_wall_inventory.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_wall_side_tall.json",
+          "src/main/resources/assets/curseores/blockstates/crystallized_deepslate_wall.json",
+          "src/main/resources/assets/curseores/models/block/crystallized_deepslate_wall.json",
+          "src/main/resources/data/curseores/loot_tables/blocks/crystallized_deepslate_wall.json",
+          "src/main/java/net/mcreator/curseores/block/CrystallizedDeepslateWallBlock.java"
+        ]
+      },
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
+    },
+    {
+      "name": "CDSCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cdscr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/cdscr.json"
+        ]
+      },
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
+    },
+    {
+      "name": "CDSlCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cd_sl_cr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/cd_sl_cr.json"
+        ]
+      },
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
+    },
+    {
+      "name": "CDWCR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cdwcr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/curseores/recipes/cdwcr.json"
+        ]
+      },
+      "path": "~/Blocks/CrystallizedDeepslateBlocks"
+    },
+    {
+      "name": "KoroideumFogColor",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "koroideum_fog_color",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/KoroideumFogColorProcedure.java"
+        ]
+      },
+      "path": "~/Fluid/Koroideum"
+    },
+    {
+      "name": "KoroideumFogRender",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "koroideum_fog_render",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/curseores/procedures/KoroideumFogRenderProcedure.java"
+        ]
+      },
+      "path": "~/Fluid/Koroideum"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
-    "ITEMS:mod:azurite_s": [
-      "CUSTOM:AzuriteShaft"
-    ],
     "BLOCKS:minecraft:replaceable": [
       "~CUSTOM:RefinedBoostingMixture",
       "~CUSTOM:Caustisolv",
@@ -10860,35 +9029,11 @@
       "~CUSTOM:SulfuricAcid",
       "~CUSTOM:BoostingMixture"
     ],
-    "ITEMS:mod:boots_b2": [
-      "CUSTOM:ScorchiteBootsBase"
-    ],
     "BLOCKS:minecraft:mineable/hoe": [
       "~CUSTOM:ZalynthRoots",
       "~CUSTOM:ZalynthLeaves",
       "~CUSTOM:LirionLeaves",
       "~CUSTOM:AlerceLeaves"
-    ],
-    "ITEMS:mod:sc_s": [
-      "CUSTOM:ScorchiteShard"
-    ],
-    "ITEMS:mod:circuit_stub": [
-      "CUSTOM:CircuitStub"
-    ],
-    "ITEMS:mod:stellantis": [
-      "CUSTOM:StellantisAlloy"
-    ],
-    "ITEMS:mod:raw_koroit": [
-      "CUSTOM:Koroitopal1"
-    ],
-    "ITEMS:mod:helmet_base2": [
-      "CUSTOM:ScorchiteHelmetBase"
-    ],
-    "ITEMS:mod:helmet_base1": [
-      "CUSTOM:AzuriteHelmetBase"
-    ],
-    "ITEMS:mod:refined_c": [
-      "CUSTOM:RefinedCerborion"
     ],
     "BLOCKS:minecraft:logs": [
       "CUSTOM:AlerceLog",
@@ -10897,15 +9042,6 @@
       "CUSTOM:LirionLog",
       "CUSTOM:ZalynthWood",
       "CUSTOM:ZalynthLog"
-    ],
-    "ITEMS:mod:boosting_mixture": [
-      "CUSTOM:BoostingMixture.bucket"
-    ],
-    "ITEMS:mod:quantum_circuit_stub": [
-      "CUSTOM:QuantumCircuitSlub"
-    ],
-    "BLOCKS:minecraft:saplings": [
-      "~CUSTOM:AlerceSapling"
     ],
     "BLOCKS:minecraft:leaves": [
       "~CUSTOM:ZalynthLeaves",
@@ -10918,49 +9054,24 @@
       "CUSTOM:LirionPlanks",
       "CUSTOM:ZalynthPlanks"
     ],
-    "ITEMS:mod:kyanite_b": [
-      "CUSTOM:KyaniteBlock"
-    ],
-    "ITEMS:mod:synthelion_block": [
-      "CUSTOM:SynthelionBlock"
-    ],
     "BLOCKS:minecraft:needs_stone_tool": [
       "~CUSTOM:PalaLapisOre",
       "~CUSTOM:PalaIronOre"
-    ],
-    "ITEMS:mod:kyanite": [
-      "CUSTOM:Kyanite"
-    ],
-    "ITEMS:mod:koroit_metal": [
-      "CUSTOM:KoroitMetal"
-    ],
-    "ITEMS:mod:azurite_ingot": [
-      "CUSTOM:AzuriteIngot"
-    ],
-    "ITEMS:minecraft:gold_ingot": [
-      "Items.GOLD_INGOT",
-      "Items.RAW_GOLD"
-    ],
-    "ITEMS:mod:behavioral": [
-      "CUSTOM:BehavioralSystemComponent"
     ],
     "ITEMS:minecraft:axes": [
       "~CUSTOM:SynthelionAxe",
       "~CUSTOM:RefinedCerborionAxe",
       "~CUSTOM:EclipsiumAxe",
       "~CUSTOM:StellantisAxeAnimated",
+      "~CUSTOM:StellantisAxe",
       "~CUSTOM:StaffOfPower",
       "~CUSTOM:KyaniteAxe",
       "CUSTOM:KoroitAxe",
       "CUSTOM:DimmedKoroitAxe"
     ],
-    "ITEMS:mod:synthelion_control_unit": [
-      "CUSTOM:SynthelionControlUnit"
-    ],
-    "ITEMS:mod:stable_ec": [
-      "CUSTOM:Stableeclipsium"
-    ],
     "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:CrystallizedDeepslateStairs",
+      "~CUSTOM:TenoriteStairs",
       "~CUSTOM:ZalynthStairs",
       "~CUSTOM:LirionStairs",
       "~CUSTOM:AlerceStairs",
@@ -10982,16 +9093,10 @@
       "~CUSTOM:SkarnCobblestoneStairs",
       "~CUSTOM:SkarnStoneStairs"
     ],
-    "ITEMS:mod:litho": [
-      "CUSTOM:Lithoheart"
-    ],
-    "ITEMS:mod:i_catalyst": [
-      "CUSTOM:ImmortalCatalyst"
-    ],
-    "ITEMS:mod:koroit_b": [
-      "CUSTOM:KoroitMetalBlock"
-    ],
     "BLOCKS:minecraft:needs_iron_tool": [
+      "~CUSTOM:CrystallizedDeepslateWall",
+      "~CUSTOM:CrystallizedDeepslateSlab",
+      "~CUSTOM:CrystallizedDeepslateStairs",
       "~CUSTOM:KyaniteBlock",
       "~CUSTOM:AzuriteBlock",
       "~CUSTOM:PalaRedstoneOre",
@@ -11008,6 +9113,9 @@
       "~CUSTOM:Kyaniteore"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:TenoriteWall",
+      "~CUSTOM:TenoriteStairs",
+      "~CUSTOM:TenoriteSlab",
       "~CUSTOM:CerborionOre",
       "~CUSTOM:TenoriteStone",
       "~CUSTOM:DimmedKoroitBlock",
@@ -11017,22 +9125,18 @@
       "~CUSTOM:ScorchiteOre",
       "~CUSTOM:KoroitOpal"
     ],
-    "ITEMS:minecraft:gold_block": [
-      "Blocks.GOLD_BLOCK"
-    ],
-    "ITEMS:mod:r_cerborion_b": [
-      "CUSTOM:RefinedCerborionBlock"
-    ],
-    "ITEMS:mod:r_cerborion_c": [
-      "CUSTOM:RefinedCerborionCore"
-    ],
     "BLOCKS:minecraft:dirt": [
-      "CUSTOM:SkarnOvergrownStone"
-    ],
-    "ITEMS:mod:chaotic_catalyst": [
-      "CUSTOM:ChaoticCatalyst"
+      "CUSTOM:SkarnOvergrownStone",
+      "CUSTOM:ArkosaOvergrownStone",
+      "CUSTOM:PegmatiteOvergrownStone"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:CrystallizedDeepslateWall",
+      "~CUSTOM:CrystallizedDeepslateSlab",
+      "~CUSTOM:CrystallizedDeepslateStairs",
+      "~CUSTOM:TenoriteWall",
+      "~CUSTOM:TenoriteStairs",
+      "~CUSTOM:TenoriteSlab",
       "~CUSTOM:PegmatiteIronStone",
       "~CUSTOM:ArkosaMud",
       "~CUSTOM:ArkosaOvergrownStone",
@@ -11134,50 +9238,8 @@
       "~CUSTOM:CrystallizedStoneEmerald",
       "~CUSTOM:CrystallizedDeepslate",
       "~CUSTOM:Kyaniteore",
-      "CUSTOM:CerborionOre"
-    ],
-    "ITEMS:mod:cerborion_core": [
-      "CUSTOM:CerborionCore"
-    ],
-    "ITEMS:mod:r_cerborion": [
-      "CUSTOM:RawCerborion"
-    ],
-    "BLOCKS:minecraft:fences": [
-      "CUSTOM:ArkosaStone"
-    ],
-    "ITEMS:mod:boots_b1": [
-      "CUSTOM:AzuriteBootsBase"
-    ],
-    "ITEMS:mod:e_catalyst": [
-      "CUSTOM:EtherniumCatalyst"
-    ],
-    "ITEMS:mod:scroll": [
-      "CUSTOM:ScrollOfTheVeiledVaults"
-    ],
-    "ITEMS:mod:advanced_circuit_stub": [
-      "CUSTOM:EncryptedCircuitSlub"
-    ],
-    "ITEMS:mod:stick": [
-      "Items.STICK",
-      "Items.DEBUG_STICK"
-    ],
-    "ITEMS:mod:nether_star_dust": [
-      "CUSTOM:NetherStarDust"
-    ],
-    "ITEMS:mod:synthelion": [
-      "CUSTOM:SynthelionIngot"
-    ],
-    "ITEMS:minecraft:nether_star": [
-      "Items.NETHER_STAR"
-    ],
-    "ITEMS:mod:unstable_ec": [
-      "CUSTOM:Unstableeclipsium"
-    ],
-    "ITEMS:mod:scorchite": [
-      "CUSTOM:ScorchiteIngot"
-    ],
-    "ITEMS:minecraft:diamond": [
-      "Items.DIAMOND"
+      "CUSTOM:CerborionOre",
+      "CUSTOM:FluidMixer"
     ],
     "ITEMS:minecraft:brush": [
       "Items.BRUSH"
@@ -11190,19 +9252,9 @@
       "CUSTOM:DragonHeart",
       "CUSTOM:EldenGuardianEye"
     ],
-    "ITEMS:mod:a_block": [
-      "CUSTOM:AzuriteBlock"
-    ],
-    "ITEMS:mod:refined_cerborion_control_unit": [
-      "CUSTOM:RefinedCerborionControlUnit"
-    ],
-    "ITEMS:mod:cerborion_b": [
-      "CUSTOM:CerborionBlock"
-    ],
-    "ITEMS:mod:ec_block": [
-      "CUSTOM:EclipsiumBlock"
-    ],
     "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:CrystallizedDeepslateSlab",
+      "~CUSTOM:TenoriteSlab",
       "~CUSTOM:ZalynthSlab",
       "~CUSTOM:LirionSlab",
       "~CUSTOM:AlerceSlab",
@@ -11224,67 +9276,22 @@
       "~CUSTOM:SkarnCobblestoneSlab",
       "~CUSTOM:SkarnStoneSlab"
     ],
-    "ITEMS:minecraft:redstone_block": [
-      "Blocks.REDSTONE_BLOCK"
-    ],
-    "ITEMS:mod:sulfur": [
-      "CUSTOM:Sulfur"
-    ],
-    "ITEMS:minecraft:shears": [
-      "Items.SHEARS"
-    ],
-    "ITEMS:mod:synthelion_core": [
-      "CUSTOM:SynthelionCore"
-    ],
-    "ITEMS:mod:scorchite_s": [
-      "CUSTOM:ScorchiteShaft"
-    ],
-    "ITEMS:mod:reinforcement": [
-      "CUSTOM:Reinforcement"
-    ],
     "ITEMS:mod:axes_kyanite_chunk": [
       "Items.IRON_AXE",
       "Items.DIAMOND_AXE",
       "Items.NETHERITE_AXE",
       "CUSTOM:KyaniteAxe"
     ],
-    "ITEMS:minecraft:copper_block": [
-      "Blocks.COPPER_BLOCK"
-    ],
     "ITEMS:minecraft:swords": [
       "~CUSTOM:SynthelionSword",
       "~CUSTOM:RefinedCerborionSword",
       "~CUSTOM:EclipsiumSword",
       "~CUSTOM:StellantisSwordAnimated",
+      "~CUSTOM:StellantisSword",
       "~CUSTOM:KyaniteSword",
       "~CUSTOM:StaffOfPower",
       "CUSTOM:DimmedKoroitSword",
       "CUSTOM:KoroitSword"
-    ],
-    "ITEMS:mod:ancient_b": [
-      "CUSTOM:AncientBlock"
-    ],
-    "ITEMS:mod:tag": [
-      "Items.NETHERITE_UPGRADE",
-      "Items.SNOUT_ARMOR_TRIM",
-      "Items.SENTRY_ARMOR_TRIM",
-      "Items.DUNE_ARMOR_TRIM",
-      "Items.COAST_ARMOR_TRIM",
-      "Items.WILD_ARMOR_TRIM",
-      "Items.WARD_ARMOR_TRIM",
-      "Items.EYE_ARMOR_TRIM",
-      "Items.VEX_ARMOR_TRIM",
-      "Items.TIDE_ARMOR_TRIM",
-      "Items.RIB_ARMOR_TRIM",
-      "Items.SPIRE_ARMOR_TRIM",
-      "Items.WAYFINDER_ARMOR_TRIM",
-      "Items.SHAPER_ARMOR_TRIM",
-      "Items.SILENCE_ARMOR_TRIM",
-      "Items.RAISER_ARMOR_TRIM",
-      "Items.HOST_ARMOR_TRIM"
-    ],
-    "ITEMS:mod:chestplate_b2": [
-      "CUSTOM:ScorchiteChestplateBase"
     ],
     "ITEMS:minecraft:pickaxes": [
       "~CUSTOM:SynthelionPickaxe",
@@ -11292,38 +9299,13 @@
       "~CUSTOM:Eclipture",
       "~CUSTOM:EclipsiumPickaxe",
       "~CUSTOM:StellantisPickaxeAnimated",
+      "~CUSTOM:StellantisPickaxe",
       "~CUSTOM:StaffOfPower",
       "~CUSTOM:KyanitePIckaxe",
       "CUSTOM:KoroitPickaxe",
       "CUSTOM:DimmedKoroitPickaxe"
     ],
-    "ITEMS:mod:basic_circuit_stub": [
-      "CUSTOM:BasicCircuitSlub"
-    ],
-    "ITEMS:mod:cerborion": [
-      "CUSTOM:CerborionIngot"
-    ],
-    "ITEMS:mod:chestplate_b1": [
-      "CUSTOM:AzuriteChestplateBase"
-    ],
-    "ITEMS:mod:awakened_catalyst": [
-      "CUSTOM:AwakenedCatalyst"
-    ],
-    "ITEMS:mod:scorchite_b": [
-      "CUSTOM:ScorchiteBlock"
-    ],
-    "ITEMS:mod:leggings_b2": [
-      "CUSTOM:ScorchiteLeggingsBase"
-    ],
-    "ITEMS:mod:leggings_b1": [
-      "CUSTOM:AzuriteLeggingsBase"
-    ],
-    "ITEMS:mod:ancient_dust": [
-      "CUSTOM:AncientDust"
-    ],
     "BLOCKS:minecraft:mineable/axe": [
-      "~CUSTOM:StrippedZalynthWood",
-      "~CUSTOM:StrippedZalynthLog",
       "~CUSTOM:ZalynthButton",
       "~CUSTOM:ZalynthPressurePlate",
       "~CUSTOM:ZalynthFenceGate",
@@ -11352,16 +9334,12 @@
       "~CUSTOM:AlerceLog",
       "~CUSTOM:AlerceWood"
     ],
-    "ITEMS:mod:celestial_catalyst": [
-      "CUSTOM:CelestialCatalyst"
-    ],
-    "ITEMS:mod:sulfur_c": [
-      "CUSTOM:SulfurCube"
-    ],
     "BLOCKS:minecraft:mineable/shovel": [
       "~CUSTOM:SulfurBlock"
     ],
     "BLOCKS:minecraft:walls": [
+      "~CUSTOM:CrystallizedDeepslateWall",
+      "~CUSTOM:TenoriteWall",
       "~CUSTOM:PolishedLimestoneWall",
       "~CUSTOM:LimestoneWall",
       "~CUSTOM:PolishedPalaWall",
@@ -11380,17 +9358,12 @@
       "~CUSTOM:SkarnCobblestoneWall",
       "~CUSTOM:SkarnStoneWall"
     ],
-    "ITEMS:mod:sulfur_block": [
-      "CUSTOM:SulfurBlock"
-    ],
-    "ITEMS:mod:mystflare_dust": [
-      "CUSTOM:MystflareDust"
-    ],
     "ITEMS:minecraft:shovels": [
       "~CUSTOM:SynthelionShovel",
       "~CUSTOM:RefinedCerborionShovel",
       "~CUSTOM:EclipsiumShovel",
       "~CUSTOM:StellantisShovelAnimated",
+      "~CUSTOM:StellantisShovel",
       "~CUSTOM:KyaniteShover",
       "CUSTOM:KoroitShovel",
       "CUSTOM:DimmedKoroitShovel"
@@ -11403,16 +9376,12 @@
     "BLOCKS:minecraft:bamboo_plantable_on": [
       "CUSTOM:ArkosaOvergrownStone",
       "CUSTOM:ArkosaMud"
-    ],
-    "BLOCKS:minecraft:moss_replaceable": [],
-    "ITEMS:minecraft:powder_snow_walkable": [
-      "CUSTOM:KyaniteArmor.boots"
     ]
   },
   "tab_element_order": {
     "CUSTOM:CurseOres": [
-      "EngineeringWorktable",
       "CursedTable",
+      "EngineeringWorktable",
       "FluidMixer",
       "KyaniteBlock",
       "KyaniteChunk",
@@ -11455,13 +9424,11 @@
       "RefinedCerborionAxe",
       "RefinedCerborionPickaxe",
       "RefinedCerborionShovel",
-      "RefinedCerborionArmor",
       "SynthelionIngot",
       "SynthelionSword",
       "SynthelionAxe",
       "SynthelionPickaxe",
       "SynthelionShovel",
-      "Synthelion",
       "CerborionControlUnit",
       "RefinedCerborionControlUnit",
       "SynthelionControlUnit",
@@ -11477,10 +9444,8 @@
       "EclipsiumPickaxe",
       "EclipsiumShovel",
       "Eclipsium",
-      "IronStone",
       "KoroitOpal",
       "DimmedKoroitOre",
-      "PileOfIron",
       "Koroitopal1",
       "KoroitMetalBlock",
       "DimmedKoroitBlock",
@@ -11504,13 +9469,22 @@
       "MystflareDust",
       "AncientBlock",
       "AncientDust",
-      "BoostingMixture",
+      "CircuitStub",
+      "BasicCircuitSlub",
+      "EncryptedCircuitSlub",
+      "QuantumCircuitSlub",
       "BehavioralSystemComponent",
       "AegisSystemComponent",
       "OverdriveSystemComponent",
       "OpticSystemComponent",
       "Lithoheart",
       "ScrollOfTheVeiledVaults",
+      "EldenGuardianEye",
+      "WitherScale",
+      "DragonHeart",
+      "EnderDragonWing",
+      "WardenBackBone",
+      "WardenTendril",
       "EtherniumCatalyst",
       "AwakenedCatalyst",
       "ImmortalCatalyst",
@@ -11520,20 +9494,29 @@
       "SulfurCube",
       "Sulfur",
       "SulfuricAcid",
-      "EldenGuardianEye",
-      "DragonHeart",
-      "EnderDragonWing",
-      "WitherScale",
-      "WardenBackBone",
-      "WardenTendril",
-      "CircuitStub",
-      "BasicCircuitSlub",
-      "EncryptedCircuitSlub",
-      "QuantumCircuitSlub",
-      "Voxcell",
-      "VoxcellPrime",
-      "VoxcellFocal",
-      "VoxcellFocalPrime",
+      "AlerceLog",
+      "AlerceWood",
+      "AlercePlanks",
+      "AlerceStairs",
+      "AlerceSlab",
+      "AlerceFence",
+      "AlerceFenceGate",
+      "AlercePressurePlate",
+      "AlerceButton",
+      "AlerceLeaves",
+      "VintershadeBloom",
+      "LirionWood",
+      "LirionLog",
+      "LirionPlanks",
+      "LirionStairs",
+      "LirionSlab",
+      "LirionFence",
+      "LirionFenceGate",
+      "LirionPressurePlate",
+      "LirionButton",
+      "LirionLeaves",
+      "Flarebell",
+      "SolarVernix",
       "ZalynthWood",
       "ZalynthLog",
       "ZalynthPlanks",
@@ -11548,30 +9531,6 @@
       "CindrakeNoctis",
       "CindrakeSolara",
       "CindrakePyrella",
-      "LirionWood",
-      "LirionLog",
-      "LirionPlanks",
-      "LirionStairs",
-      "LirionSlab",
-      "LirionFence",
-      "LirionFenceGate",
-      "LirionPressurePlate",
-      "LirionButton",
-      "LirionLeaves",
-      "Flarebell",
-      "SolarVernix",
-      "AlerceLog",
-      "AlerceWood",
-      "AlercePlanks",
-      "AlerceStairs",
-      "AlerceSlab",
-      "AlerceFence",
-      "AlerceFenceGate",
-      "AlercePressurePlate",
-      "AlerceButton",
-      "AlerceLeaves",
-      "VintershadeBloom",
-      "AlerceSapling",
       "ArkosaOvergrownStone",
       "ArkosaMud",
       "ArkosaStone",
@@ -11586,6 +9545,37 @@
       "ArkosaBrickStairs",
       "ArkosaBrickSlab",
       "ArkosaBrickWall",
+      "CrystallizedDeepslate",
+      "CrystallizedDeepslateStairs",
+      "CrystallizedDeepslateSlab",
+      "CrystallizedDeepslateWall",
+      "CrystallizedStoneEmerald",
+      "IronStone",
+      "PileOfIron",
+      "LimestoneBlock",
+      "LimestoneStairs",
+      "LimestoneSlab",
+      "LimestoneWall",
+      "PolishedLimestone",
+      "PolishedLimestoneStairs",
+      "PolishedLimestoneSlab",
+      "PolishedLimestoneWall",
+      "PalaBlock",
+      "PalaStairs",
+      "PalaSlab",
+      "PalaWall",
+      "PolishedPala",
+      "PolishedPalaStairs",
+      "PolishedPalaSlab",
+      "PolishedPalaWall",
+      "PalaCoalOre",
+      "PalaCopperOre",
+      "PalaIronOre",
+      "PalaGoldOre",
+      "PalaLapisOre",
+      "PalaRedstoneOre",
+      "PalaDiamondOre",
+      "PalaEmeraldOre",
       "PegmatiteOvergrownStone",
       "PegmatiteStone",
       "PegmatiteStoneStairs",
@@ -11599,6 +9589,15 @@
       "PegmatiteBrickStairs",
       "PegmatiteBrickSlab",
       "PegmatiteBrickWall",
+      "PegmatiteIronStone",
+      "PermafrostBlock",
+      "PermafrostStairs",
+      "PermafrostSlab",
+      "PermafrostWall",
+      "PolishedPermafrost",
+      "PolishedPermafrostStairs",
+      "PolishedPermafrostSlab",
+      "PolishedPermafrostWall",
       "SkarnOvergrownStone",
       "SkarnStone",
       "SkarnStoneStairs",
@@ -11612,14 +9611,11 @@
       "SkarnBrickStairs",
       "SkarnBrickSlab",
       "SkarnBrickWall",
-      "LimestoneBlock",
-      "LimestoneStairs",
-      "LimestoneSlab",
-      "LimestoneWall",
-      "PolishedLimestone",
-      "PolishedLimestoneStairs",
-      "PolishedLimestoneSlab",
-      "PolishedLimestoneWall",
+      "TenoriteStone",
+      "TenoriteStairs",
+      "TenoriteSlab",
+      "TenoriteWall",
+      "PolishedThermoclineWall",
       "ThermoclineBlock",
       "ThermoclineStairs",
       "ThermoclineSlab",
@@ -11627,52 +9623,20 @@
       "PolishedThermocline",
       "PolishedThermoclineStairs",
       "PolishedThermoclineSlab",
-      "PolishedThermoclineWall",
-      "PermafrostBlock",
-      "PermafrostStairs",
-      "PermafrostSlab",
-      "PermafrostWall",
-      "PolishedPermafrost",
-      "PolishedPermafrostStairs",
-      "PolishedPermafrostSlab",
-      "PolishedPermafrostWall",
-      "PalaBlock",
-      "PalaCoalOre",
-      "PalaCopperOre",
-      "PalaIronOre",
-      "PalaGoldOre",
-      "PalaLapisOre",
-      "PalaRedstoneOre",
-      "PalaDiamondOre",
-      "PalaEmeraldOre",
-      "PalaStairs",
-      "PalaSlab",
-      "PalaWall",
-      "PolishedPala",
-      "PolishedPalaStairs",
-      "PolishedPalaSlab",
-      "PolishedPalaWall",
-      "CrystallizedDeepslate",
-      "CrystallizedStoneEmerald",
-      "TenoriteStone",
-      "StrippedZalynthLog",
-      "StrippedZalynthWood",
       "VintershadeExtract",
       "SolarisExtract",
       "PyrellaExtract",
-      "Solaris",
-      "RefinedBoostingMixture",
       "Caustisolv",
       "Koroideum",
-      "MysticalWater",
       "SolpyraEssence",
       "SolshadeEssence",
-      "PegmatiteIronStone"
+      "MysticalWater",
+      "BoostingMixture",
+      "RefinedBoostingMixture"
     ]
   },
   "language_map": {
     "en_us": {
-      "item.curseores.voxcell_focal_prime": "Voxcell Focal Prime",
       "subtitles.message_disk": "",
       "item_group.curseores.curse_ores": "CurseOres",
       "block.curseores.pala_wall": "Pala Wall",
@@ -11686,7 +9650,6 @@
       "block.curseores.skarn_brick_wall": "Skarn Brick Wall",
       "item.curseores.wither_scale": "Wither Scale",
       "item.curseores.ancient_dust": "Ancient Dust",
-      "item.curseores.voxcell_focal": "Voxcell Focal",
       "block.curseores.skarn_stone_wall": "Skarn Stone Wall",
       "item.curseores.stellantis_chestplate": "Stellantis Chestplate",
       "block.curseores.koroit_ore": "Koroit Ore",
@@ -11705,7 +9668,6 @@
       "block.curseores.iron_stone": "Iron Stone",
       "block.curseores.arkosa_stone_stairs": "Arkosa Stone Stairs",
       "item.curseores.koroit_axe": "Koroit Axe",
-      "item.curseores.koroit_armor_leggings": "Koroit Armor Leggings",
       "block.curseores.cobbled_pegmatite": "Cobbled Pegmatite",
       "block.curseores.zalynth_pressure_plate": "Zalynth Pressure Plate",
       "block.curseores.skarn_overgrown_stone": "Skarn Overgrown Stone",
@@ -11736,7 +9698,6 @@
       "block.curseores.zalynth_slab": "Zalynth Slab",
       "item.curseores.aegis_system_component": "Aegis System Component",
       "item.curseores.stellantis_sword_animated": "Stellantis Sword",
-      "item.curseores.koroit_armor_helmet": "Koroit Armor Helmet",
       "block.curseores.pegmatite_stone_wall": "Pegmatite Stone Wall",
       "item.curseores.refined_cerborion_armor_boots": "Refined Cerborion Boots",
       "block.curseores.polished_permafrost": "Polished Permafrost",
@@ -11781,7 +9742,6 @@
       "block.curseores.limestone_stairs": "Limestone Stairs",
       "block.curseores.dimmed_koroit_block": "Dimmed Koroit Block",
       "block.curseores.arkosa_brick_wall": "Arkosa Brick Wall",
-      "item.curseores.voxcell_prime": "Voxcell Prime",
       "block.curseores.alerce_leaves": "Alerce Leaves",
       "block.curseores.pala_diamond_ore.description_0": "It is only available for the full set, it is not generated.",
       "block.curseores.alerce_slab": "Alerce Slab",
@@ -11855,7 +9815,6 @@
       "item.curseores.stellantis_alloy": "Stellantis Alloy",
       "block.curseores.polished_limestone_wall": "Polished Limestone Wall",
       "item.curseores.scorchite_shaft": "Scorchite Shaft",
-      "block.curseores.alerce_sapling": "Alerce Sapling",
       "block.curseores.alerce_fence_gate": "Alerce Fence Gate",
       "block.curseores.cobbled_pegmatite_wall": "Cobbled Pegmatite Wall",
       "item.curseores.ender_dragon_wing": "Ender Dragon Wing",
@@ -11910,7 +9869,6 @@
       "block.curseores.koroit_metal_block": "Koroit Metal Block",
       "block.curseores.polished_thermocline_wall": "Polished Thermocline Wall",
       "block.curseores.polished_permafrost_stairs": "Polished Permafrost Stairs",
-      "item.curseores.voxcell": "Voxcell",
       "item.curseores.unstable_eclipsium": "Unstable Eclipsium",
       "block.curseores.skarn_brick_stairs": "Skarn Brick Stairs",
       "block.curseores.pala_redstone_ore.description_0": "It is only available for the full set, it is not generated.",
@@ -11948,15 +9906,13 @@
       "item.curseores.eclipsium_pickaxe": "Eclipsium Pickaxe",
       "block.curseores.lirion_pressure_plate": "Lirion Pressure Plate",
       "item.curseores.synthelion_boots": "Synthelion Boots",
-      "block.curseores.crystallized_stone_emerald": "Crystallized Stone Emerald",
+      "block.curseores.crystallized_stone_emerald": "Crystallized Deepslate Emerald",
       "item.curseores.scorchite_leggings_base": "Scorchite Leggings Base",
       "item.curseores.synthelion_core": "Synthelion Core",
       "item.curseores.stellantis_axe_animated": "Stellantis Axe",
       "item.curseores.synthelion_ingot": "Synthelion Ingot",
-      "item.curseores.koroit_armor_chestplate": "Koroit Armor Chestplate",
       "block.curseores.polished_pala_slab": "Polished Pala Slab",
       "item.curseores.refined_cerborion_pickaxe": "Refined Cerborion Pickaxe",
-      "item.curseores.koroit_armor_boots": "Koroit Armor Boots",
       "block.curseores.pala_emerald_ore.description_0": "It is only available for the full set, it is not generated.",
       "block.curseores.pala_block": "Pala Block",
       "item.curseores.refined_cerborion_armor_helmet": "Refined CerborionHelmet",
@@ -11968,8 +9924,6 @@
       "block.curseores.lirion_leaves": "Lirion Leaves",
       "fluid_type.curseores.boosting_mixture": "Boosting Mixture",
       "fluid_type.curseores.sulfuric_acid": "Sulfuric Acid",
-      "block.curseores.stripped_zalynth_log": "Zalynth Log",
-      "block.curseores.stripped_zalynth_wood": "Zalynth Wood",
       "block.curseores.vintershade_bloom": "Vintershade Bloom",
       "block.curseores.cindrake_noctis": "Cindrake Noctis",
       "block.curseores.cindrake_solara": "Cindrake Solara",
@@ -11996,7 +9950,6 @@
       "item.curseores.solshade_essence_bucket": "Solshade Essence Bucket",
       "fluid.curseores.solshade_essence": "Solshade Essence",
       "block.curseores.solshade_essence": "Solshade Essence",
-      "item.curseores.solaris": "Solaris",
       "fluid.curseores.mystical_water": "Mystical Water",
       "item.curseores.mystical_water_bucket": "Mystical Water Bucket",
       "fluid_type.curseores.mystical_water": "Mystical Water",
@@ -12028,7 +9981,28 @@
       "death.attack.instability_death.player": "%1$s reached critical instability whilst trying to escape %2$s",
       "death.attack.instability_death": "%1$s reached critical instability",
       "item.curseores.kyanite_pickaxe": "Kyanite Pickaxe",
-      "item.curseores.stable_eclipsium": "Stable Eclipsium"
+      "item.curseores.stable_eclipsium": "Stable Eclipsium",
+      "item.curseores.immutable_integrity_unit": "Immutable Integrity Unit",
+      "item.curseores.upgrade_slot": "Upgrade Slot",
+      "item.curseores.integrity_unit": "Integrity Unit",
+      "item.curseores.koroit_helmet": "Koroit Helmet",
+      "item.curseores.koroit_leggings": "Koroit Leggings",
+      "item.curseores.koroit_chestplate": "Koroit Chestplate",
+      "item.curseores.koroit_boots": "Koroit Boots",
+      "item.curseores.refined_cerborion_sword.description_0": "wp",
+      "item.curseores.refined_cerborion_axe.description_0": "wp",
+      "item.curseores.refined_cerborion_pickaxe.description_0": "wp",
+      "item.curseores.refined_cerborion_shovel.description_0": "wp",
+      "item.curseores.synthelion_sword.description_0": "wp",
+      "item.curseores.synthelion_axe.description_0": "wp",
+      "item.curseores.synthelion_shovel.description_0": "wp",
+      "item.curseores.synthelion_pickaxe.description_0": "wp",
+      "block.curseores.tenorite_slab": "Tenorite Slab",
+      "block.curseores.tenorite_stairs": "Tenorite Stairs",
+      "block.curseores.tenorite_wall": "Tenorite Wall",
+      "block.curseores.crystallized_deepslate_stairs": "Crystallized Deepslate Stairs",
+      "block.curseores.crystallized_deepslate_slab": "Crystallized Deepslate Slab",
+      "block.curseores.crystallized_deepslate_wall": "Crystallized Deepslate Wall"
     }
   },
   "metadata": {
@@ -12131,6 +10105,14 @@
           },
           {
             "name": "IronStone",
+            "children": []
+          },
+          {
+            "name": "TenoriteBlocks",
+            "children": []
+          },
+          {
+            "name": "CrystallizedDeepslateBlocks",
             "children": []
           }
         ]
@@ -12330,56 +10312,18 @@
               {
                 "name": "CR",
                 "children": []
-              },
-              {
-                "name": "JEI",
-                "children": []
               }
             ]
           },
           {
             "name": "Scorchite",
-            "children": [
-              {
-                "name": "CR",
-                "children": []
-              },
-              {
-                "name": "JEI",
-                "children": []
-              },
-              {
-                "name": "Stellantis",
-                "children": [
-                  {
-                    "name": "CR",
-                    "children": []
-                  },
-                  {
-                    "name": "JEI",
-                    "children": []
-                  },
-                  {
-                    "name": "Vox",
-                    "children": []
-                  }
-                ]
-              },
-              {
-                "name": "Sulfur",
-                "children": []
-              }
-            ]
+            "children": []
           },
           {
             "name": "Eclipsium",
             "children": [
               {
                 "name": "CR",
-                "children": []
-              },
-              {
-                "name": "JEI",
                 "children": []
               },
               {
@@ -12394,10 +10338,6 @@
               {
                 "name": "CR",
                 "children": []
-              },
-              {
-                "name": "JEI",
-                "children": []
               }
             ]
           },
@@ -12406,10 +10346,6 @@
             "children": [
               {
                 "name": "CR",
-                "children": []
-              },
-              {
-                "name": "JEI",
                 "children": []
               }
             ]
@@ -12420,12 +10356,21 @@
               {
                 "name": "CR",
                 "children": []
-              },
+              }
+            ]
+          },
+          {
+            "name": "Stellantis",
+            "children": [
               {
-                "name": "JEI",
+                "name": "CR",
                 "children": []
               }
             ]
+          },
+          {
+            "name": "Sulfur",
+            "children": []
           }
         ]
       }

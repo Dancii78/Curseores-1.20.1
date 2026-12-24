@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "ddd"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "b": {
+      "item": "minecraft:green_wool"
+    },
+    "c": {
+      "tag": "forge:stained_glass"
+    },
+    "d": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "item": "curseores:fluid_mixer",
+    "count": 1
+  }
+}

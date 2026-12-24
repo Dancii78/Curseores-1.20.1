@@ -1,0 +1,8 @@
+{
+  "_fv": 79,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">graphic_compute_fogcolor</field><next><block type=\"controls_if\"><value name=\"IF0\"><block type=\"compare_mcblocks\"><value name=\"a\"><block type=\"world_data_blockat\" inline=\"false\"><value name=\"x\"><block type=\"graphic_get_camerapositionx\"></block></value><value name=\"y\"><block type=\"graphic_get_camerapositiony\"></block></value><value name=\"z\"><block type=\"graphic_get_camerapositionz\"></block></value></block></value><value name=\"b\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:Koroideum</field></block></value></block></value><statement name=\"DO0\"><block type=\"graphic_set_fogcolor\"><value name=\"color\"><block type=\"graphic_get_rgbcolor\"><value name=\"red\"><block type=\"math_number\"><field name=\"NUM\">184</field></block></value><value name=\"green\"><block type=\"math_number\"><field name=\"NUM\">85</field></block></value><value name=\"blue\"><block type=\"math_number\"><field name=\"NUM\">83</field></block></value></block></value></block></statement></block></next></block></xml>",
+    "skipDependencyNullCheck": false
+  }
+}

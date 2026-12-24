@@ -1,0 +1,19 @@
+{
+  "type": "curseores:curse_table",
+  "mode": "apply_immutable",
+  "ingredients": [
+    { "tag": "minecraft:tools", "role": "base" },
+    { "item": "curseores:immutable_integrity_unit", "role": "upgrade" },
+    { "item": "minecraft:diamond" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:redstone" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" }
+  ],
+  "result": { "dynamic": "base" }
+}

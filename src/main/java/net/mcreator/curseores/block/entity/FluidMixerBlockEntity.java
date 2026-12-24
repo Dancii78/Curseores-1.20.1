@@ -26,6 +26,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.SimpleContainer;
 
+import net.mcreator.curseores.block.FluidMixerBlock;
 import net.mcreator.curseores.world.inventory.FluidMixerGUIMenu;
 import net.mcreator.curseores.init.CurseoresModBlockEntities;
 import net.mcreator.curseores.init.CurseoresModRecipes;
@@ -249,72 +250,181 @@ public class FluidMixerBlockEntity extends RandomizableContainerBlockEntity impl
 
 
     // --- Capability kezelés ---
+    // Null side (GUI / generic access): all tanks.  Pipes of other mods:
+    //   left side  (seen from the front, where the middle tank is) -> tank A, input only
+    //   right side                                                 -> tank B, input only
+    //   bottom                                                     -> tank C (output), drain only
+    private final LazyOptional<IFluidHandler> allHandler = LazyOptional.of(() -> new AllTanksHandler());
+    private final LazyOptional<IFluidHandler> leftInputHandler = LazyOptional.of(() -> new InputOnlyHandler(tankA));
+    private final LazyOptional<IFluidHandler> rightInputHandler = LazyOptional.of(() -> new InputOnlyHandler(tankB));
+    private final LazyOptional<IFluidHandler> outputHandler = LazyOptional.of(() -> new OutputOnlyHandler(tankC));
+
     @Override
     public <T> LazyOptional<T> getCapability(Capability<T> capability, @Nullable Direction facing) {
         if (!this.remove && capability == ForgeCapabilities.FLUID_HANDLER) {
-            return LazyOptional.of(() -> new IFluidHandler() {
-                @Override
-                public int getTanks() {
-                    return 3;
-                }
-
-                @Override
-                public FluidStack getFluidInTank(int tank) {
-                    return switch (tank) {
-                        case 0 -> tankA.getFluid();
-                        case 1 -> tankB.getFluid();
-                        case 2 -> tankC.getFluid();
-                        default -> FluidStack.EMPTY;
-                    };
-                }
-
-                @Override
-                public int getTankCapacity(int tank) {
-                    return switch (tank) {
-                        case 0 -> tankA.getCapacity();
-                        case 1 -> tankB.getCapacity();
-                        case 2 -> tankC.getCapacity();
-                        default -> 0;
-                    };
-                }
-
-                @Override
-                public boolean isFluidValid(int tank, FluidStack stack) {
-                    return true;
-                }
-
-                @Override
-                public int fill(FluidStack resource, FluidAction action) {
-                    if (resource.isEmpty()) return 0;
-
-                    // Elsődlegesen próbáljon azonos típusú tankba tölteni
-                    if (tankA.isEmpty() || tankA.getFluid().isFluidEqual(resource)) return tankA.fill(resource, action);
-                    if (tankB.isEmpty() || tankB.getFluid().isFluidEqual(resource)) return tankB.fill(resource, action);
-
-                    // Output tankba csak recept tölthet
-                    return 0;
-                }
-
-                @Override
-                public FluidStack drain(FluidStack resource, FluidAction action) {
-                    if (tankA.getFluid().isFluidEqual(resource)) return tankA.drain(resource, action);
-                    if (tankB.getFluid().isFluidEqual(resource)) return tankB.drain(resource, action);
-                    if (tankC.getFluid().isFluidEqual(resource)) return tankC.drain(resource, action);
-                    return FluidStack.EMPTY;
-                }
-
-                @Override
-                public FluidStack drain(int maxDrain, FluidAction action) {
-                    if (!tankA.isEmpty()) return tankA.drain(maxDrain, action);
-                    if (!tankB.isEmpty()) return tankB.drain(maxDrain, action);
-                    if (!tankC.isEmpty()) return tankC.drain(maxDrain, action);
-                    return FluidStack.EMPTY;
-                }
-            }).cast();
+            if (facing == null)
+                return allHandler.cast();
+            if (facing == Direction.DOWN)
+                return outputHandler.cast();
+            BlockState state = this.getBlockState();
+            if (state.hasProperty(FluidMixerBlock.FACING)) {
+                Direction front = state.getValue(FluidMixerBlock.FACING);
+                if (facing == front.getClockWise())
+                    return leftInputHandler.cast();
+                if (facing == front.getCounterClockWise())
+                    return rightInputHandler.cast();
+            }
+            return LazyOptional.empty();
         }
         if (!this.remove && facing != null && capability == ForgeCapabilities.ITEM_HANDLER)
             return handlers[facing.ordinal()].cast();
         return super.getCapability(capability, facing);
+    }
+
+    /** All three tanks, used when no side is given. */
+    private class AllTanksHandler implements IFluidHandler {
+        @Override
+        public int getTanks() {
+            return 3;
+        }
+
+        @Override
+        public FluidStack getFluidInTank(int tank) {
+            return switch (tank) {
+                case 0 -> tankA.getFluid();
+                case 1 -> tankB.getFluid();
+                case 2 -> tankC.getFluid();
+                default -> FluidStack.EMPTY;
+            };
+        }
+
+        @Override
+        public int getTankCapacity(int tank) {
+            return switch (tank) {
+                case 0 -> tankA.getCapacity();
+                case 1 -> tankB.getCapacity();
+                case 2 -> tankC.getCapacity();
+                default -> 0;
+            };
+        }
+
+        @Override
+        public boolean isFluidValid(int tank, FluidStack stack) {
+            return true;
+        }
+
+        @Override
+        public int fill(FluidStack resource, FluidAction action) {
+            if (resource.isEmpty()) return 0;
+            if (tankA.isEmpty() || tankA.getFluid().isFluidEqual(resource)) return tankA.fill(resource, action);
+            if (tankB.isEmpty() || tankB.getFluid().isFluidEqual(resource)) return tankB.fill(resource, action);
+            // The output tank can only be filled by a recipe.
+            return 0;
+        }
+
+        @Override
+        public FluidStack drain(FluidStack resource, FluidAction action) {
+            if (tankA.getFluid().isFluidEqual(resource)) return tankA.drain(resource, action);
+            if (tankB.getFluid().isFluidEqual(resource)) return tankB.drain(resource, action);
+            if (tankC.getFluid().isFluidEqual(resource)) return tankC.drain(resource, action);
+            return FluidStack.EMPTY;
+        }
+
+        @Override
+        public FluidStack drain(int maxDrain, FluidAction action) {
+            if (!tankA.isEmpty()) return tankA.drain(maxDrain, action);
+            if (!tankB.isEmpty()) return tankB.drain(maxDrain, action);
+            if (!tankC.isEmpty()) return tankC.drain(maxDrain, action);
+            return FluidStack.EMPTY;
+        }
+    }
+
+    /** One input tank that pipes can fill but not drain. */
+    private static class InputOnlyHandler implements IFluidHandler {
+        private final FluidTank tank;
+
+        InputOnlyHandler(FluidTank tank) {
+            this.tank = tank;
+        }
+
+        @Override
+        public int getTanks() {
+            return 1;
+        }
+
+        @Override
+        public FluidStack getFluidInTank(int index) {
+            return tank.getFluid();
+        }
+
+        @Override
+        public int getTankCapacity(int index) {
+            return tank.getCapacity();
+        }
+
+        @Override
+        public boolean isFluidValid(int index, FluidStack stack) {
+            return tank.isFluidValid(stack);
+        }
+
+        @Override
+        public int fill(FluidStack resource, FluidAction action) {
+            return tank.fill(resource, action);
+        }
+
+        @Override
+        public FluidStack drain(FluidStack resource, FluidAction action) {
+            return FluidStack.EMPTY;
+        }
+
+        @Override
+        public FluidStack drain(int maxDrain, FluidAction action) {
+            return FluidStack.EMPTY;
+        }
+    }
+
+    /** The output tank: can only be emptied (from the bottom), never filled from outside. */
+    private static class OutputOnlyHandler implements IFluidHandler {
+        private final FluidTank tank;
+
+        OutputOnlyHandler(FluidTank tank) {
+            this.tank = tank;
+        }
+
+        @Override
+        public int getTanks() {
+            return 1;
+        }
+
+        @Override
+        public FluidStack getFluidInTank(int index) {
+            return tank.getFluid();
+        }
+
+        @Override
+        public int getTankCapacity(int index) {
+            return tank.getCapacity();
+        }
+
+        @Override
+        public boolean isFluidValid(int index, FluidStack stack) {
+            return false;
+        }
+
+        @Override
+        public int fill(FluidStack resource, FluidAction action) {
+            return 0;
+        }
+
+        @Override
+        public FluidStack drain(FluidStack resource, FluidAction action) {
+            return tank.drain(resource, action);
+        }
+
+        @Override
+        public FluidStack drain(int maxDrain, FluidAction action) {
+            return tank.drain(maxDrain, action);
+        }
     }
 
     @Override
@@ -322,6 +432,10 @@ public class FluidMixerBlockEntity extends RandomizableContainerBlockEntity impl
         super.setRemoved();
         for (LazyOptional<? extends IItemHandler> handler : handlers)
             handler.invalidate();
+        allHandler.invalidate();
+        leftInputHandler.invalidate();
+        rightInputHandler.invalidate();
+        outputHandler.invalidate();
     }
 
 @Override

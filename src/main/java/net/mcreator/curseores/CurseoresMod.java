@@ -46,21 +46,17 @@ public class CurseoresMod {
 		// End of user code block mod constructor
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = context.getModEventBus();
-
 		CurseoresModBlocks.REGISTRY.register(bus);
 		CurseoresModBlockEntities.REGISTRY.register(bus);
 		CurseoresModItems.REGISTRY.register(bus);
-
 		CurseoresModTabs.REGISTRY.register(bus);
-
 		StructureFeature.REGISTRY.register(bus);
 		CurseoresModMobEffects.REGISTRY.register(bus);
-
 		CurseoresModMenus.REGISTRY.register(bus);
 		CurseoresModFluids.REGISTRY.register(bus);
 		CurseoresModFluidTypes.REGISTRY.register(bus);
-
 		// Start of user code block mod init
+		net.mcreator.curseores.worldgen.OceanRocksRegistry.register(bus);
 		// End of user code block mod init
 	}
 

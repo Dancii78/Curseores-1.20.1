@@ -1,0 +1,13 @@
+{
+  "type": "curseores:curse_table",
+  "mode": "apply_integrity",
+  "ingredients": [
+    { "tag": "forge:armors", "role": "base" },
+    { "item": "curseores:integrity_unit", "role": "upgrade" },
+
+    { "item": "minecraft:diamond" },
+    { "item": "minecraft:redstone" },
+    { "item": "minecraft:iron_ingot" }
+  ],
+  "result": { "dynamic": "base" }
+}

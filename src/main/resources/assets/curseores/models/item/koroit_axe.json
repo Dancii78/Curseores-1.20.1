@@ -2,13 +2,5 @@
   "parent": "item/handheld",
   "textures": {
     "layer0": "curseores:item/koroit_axe"
-  },
-  "overrides": [
-    {
-      "predicate": {
-        "broken": 1
-      },
-      "model": "curseores:item/dimmed_koroit_axe"
-    }
-  ]
+  }
 }

@@ -18,8 +18,8 @@ public class KoroideumFluidType extends FluidType {
 	@Override
 	public void initializeClient(Consumer<IClientFluidTypeExtensions> consumer) {
 		consumer.accept(new IClientFluidTypeExtensions() {
-			private static final ResourceLocation STILL_TEXTURE = ResourceLocation.parse("minecraft:block/brain_coral_block");
-			private static final ResourceLocation FLOWING_TEXTURE = ResourceLocation.parse("minecraft:block/brain_coral_block");
+			private static final ResourceLocation STILL_TEXTURE = ResourceLocation.parse("curseores:block/koroideum_still");
+			private static final ResourceLocation FLOWING_TEXTURE = ResourceLocation.parse("curseores:block/koroideum_flow");
 
 			@Override
 			public ResourceLocation getStillTexture() {

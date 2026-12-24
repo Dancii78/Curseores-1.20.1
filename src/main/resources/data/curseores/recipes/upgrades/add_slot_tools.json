@@ -1,0 +1,20 @@
+{
+  "type": "curseores:curse_table",
+  "mode": "add_slot",
+  "ingredients": [
+    { "tag": "minecraft:tools", "role": "base" },
+    { "item": "curseores:upgrade_slot", "role": "upgrade" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:diamond" },
+    { "item": "minecraft:redstone" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" }
+  ],
+  "fluid": { "fluid": "minecraft:water", "amount": 1000 },
+  "result": { "dynamic": "base" }
+}

@@ -8,9 +8,12 @@
     "texture": "refined_cerborion_pickaxe",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
+    "guiTexture": "",
     "name": "Refined Cerborion Pickaxe",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "wp"
+      ]
     },
     "creativeTabs": [
       {

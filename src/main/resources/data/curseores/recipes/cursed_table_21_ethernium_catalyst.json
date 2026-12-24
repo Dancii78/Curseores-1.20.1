@@ -1,0 +1,32 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:azurite_block"
+    },
+    "B": {
+      "item": "curseores:lithoheart",
+      "consume": false
+    },
+    "C": {
+      "item": "curseores:sulfur_cube"
+    },
+    "D": {
+      "item": "curseores:ancient_dust"
+    },
+    "E": {
+      "item": "curseores:scroll_of_the_veiled_vaults",
+      "consume": false
+    }
+  },
+  "result": {
+    "item": "curseores:ethernium_catalyst",
+    "count": 1
+  }
+}

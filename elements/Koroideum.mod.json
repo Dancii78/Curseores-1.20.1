@@ -4,8 +4,8 @@
   "definition": {
     "name": "Koroideum",
     "bucketName": "Koroideum Bucket",
-    "textureStill": "minecraft:brain_coral_block",
-    "textureFlowing": "minecraft:brain_coral_block",
+    "textureStill": "koroideum_still",
+    "textureFlowing": "koroideum_flow",
     "textureRenderOverlay": "",
     "hasFog": false,
     "fogStartDistance": {

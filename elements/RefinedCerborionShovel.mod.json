@@ -8,9 +8,12 @@
     "texture": "refined_cerborion_shovel",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
+    "guiTexture": "",
     "name": "Refined Cerborion Shovel",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "wp"
+      ]
     },
     "creativeTabs": [
       {

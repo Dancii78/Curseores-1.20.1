@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/tenorite_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/tenorite_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/tenorite_slab_full"
+    }
+  }
+}

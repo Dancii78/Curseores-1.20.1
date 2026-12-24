@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      {
+        "value": "CUSTOM:CrystallizedDeepslate"
+      }
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": {
+      "value": "CUSTOM:CrystallizedDeepslate"
+    },
+    "stoneCuttingReturnStack": {
+      "value": "CUSTOM:CrystallizedDeepslateSlab"
+    },
+    "name": "cd_sl_cr",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "ABA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:azurite_ingot"
+    },
+    "B": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "curseores:azurite_shaft",
+    "count": 3
+  }
+}

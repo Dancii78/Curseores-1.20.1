@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "curseores:item/koroit_axe",
+    "layer1": "curseores:item/koroit_axe_glow"
+  }
+}

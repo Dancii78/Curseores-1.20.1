@@ -1,0 +1,23 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:ancient_dust"
+    }
+  },
+  "extras": {
+    "3": {
+      "item": "curseores:mystflare_dust"
+    }
+  },
+  "result": {
+    "item": "curseores:ancient_block",
+    "count": 1
+  }
+}

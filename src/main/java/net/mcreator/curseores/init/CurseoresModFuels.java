@@ -68,9 +68,5 @@ public class CurseoresModFuels {
 			event.setBurnTime(150);
 		else if (itemstack.getItem() == CurseoresModBlocks.LIRION_WOOD.get().asItem())
 			event.setBurnTime(300);
-		else if (itemstack.getItem() == CurseoresModBlocks.STRIPPED_ZALYNTH_WOOD.get().asItem())
-			event.setBurnTime(300);
-		else if (itemstack.getItem() == CurseoresModBlocks.STRIPPED_ZALYNTH_LOG.get().asItem())
-			event.setBurnTime(300);
 	}
 }

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "curseores:ocean_rocks_skarn",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "curseores:noise_spread",
+    "spacing": 7,
+    "separation": 3,
+    "salt": 730112443,
+    "zone_scale": 1400.0,
+    "zone_min": -0.35,
+    "zone_max": 0.2,
+    "base_chance": 0.2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "curseores:block/crystallizedstone",
+    "particle": "curseores:block/crystallizedstone"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,33 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:koroit_metal"
+    },
+    "B": {
+      "item": "curseores:refined_cerborion_block"
+    },
+    "C": {
+      "item": "curseores:ancient_dust"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    },
+    "3": {
+      "item": "curseores:scorchite_block"
+    }
+  },
+  "result": {
+    "item": "curseores:synthelion_block",
+    "count": 1
+  }
+}

@@ -10,11 +10,7 @@
     "textureLeggings": "minecraft:empty_armor_slot_leggings",
     "enableBoots": true,
     "textureBoots": "minecraft:empty_armor_slot_boots",
-    "creativeTabs": [
-      {
-        "value": "CUSTOM:CurseOres"
-      }
-    ],
+    "creativeTabs": [],
     "armorTextureFile": "eclipsium",
     "helmetName": "Refined CerborionHelmet",
     "bodyName": "Refined Cerborion Chestplate",

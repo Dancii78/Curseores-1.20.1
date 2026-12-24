@@ -1,7 +1,7 @@
 {
   "type": "curseores:fluid_mixing",
   "ingredients": [
-  { "item": "curseores:koroit_metal_block" }
+  { "item": "curseores:koroit_metal" }
   ],
   "fluid_input_a": {
     "fluid": "curseores:sulfuric_acid",

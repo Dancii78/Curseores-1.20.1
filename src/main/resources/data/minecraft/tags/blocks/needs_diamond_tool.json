@@ -3,10 +3,13 @@
   "values": [
     "curseores:tenorite_stone",
     "curseores:scorchite_ore",
+    "curseores:tenorite_stairs",
+    "curseores:tenorite_slab",
     "curseores:dimmed_koroit_block",
     "curseores:koroit_metal_block",
     "curseores:ancient_block",
     "curseores:koroit_ore",
+    "curseores:tenorite_wall",
     "curseores:cerborion_ore",
     "curseores:eclipsium_block"
   ]

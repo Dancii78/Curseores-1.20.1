@@ -1,0 +1,24 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    " A ",
+    "BAB",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:raw_koroit"
+    },
+    "B": {
+      "item": "curseores:reinforcement"
+    },
+    "C": {
+      "item": "curseores:sulfur"
+    }
+  },
+  "result": {
+    "item": "curseores:koroit_metal",
+    "count": 1
+  }
+}

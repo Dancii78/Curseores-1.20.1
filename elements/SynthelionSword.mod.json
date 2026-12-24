@@ -8,9 +8,12 @@
     "texture": "synthelion_sword",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
+    "guiTexture": "",
     "name": "Synthelion Sword",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "wp"
+      ]
     },
     "creativeTabs": [
       {

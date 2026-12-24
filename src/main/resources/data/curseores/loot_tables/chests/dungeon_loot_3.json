@@ -362,7 +362,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:koroit_armor_boots",
+          "name": "curseores:koroit_boots",
           "weight": 5,
           "functions": [
             {
@@ -384,7 +384,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:koroit_armor_helmet",
+          "name": "curseores:koroit_helmet",
           "weight": 5,
           "functions": [
             {

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "curseores:item/koroit_helmet",
+    "layer1": "curseores:item/koroit_helmet_glow"
+  }
+}

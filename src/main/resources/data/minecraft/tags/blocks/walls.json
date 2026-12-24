@@ -3,6 +3,7 @@
   "values": [
     "curseores:arkosa_brick_wall",
     "curseores:arkosa_stone_wall",
+    "curseores:crystallized_deepslate_wall",
     "curseores:pegmatite_stone_wall",
     "curseores:cobbled_arkosa_wall",
     "curseores:polished_thermocline_wall",
@@ -16,6 +17,7 @@
     "curseores:thermocline_wall",
     "curseores:polished_limestone_wall",
     "curseores:polished_permafrost_wall",
+    "curseores:tenorite_wall",
     "curseores:pala_wall",
     "curseores:permafrost_wall"
   ]

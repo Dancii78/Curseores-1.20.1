@@ -5,7 +5,11 @@
   "compatibilityLevel": "JAVA_17",
   "mixins": [
       "CurseoresModRepairItemRecipeMixin",
-      "NoiseGeneratorSettingsAccess"  ],
+      "NoiseGeneratorSettingsAccess",
+      "BrokenEnchantMixin",
+      "ExperienceOrbMendingBlockMixin"	  ],
+	  "client": [],
+      "server": [],
   "injectors": {
     "defaultRequire": 1
   }

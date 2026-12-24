@@ -1,0 +1,31 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:kyanite"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:ethernium_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:scroll_of_the_veiled_vaults",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:azurite_chestplate_base"
+    }
+  },
+  "result": {
+    "item": "curseores:kyanite_armor_chestplate",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "   ",
+    "AAA",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:scorchite_ingot"
+    }
+  },
+  "extras": {
+    "2": {
+      "item": "curseores:scroll_of_the_veiled_vaults",
+      "consume": false
+    }
+  },
+  "result": {
+    "item": "curseores:scorchite_helmet_base",
+    "count": 1
+  }
+}

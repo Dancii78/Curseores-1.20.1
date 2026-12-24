@@ -1,0 +1,38 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "AA ",
+    "AB ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:stellantis_alloy"
+    },
+    "B": {
+      "item": "curseores:scorchite_shaft"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:chaotic_catalyst",
+      "damage": 1
+    },
+    "1": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:lithoheart",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:ancient_dust"
+    }
+  },
+  "result": {
+    "item": "curseores:stellantis_axe",
+    "count": 1
+  }
+}

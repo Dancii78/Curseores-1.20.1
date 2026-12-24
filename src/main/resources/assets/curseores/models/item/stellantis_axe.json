@@ -2,13 +2,5 @@
   "parent": "item/handheld",
   "textures": {
     "layer0": "curseores:item/stellantis_axe"
-  },
-  "overrides": [
-    {
-      "predicate": {
-        "kinetivox_active": 1
-      },
-      "model": "curseores:item/stellantis_axe_animated"
-    }
-  ]
+  }
 }

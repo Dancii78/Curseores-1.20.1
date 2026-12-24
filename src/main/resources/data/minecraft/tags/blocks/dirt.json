@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "curseores:skarn_overgrown_stone"
+    "curseores:arkosa_overgrown_stone",
+    "curseores:skarn_overgrown_stone",
+    "curseores:pegmatite_overgrown_stone"
   ]
 }

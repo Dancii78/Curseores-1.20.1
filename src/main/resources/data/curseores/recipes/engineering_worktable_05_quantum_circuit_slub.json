@@ -1,0 +1,38 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:refined_cerborion"
+    },
+    "B": {
+      "item": "curseores:encrypted_circuit_slub"
+    },
+    "C": {
+      "item": "curseores:nether_star_dust"
+    }
+  },
+  "extras": {
+    "0": {
+      "tag": "minecraft:axes",
+      "damage": 1
+    },
+    "1": {
+      "item": "minecraft:shears",
+      "damage": 1
+    },
+    "2": {
+      "item": "minecraft:brush",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:quantum_circuit_slub",
+    "count": 1
+  }
+}

@@ -1,5 +1,5 @@
 {
   "textures": {
-    "particle": "minecraft:block/brain_coral_block"
+    "particle": "curseores:block/koroideum_still"
   }
 }

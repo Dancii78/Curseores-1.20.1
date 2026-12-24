@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "curseores:block/tenorite_stone",
+    "bottom": "curseores:block/tenorite_stone",
+    "top": "curseores:block/tenorite_stone",
+    "side": "curseores:block/tenorite_stone"
+  },
+  "render_type": "solid"
+}

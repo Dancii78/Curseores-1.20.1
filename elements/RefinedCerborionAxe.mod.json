@@ -8,9 +8,12 @@
     "texture": "refined_cerborion_axe",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
+    "guiTexture": "",
     "name": "Refined Cerborion Axe",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "wp"
+      ]
     },
     "creativeTabs": [
       {

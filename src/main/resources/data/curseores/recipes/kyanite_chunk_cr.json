@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 4,
+  "ingredient": {
+    "item": "curseores:kyanite_block"
+  },
+  "result": "curseores:kyanite_chunk"
+}

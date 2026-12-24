@@ -1,0 +1,38 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    " A ",
+    " A ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:refined_cerborion"
+    },
+    "B": {
+      "item": "curseores:azurite_shaft"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:chaotic_catalyst",
+      "damage": 1
+    },
+    "1": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:lithoheart",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:mystflare_dust"
+    }
+  },
+  "result": {
+    "item": "curseores:refined_cerborion_sword",
+    "count": 1
+  }
+}

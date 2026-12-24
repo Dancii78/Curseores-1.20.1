@@ -1,0 +1,24 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "CBC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:sulfur_cube"
+    },
+    "B": {
+      "item": "curseores:scorchite_shard"
+    },
+    "C": {
+      "item": "curseores:reinforcement"
+    }
+  },
+  "result": {
+    "item": "curseores:scorchite_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:kyanite_block"
+    },
+    "B": {
+      "item": "curseores:ethernium_catalyst",
+      "damage": 1
+    },
+    "C": {
+      "item": "curseores:ancient_dust"
+    }
+  },
+  "result": {
+    "item": "curseores:awakened_catalyst",
+    "count": 1
+  }
+}

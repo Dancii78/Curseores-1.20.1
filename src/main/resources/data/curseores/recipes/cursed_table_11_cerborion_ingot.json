@@ -1,0 +1,27 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABC",
+    "D  ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:raw_cerborion"
+    },
+    "B": {
+      "item": "curseores:unstable_eclipsium"
+    },
+    "C": {
+      "item": "curseores:kyanite"
+    },
+    "D": {
+      "item": "curseores:azurite_ingot"
+    }
+  },
+  "result": {
+    "item": "curseores:cerborion_ingot",
+    "count": 1
+  }
+}

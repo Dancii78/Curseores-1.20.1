@@ -36,7 +36,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Crystallized Stone Emerald",
+    "name": "Crystallized Deepslate Emerald",
     "specialInformation": {
       "fixedValue": []
     },
@@ -112,6 +112,9 @@
     "isBonemealable": false,
     "sensitiveToVibration": false,
     "vibrationalEvents": [],
+    "vibrationSensitivityRadius": {
+      "fixedValue": 7.0
+    },
     "hasInventory": false,
     "openGUIOnRightClick": false,
     "inventorySize": 9,

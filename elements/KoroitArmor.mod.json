@@ -3,23 +3,23 @@
   "_type": "armor",
   "definition": {
     "enableHelmet": true,
-    "textureHelmet": "minecraft:barrier",
+    "textureHelmet": "koroit_helmet",
     "enableBody": true,
-    "textureBody": "minecraft:barrier",
+    "textureBody": "koroit_chestplate",
     "enableLeggings": true,
-    "textureLeggings": "minecraft:barrier",
+    "textureLeggings": "koroit_leggings",
     "enableBoots": true,
-    "textureBoots": "minecraft:barrier",
+    "textureBoots": "koroit_boots",
     "creativeTabs": [
       {
         "value": "CUSTOM:CurseOres"
       }
     ],
     "armorTextureFile": "koroit",
-    "helmetName": "Koroit Armor Helmet",
-    "bodyName": "Koroit Armor Chestplate",
-    "leggingsName": "Koroit Armor Leggings",
-    "bootsName": "Koroit Armor Boots",
+    "helmetName": "Koroit Helmet",
+    "bodyName": "Koroit Chestplate",
+    "leggingsName": "Koroit Leggings",
+    "bootsName": "Koroit Boots",
     "helmetSpecialInformation": {
       "fixedValue": []
     },

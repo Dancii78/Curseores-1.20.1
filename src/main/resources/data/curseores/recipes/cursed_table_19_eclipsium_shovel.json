@@ -1,0 +1,27 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    " A ",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:stable_eclipsium"
+    },
+    "B": {
+      "item": "curseores:scorchite_shaft"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:eclipsium_shovel",
+    "count": 1
+  }
+}

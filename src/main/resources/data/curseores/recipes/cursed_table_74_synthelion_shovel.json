@@ -1,0 +1,38 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    " A ",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:synthelion_ingot"
+    },
+    "B": {
+      "item": "curseores:scorchite_shaft"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:celestial_catalyst",
+      "damage": 1
+    },
+    "1": {
+      "item": "curseores:chaotic_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:lithoheart",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:ancient_dust"
+    }
+  },
+  "result": {
+    "item": "curseores:synthelion_shovel",
+    "count": 1
+  }
+}

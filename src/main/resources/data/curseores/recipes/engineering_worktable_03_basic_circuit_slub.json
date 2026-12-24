@@ -1,0 +1,38 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:redstone_block"
+    },
+    "B": {
+      "item": "curseores:circuit_stub"
+    },
+    "C": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "extras": {
+    "0": {
+      "tag": "minecraft:axes",
+      "damage": 1
+    },
+    "1": {
+      "item": "minecraft:shears",
+      "damage": 1
+    },
+    "2": {
+      "item": "minecraft:brush",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:basic_circuit_slub",
+    "count": 1
+  }
+}

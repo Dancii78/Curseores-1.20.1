@@ -1,0 +1,43 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:redstone_block"
+    },
+    "B": {
+      "item": "curseores:cerborion_ingot"
+    },
+    "C": {
+      "item": "curseores:basic_circuit_slub"
+    },
+    "D": {
+      "item": "curseores:behavioral_system_component"
+    },
+    "E": {
+      "item": "minecraft:copper_block"
+    },
+    "F": {
+      "item": "curseores:cerborion_block"
+    }
+  },
+  "extras": {
+    "1": {
+      "item": "minecraft:shears",
+      "damage": 1
+    }
+  },
+  "fluid": {
+    "fluid": "curseores:boosting_mixture",
+    "amount": 1000
+  },
+  "result": {
+    "item": "curseores:cerborion_control_unit",
+    "count": 3
+  }
+}

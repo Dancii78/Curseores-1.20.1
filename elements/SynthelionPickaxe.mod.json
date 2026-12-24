@@ -8,9 +8,12 @@
     "texture": "synthelion_pickaxe",
     "customModelName": "Normal",
     "blockingModelName": "Normal blocking",
+    "guiTexture": "",
     "name": "Synthelion Pickaxe",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "wp"
+      ]
     },
     "creativeTabs": [
       {

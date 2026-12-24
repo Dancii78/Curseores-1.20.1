@@ -3,9 +3,7 @@ package net.mcreator.curseores.block.entity;
 import net.minecraftforge.items.wrapper.SidedInvWrapper;
 import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.fluids.capability.templates.FluidTank;
-import net.minecraftforge.fluids.capability.wrappers.FluidBucketWrapper;
-import net.minecraftforge.fluids.capability.IFluidHandlerItem;
-import net.minecraftforge.fluids.FluidStack;
+import net.minecraftforge.fluids.capability.IFluidHandler;
 import net.minecraftforge.common.util.LazyOptional;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.common.capabilities.Capability;
@@ -13,21 +11,24 @@ import net.minecraftforge.common.capabilities.Capability;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.entity.RandomizableContainerBlockEntity;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.InteractionResult;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.inventory.AbstractContainerMenu;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.WorldlyContainer;
 import net.minecraft.world.ContainerHelper;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.Tag;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
+import net.mcreator.curseores.crafting.FluidTankHolder;
+import net.mcreator.curseores.crafting.FluidTankInteraction;
 import net.mcreator.curseores.world.inventory.EngineerWorktableGUIMenu;
 import net.mcreator.curseores.init.CurseoresModBlockEntities;
 
@@ -37,11 +38,13 @@ import java.util.stream.IntStream;
 
 import io.netty.buffer.Unpooled;
 
-public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockEntity implements WorldlyContainer {
+public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockEntity implements WorldlyContainer, FluidTankHolder {
+	public static final int TANK_CAPACITY = 6000;
+
 	private NonNullList<ItemStack> stacks = NonNullList.withSize(13, ItemStack.EMPTY);
 	private final LazyOptional<? extends IItemHandler>[] handlers = SidedInvWrapper.create(this, Direction.values());
 
-	private final FluidTank fluidTank = new FluidTank(6000) {
+	private final FluidTank fluidTank = new FluidTank(TANK_CAPACITY) {
 		@Override
 		protected void onContentsChanged() {
 			super.onContentsChanged();
@@ -50,39 +53,22 @@ public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockE
 				level.sendBlockUpdated(worldPosition, level.getBlockState(worldPosition), level.getBlockState(worldPosition), 2);
 		}
 	};
+	// one cached capability object (the old code created a new one on every call)
+	private final LazyOptional<IFluidHandler> fluidHandler = LazyOptional.of(() -> fluidTank);
 
 	public EngineeringWorktableBlockEntity(BlockPos position, BlockState state) {
 		super(CurseoresModBlockEntities.ENGINEERING_WORKTABLE.get(), position, state);
 	}
 
+	@Override
 	public FluidTank getFluidTank() {
 		return fluidTank;
 	}
 
+	/** Kept for compatibility: moves fluid between the held item and the tank. */
 	public InteractionResult onUse(Player player, InteractionHand hand) {
-		ItemStack heldItem = player.getItemInHand(hand);
-		LazyOptional<IFluidHandlerItem> fluidCap = heldItem.getCapability(ForgeCapabilities.FLUID_HANDLER_ITEM);
-
-		if (fluidCap.isPresent()) {
-			IFluidHandlerItem handler = fluidCap.orElse(null);
-			FluidStack contained = handler.drain(1000, IFluidHandlerItem.FluidAction.SIMULATE);
-			if (!contained.isEmpty()) {
-				int filled = fluidTank.fill(contained, IFluidHandlerItem.FluidAction.EXECUTE);
-				if (filled > 0) {
-					FluidStack actuallyDrained = handler.drain(filled, IFluidHandlerItem.FluidAction.EXECUTE);
-					player.setItemInHand(hand, handler.getContainer());
-					return InteractionResult.SUCCESS;
-				}
-			} else {
-				FluidStack toDrain = fluidTank.drain(1000, IFluidHandlerItem.FluidAction.SIMULATE);
-				int filled = handler.fill(toDrain, IFluidHandlerItem.FluidAction.EXECUTE);
-				if (filled > 0) {
-					fluidTank.drain(filled, IFluidHandlerItem.FluidAction.EXECUTE);
-					player.setItemInHand(hand, handler.getContainer());
-					return InteractionResult.SUCCESS;
-				}
-			}
-		}
+		if (level != null && !level.isClientSide && FluidTankInteraction.tryInteract(level, worldPosition, player, hand, fluidTank))
+			return InteractionResult.SUCCESS;
 		return InteractionResult.PASS;
 	}
 
@@ -92,8 +78,8 @@ public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockE
 		if (!this.tryLoadLootTable(compound))
 			this.stacks = NonNullList.withSize(this.getContainerSize(), ItemStack.EMPTY);
 		ContainerHelper.loadAllItems(compound, this.stacks);
-		if (compound.get("fluidTank") instanceof CompoundTag compoundTag)
-			fluidTank.readFromNBT(compoundTag);
+		if (compound.contains("fluidTank", Tag.TAG_COMPOUND))
+			fluidTank.readFromNBT(compound.getCompound("fluidTank"));
 	}
 
 	@Override
@@ -158,6 +144,7 @@ public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockE
 		this.stacks = stacks;
 	}
 
+	// last container slot (12) is reserved: the crafting result lives in the menu, not in the block
 	@Override
 	public boolean canPlaceItem(int index, ItemStack stack) {
 		return index != 12;
@@ -183,7 +170,7 @@ public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockE
 		if (!this.remove && facing != null && capability == ForgeCapabilities.ITEM_HANDLER)
 			return handlers[facing.ordinal()].cast();
 		if (!this.remove && capability == ForgeCapabilities.FLUID_HANDLER)
-			return LazyOptional.of(() -> fluidTank).cast();
+			return fluidHandler.cast();
 		return super.getCapability(capability, facing);
 	}
 
@@ -192,5 +179,6 @@ public class EngineeringWorktableBlockEntity extends RandomizableContainerBlockE
 		super.setRemoved();
 		for (LazyOptional<? extends IItemHandler> handler : handlers)
 			handler.invalidate();
+		fluidHandler.invalidate();
 	}
 }

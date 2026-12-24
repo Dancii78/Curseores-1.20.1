@@ -1,0 +1,40 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    " A ",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:ancient_dust"
+    },
+    "B": {
+      "item": "curseores:nether_star_dust"
+    },
+    "C": {
+      "tag": "curseores:vanilla_boss_drops"
+    },
+    "D": {
+      "item": "curseores:scorchite_ingot"
+    },
+    "E": {
+      "item": "curseores:reinforcement"
+    }
+  },
+  "extras": {
+    "1": {
+      "item": "minecraft:shears",
+      "damage": 1
+    }
+  },
+  "fluid": {
+    "fluid": "curseores:boosting_mixture",
+    "amount": 1000
+  },
+  "result": {
+    "item": "curseores:behavioral_system_component",
+    "count": 2
+  }
+}

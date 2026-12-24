@@ -1,0 +1,35 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:koroit_metal"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    },
+    "1": {
+      "item": "curseores:ethernium_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:scroll_of_the_veiled_vaults",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:scorchite_chestplate_base"
+    }
+  },
+  "result": {
+    "item": "curseores:koroit_chestplate",
+    "count": 1
+  }
+}

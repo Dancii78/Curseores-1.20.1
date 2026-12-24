@@ -1,7 +1,74 @@
 {
-  "variants": {
-    "": {
-      "model": "curseores:block/fluid_mixer"
-    }
-  }
+	"multipart": [
+		{
+			"when": {
+				"facing": "west"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_body"
+			}
+		},
+		{
+			"when": {
+				"facing": "west"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_glass"
+			}
+		},
+		{
+			"when": {
+				"facing": "north"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_body",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"facing": "north"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_glass",
+				"y": 90
+			}
+		},
+		{
+			"when": {
+				"facing": "east"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_body",
+				"y": 180
+			}
+		},
+		{
+			"when": {
+				"facing": "east"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_glass",
+				"y": 180
+			}
+		},
+		{
+			"when": {
+				"facing": "south"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_body",
+				"y": 270
+			}
+		},
+		{
+			"when": {
+				"facing": "south"
+			},
+			"apply": {
+				"model": "curseores:block/fluid_mixer_glass",
+				"y": 270
+			}
+		}
+	]
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "curseores:item/koroit_chestplate",
+    "layer1": "curseores:item/koroit_chestplate_glow"
+  }
+}

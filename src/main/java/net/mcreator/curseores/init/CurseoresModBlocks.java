@@ -32,12 +32,13 @@ import net.mcreator.curseores.block.ThermoclineSlabBlock;
 import net.mcreator.curseores.block.ThermoclineBlockBlock;
 import net.mcreator.curseores.block.ThermoclineAzuritOreBlock;
 import net.mcreator.curseores.block.TestBlockBlock;
+import net.mcreator.curseores.block.TenoriteWallBlock;
 import net.mcreator.curseores.block.TenoriteStoneBlock;
+import net.mcreator.curseores.block.TenoriteStairsBlock;
+import net.mcreator.curseores.block.TenoriteSlabBlock;
 import net.mcreator.curseores.block.SynthelionBlockBlock;
 import net.mcreator.curseores.block.SulfuricAcidBlock;
 import net.mcreator.curseores.block.SulfurBlockBlock;
-import net.mcreator.curseores.block.StrippedZalynthWoodBlock;
-import net.mcreator.curseores.block.StrippedZalynthLogBlock;
 import net.mcreator.curseores.block.StellantisBlockBlock;
 import net.mcreator.curseores.block.SolshadeEssenceBlock;
 import net.mcreator.curseores.block.SolpyraEssenceBlock;
@@ -135,6 +136,9 @@ import net.mcreator.curseores.block.DimmedKoroitOreBlock;
 import net.mcreator.curseores.block.DimmedKoroitBlockBlock;
 import net.mcreator.curseores.block.CursedTableBlock;
 import net.mcreator.curseores.block.CrystallizedStoneEmeraldBlock;
+import net.mcreator.curseores.block.CrystallizedDeepslateWallBlock;
+import net.mcreator.curseores.block.CrystallizedDeepslateStairsBlock;
+import net.mcreator.curseores.block.CrystallizedDeepslateSlabBlock;
 import net.mcreator.curseores.block.CrystallizedDeepslateBlock;
 import net.mcreator.curseores.block.CobbledPegmatiteWallBlock;
 import net.mcreator.curseores.block.CobbledPegmatiteStairsBlock;
@@ -166,7 +170,6 @@ import net.mcreator.curseores.block.AncientBlockBlock;
 import net.mcreator.curseores.block.AlerceWoodBlock;
 import net.mcreator.curseores.block.AlerceStairsBlock;
 import net.mcreator.curseores.block.AlerceSlabBlock;
-import net.mcreator.curseores.block.AlerceSaplingBlock;
 import net.mcreator.curseores.block.AlercePressurePlateBlock;
 import net.mcreator.curseores.block.AlercePlanksBlock;
 import net.mcreator.curseores.block.AlerceLogBlock;
@@ -296,7 +299,6 @@ public class CurseoresModBlocks {
 	public static final RegistryObject<Block> ALERCE_FENCE_GATE = REGISTRY.register("alerce_fence_gate", () -> new AlerceFenceGateBlock());
 	public static final RegistryObject<Block> ALERCE_PRESSURE_PLATE = REGISTRY.register("alerce_pressure_plate", () -> new AlercePressurePlateBlock());
 	public static final RegistryObject<Block> ALERCE_BUTTON = REGISTRY.register("alerce_button", () -> new AlerceButtonBlock());
-	public static final RegistryObject<Block> ALERCE_SAPLING = REGISTRY.register("alerce_sapling", () -> new AlerceSaplingBlock());
 	public static final RegistryObject<Block> LIRION_WOOD = REGISTRY.register("lirion_wood", () -> new LirionWoodBlock());
 	public static final RegistryObject<Block> LIRION_LOG = REGISTRY.register("lirion_log", () -> new LirionLogBlock());
 	public static final RegistryObject<Block> LIRION_PLANKS = REGISTRY.register("lirion_planks", () -> new LirionPlanksBlock());
@@ -320,8 +322,6 @@ public class CurseoresModBlocks {
 	public static final RegistryObject<Block> ARKOSA_OVERGROWN_STONE = REGISTRY.register("arkosa_overgrown_stone", () -> new ArkosaOvergrownStoneBlock());
 	public static final RegistryObject<Block> ARKOSA_MUD = REGISTRY.register("arkosa_mud", () -> new ArkosaMudBlock());
 	public static final RegistryObject<Block> ZALYNTH_ROOTS = REGISTRY.register("zalynth_roots", () -> new ZalynthRootsBlock());
-	public static final RegistryObject<Block> STRIPPED_ZALYNTH_LOG = REGISTRY.register("stripped_zalynth_log", () -> new StrippedZalynthLogBlock());
-	public static final RegistryObject<Block> STRIPPED_ZALYNTH_WOOD = REGISTRY.register("stripped_zalynth_wood", () -> new StrippedZalynthWoodBlock());
 	public static final RegistryObject<Block> VINTERSHADE_BLOOM = REGISTRY.register("vintershade_bloom", () -> new VintershadeBloomBlock());
 	public static final RegistryObject<Block> CINDRAKE_NOCTIS = REGISTRY.register("cindrake_noctis", () -> new CindrakeNoctisBlock());
 	public static final RegistryObject<Block> CINDRAKE_SOLARA = REGISTRY.register("cindrake_solara", () -> new CindrakeSolaraBlock());
@@ -339,6 +339,12 @@ public class CurseoresModBlocks {
 	public static final RegistryObject<Block> REFINED_BOOSTING_MIXTURE = REGISTRY.register("refined_boosting_mixture", () -> new RefinedBoostingMixtureBlock());
 	public static final RegistryObject<Block> FLUID_MIXER = REGISTRY.register("fluid_mixer", () -> new FluidMixerBlock());
 	public static final RegistryObject<Block> PEGMATITE_IRON_STONE = REGISTRY.register("pegmatite_iron_stone", () -> new PegmatiteIronStoneBlock());
+	public static final RegistryObject<Block> TENORITE_SLAB = REGISTRY.register("tenorite_slab", () -> new TenoriteSlabBlock());
+	public static final RegistryObject<Block> TENORITE_STAIRS = REGISTRY.register("tenorite_stairs", () -> new TenoriteStairsBlock());
+	public static final RegistryObject<Block> TENORITE_WALL = REGISTRY.register("tenorite_wall", () -> new TenoriteWallBlock());
+	public static final RegistryObject<Block> CRYSTALLIZED_DEEPSLATE_STAIRS = REGISTRY.register("crystallized_deepslate_stairs", () -> new CrystallizedDeepslateStairsBlock());
+	public static final RegistryObject<Block> CRYSTALLIZED_DEEPSLATE_SLAB = REGISTRY.register("crystallized_deepslate_slab", () -> new CrystallizedDeepslateSlabBlock());
+	public static final RegistryObject<Block> CRYSTALLIZED_DEEPSLATE_WALL = REGISTRY.register("crystallized_deepslate_wall", () -> new CrystallizedDeepslateWallBlock());
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks
@@ -349,7 +355,6 @@ public class CurseoresModBlocks {
 			SkarnOvergrownStoneBlock.blockColorLoad(event);
 			PegmatiteOvergrownStoneBlock.blockColorLoad(event);
 			AlerceLeavesBlock.blockColorLoad(event);
-			AlerceSaplingBlock.blockColorLoad(event);
 		}
 
 		@SubscribeEvent
@@ -357,7 +362,6 @@ public class CurseoresModBlocks {
 			SkarnOvergrownStoneBlock.itemColorLoad(event);
 			PegmatiteOvergrownStoneBlock.itemColorLoad(event);
 			AlerceLeavesBlock.itemColorLoad(event);
-			AlerceSaplingBlock.itemColorLoad(event);
 		}
 	}
 }

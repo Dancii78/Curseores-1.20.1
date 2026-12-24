@@ -1,0 +1,44 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "A A",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:refined_cerborion"
+    },
+    "B": {
+      "item": "curseores:refined_cerborion_control_unit"
+    },
+    "C": {
+      "item": "curseores:refined_cerborion_core"
+    },
+    "D": {
+      "item": "curseores:refined_cerborion_block"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:chaotic_catalyst",
+      "damage": 1
+    },
+    "1": {
+      "item": "curseores:immortal_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:scroll_of_the_veiled_vaults",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:azurite_chestplate_base"
+    }
+  },
+  "result": {
+    "item": "curseores:refined_cerborion_armor_chestplate",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "curseores:ocean_rocks_arkosa",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "curseores:noise_spread",
+    "spacing": 6,
+    "separation": 2,
+    "salt": 730112441,
+    "zone_scale": 1400.0,
+    "zone_min": -0.45,
+    "zone_max": 0.05,
+    "base_chance": 0.4
+  }
+}

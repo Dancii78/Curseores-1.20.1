@@ -2,7 +2,6 @@
   "replace": false,
   "values": [
     "curseores:zalynth_fence_gate",
-    "curseores:stripped_zalynth_wood",
     "curseores:lirion_pressure_plate",
     "curseores:alerce_log",
     "curseores:zalynth_planks",
@@ -26,7 +25,6 @@
     "curseores:zalynth_slab",
     "curseores:alerce_pressure_plate",
     "curseores:lirion_stairs",
-    "curseores:stripped_zalynth_log",
     "curseores:zalynth_log",
     "curseores:zalynth_fence",
     "curseores:alerce_fence_gate"

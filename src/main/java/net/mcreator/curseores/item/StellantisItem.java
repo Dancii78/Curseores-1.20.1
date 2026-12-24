@@ -1,6 +1,7 @@
 package net.mcreator.curseores.item;
 
 import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.client.extensions.common.IClientItemExtensions;
 
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.ItemStack;
@@ -9,10 +10,18 @@ import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.client.model.HumanoidModel;
+import net.minecraft.client.Minecraft;
 
 import net.mcreator.curseores.init.CurseoresModItems;
+import net.mcreator.curseores.client.armor.StellantisArmorModel;
+
+import java.util.function.Consumer;
+import java.util.Map;
+import java.util.EnumMap;
 
 public abstract class StellantisItem extends ArmorItem {
 	public StellantisItem(ArmorItem.Type type, Item.Properties properties) {
@@ -59,6 +68,23 @@ public abstract class StellantisItem extends ArmorItem {
 		}, type, properties);
 	}
 
+	@Override
+	public void initializeClient(Consumer<IClientItemExtensions> consumer) {
+		consumer.accept(new IClientItemExtensions() {
+			private final Map<EquipmentSlot, StellantisArmorModel> models = new EnumMap<>(EquipmentSlot.class);
+
+			@Override
+			public HumanoidModel<?> getHumanoidArmorModel(LivingEntity entity, ItemStack stack, EquipmentSlot slot, HumanoidModel<?> original) {
+				return models.computeIfAbsent(slot, s -> new StellantisArmorModel(Minecraft.getInstance().getEntityModels().bakeLayer(switch (s) {
+					case HEAD -> StellantisArmorModel.HELMET;
+					case CHEST -> StellantisArmorModel.CHESTPLATE;
+					case LEGS -> StellantisArmorModel.LEGGINGS;
+					default -> StellantisArmorModel.BOOTS;
+				})));
+			}
+		});
+	}
+
 	public static class Helmet extends StellantisItem {
 		public Helmet() {
 			super(ArmorItem.Type.HELMET, new Item.Properties());
@@ -66,7 +92,7 @@ public abstract class StellantisItem extends ArmorItem {
 
 		@Override
 		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "curseores:textures/models/armor/stellantis_layer_1.png";
+			return "curseores:textures/models/armor/stellantis_armor.png";
 		}
 	}
 
@@ -77,7 +103,7 @@ public abstract class StellantisItem extends ArmorItem {
 
 		@Override
 		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "curseores:textures/models/armor/stellantis_layer_1.png";
+			return "curseores:textures/models/armor/stellantis_armor.png";
 		}
 	}
 
@@ -88,7 +114,7 @@ public abstract class StellantisItem extends ArmorItem {
 
 		@Override
 		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "curseores:textures/models/armor/stellantis_layer_2.png";
+			return "curseores:textures/models/armor/stellantis_armor.png";
 		}
 	}
 
@@ -99,7 +125,7 @@ public abstract class StellantisItem extends ArmorItem {
 
 		@Override
 		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "curseores:textures/models/armor/stellantis_layer_1.png";
+			return "curseores:textures/models/armor/stellantis_armor.png";
 		}
 	}
 }

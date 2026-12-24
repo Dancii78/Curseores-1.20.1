@@ -1,0 +1,30 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:refined_cerborion"
+    },
+    "B": {
+      "item": "curseores:cerborion_core"
+    },
+    "C": {
+      "item": "curseores:ancient_dust"
+    }
+  },
+  "extras": {
+    "0": {
+      "tag": "minecraft:axes",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:refined_cerborion_core",
+    "count": 1
+  }
+}

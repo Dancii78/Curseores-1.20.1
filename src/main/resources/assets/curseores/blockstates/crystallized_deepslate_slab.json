@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "curseores:block/crystallized_deepslate_slab"
+    },
+    "type=top": {
+      "model": "curseores:block/crystallized_deepslate_slab_top"
+    },
+    "type=double": {
+      "model": "curseores:block/crystallized_deepslate_slab_full"
+    }
+  }
+}

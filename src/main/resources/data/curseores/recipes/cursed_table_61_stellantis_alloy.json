@@ -1,0 +1,29 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "AAA",
+    "BCA",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:ancient_dust"
+    },
+    "B": {
+      "item": "curseores:refined_cerborion"
+    },
+    "C": {
+      "item": "curseores:nether_star_dust"
+    }
+  },
+  "extras": {
+    "2": {
+      "item": "curseores:refined_cerborion_core"
+    }
+  },
+  "result": {
+    "item": "curseores:stellantis_alloy",
+    "count": 1
+  }
+}

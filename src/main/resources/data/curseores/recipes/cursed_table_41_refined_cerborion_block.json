@@ -1,0 +1,33 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:stable_eclipsium"
+    },
+    "B": {
+      "item": "curseores:cerborion_block"
+    },
+    "C": {
+      "item": "curseores:mystflare_dust"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:awakened_catalyst",
+      "damage": 1
+    },
+    "3": {
+      "item": "curseores:scorchite_block"
+    }
+  },
+  "result": {
+    "item": "curseores:refined_cerborion_block",
+    "count": 1
+  }
+}

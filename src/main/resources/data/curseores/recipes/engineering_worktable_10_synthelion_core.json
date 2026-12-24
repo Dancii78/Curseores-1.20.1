@@ -1,0 +1,30 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:synthelion_ingot"
+    },
+    "B": {
+      "item": "curseores:refined_cerborion_core"
+    },
+    "C": {
+      "item": "curseores:ancient_block"
+    }
+  },
+  "extras": {
+    "0": {
+      "tag": "minecraft:axes",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:synthelion_core",
+    "count": 1
+  }
+}

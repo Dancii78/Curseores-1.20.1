@@ -1,0 +1,34 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "engineering_worktable",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "curseores:cerborion_ingot"
+    },
+    "C": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "extras": {
+    "0": {
+      "tag": "minecraft:axes",
+      "damage": 1
+    }
+  },
+  "fluid": {
+    "fluid": "curseores:boosting_mixture",
+    "amount": 1000
+  },
+  "result": {
+    "item": "curseores:cerborion_core",
+    "count": 4
+  }
+}

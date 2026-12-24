@@ -1,0 +1,21 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "ABA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:reinforcement"
+    },
+    "B": {
+      "item": "curseores:unstable_eclipsium"
+    }
+  },
+  "result": {
+    "item": "curseores:stable_eclipsium",
+    "count": 1
+  }
+}

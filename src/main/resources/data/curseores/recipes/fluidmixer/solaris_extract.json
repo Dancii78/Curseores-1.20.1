@@ -1,7 +1,7 @@
 {
   "type": "curseores:fluid_mixing",
   "ingredients": [
-  { "item": "curseores:solaris" }
+  { "item": "curseores:solar_vernix" }
   ],
   "fluid_input_a": {
     "fluid": "minecraft:water",

@@ -37,7 +37,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:voxcell",
+          "name": "curseores:deleted_mod_element",
           "weight": 5,
           "functions": [
             {
@@ -51,7 +51,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:voxcell_focal",
+          "name": "curseores:deleted_mod_element",
           "weight": 5,
           "functions": [
             {
@@ -371,7 +371,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:koroit_armor_chestplate",
+          "name": "curseores:koroit_chestplate",
           "weight": 10,
           "functions": [
             {
@@ -385,7 +385,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:koroit_armor_leggings",
+          "name": "curseores:koroit_leggings",
           "weight": 5,
           "functions": [
             {
@@ -427,7 +427,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:voxcell_focal_prime",
+          "name": "curseores:deleted_mod_element",
           "weight": 10,
           "functions": [
             {
@@ -441,7 +441,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "curseores:voxcell_prime",
+          "name": "curseores:deleted_mod_element",
           "weight": 10,
           "functions": [
             {

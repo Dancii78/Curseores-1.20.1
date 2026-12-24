@@ -5,6 +5,7 @@
     "renderType": 0,
     "texture": "celestial_catalyst_layer_1",
     "customModelName": "Normal",
+    "guiTexture": "",
     "customProperties": {},
     "states": [],
     "name": "Celestial Catalyst",
@@ -29,9 +30,7 @@
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
     "specialInformation": {
-      "fixedValue": [
-        "§6Crafting Ingredient Tier 5"
-      ]
+      "fixedValue": []
     },
     "glowCondition": {
       "fixedValue": true

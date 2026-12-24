@@ -1,0 +1,867 @@
+{
+  "type": "curseores:rock_cluster",
+  "biomes": [
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean"
+  ],
+  "step": "raw_generation",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {},
+  "cluster_radius": 70,
+  "biome_check_radius": 90,
+  "min_water_depth": 6,
+  "sink": 2,
+  "groups": [
+    {
+      "chance": 0.18,
+      "min": 1,
+      "max": 1,
+      "min_dist": 0.0,
+      "max_dist": 0.1,
+      "spacing": 0.9,
+      "rocks": [],
+      "procedural": [
+        {
+          "weight": 160,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 44,
+          "max_radius": 60,
+          "min_height": 58,
+          "max_height": 124
+        },
+        {
+          "weight": 120,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 40,
+          "max_radius": 56,
+          "min_height": 91,
+          "max_height": 150
+        },
+        {
+          "weight": 80,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 40,
+          "max_radius": 55,
+          "min_height": 39,
+          "max_height": 78
+        },
+        {
+          "weight": 120,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 50,
+          "max_radius": 58,
+          "min_height": 65,
+          "max_height": 117
+        },
+        {
+          "weight": 40,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 44,
+          "max_radius": 60,
+          "min_height": 52,
+          "max_height": 104
+        },
+        {
+          "weight": 40,
+          "shape": "holed",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 40,
+          "max_radius": 55,
+          "min_height": 65,
+          "max_height": 117
+        },
+        {
+          "weight": 25,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 44,
+          "max_radius": 56,
+          "min_height": 150,
+          "max_height": 215
+        },
+        {
+          "weight": 25,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 40,
+          "max_radius": 52,
+          "min_height": 150,
+          "max_height": 215
+        }
+      ]
+    },
+    {
+      "chance": 0.4,
+      "min": 1,
+      "max": 2,
+      "min_dist": 0.25,
+      "max_dist": 0.9,
+      "spacing": 0.85,
+      "rocks": [
+        {
+          "template": "curseores:skarn_rock_big_1.0",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.1",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.2",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.3",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.4.1",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.4",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.5",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.6",
+          "weight": 30
+        },
+        {
+          "template": "curseores:skarn_rock_big_1.7",
+          "weight": 30
+        }
+      ],
+      "procedural": [
+        {
+          "weight": 160,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 24,
+          "max_radius": 38,
+          "min_height": 60,
+          "max_height": 120
+        },
+        {
+          "weight": 120,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 22,
+          "max_radius": 34,
+          "min_height": 84,
+          "max_height": 132
+        },
+        {
+          "weight": 80,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 22,
+          "max_radius": 34,
+          "min_height": 36,
+          "max_height": 66
+        },
+        {
+          "weight": 80,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 30,
+          "max_radius": 46,
+          "min_height": 54,
+          "max_height": 102
+        },
+        {
+          "weight": 40,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 26,
+          "max_radius": 38,
+          "min_height": 54,
+          "max_height": 102
+        },
+        {
+          "weight": 40,
+          "shape": "holed",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 24,
+          "max_radius": 34,
+          "min_height": 60,
+          "max_height": 108
+        },
+        {
+          "weight": 40,
+          "shape": "arch",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 20,
+          "max_radius": 30,
+          "min_above_sea": 27,
+          "max_above_sea": 44
+        },
+        {
+          "weight": 80,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 12,
+          "max_radius": 18,
+          "min_height": 96,
+          "max_height": 144
+        },
+        {
+          "weight": 60,
+          "shape": "legged",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 22,
+          "max_radius": 34,
+          "min_height": 72,
+          "max_height": 114
+        },
+        {
+          "weight": 80,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 24,
+          "max_radius": 38,
+          "min_height": 60,
+          "max_height": 120
+        },
+        {
+          "weight": 60,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 22,
+          "max_radius": 34,
+          "min_height": 84,
+          "max_height": 132
+        },
+        {
+          "weight": 40,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 22,
+          "max_radius": 34,
+          "min_height": 36,
+          "max_height": 66
+        },
+        {
+          "weight": 40,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 30,
+          "max_radius": 46,
+          "min_height": 54,
+          "max_height": 102
+        },
+        {
+          "weight": 20,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 26,
+          "max_radius": 38,
+          "min_height": 54,
+          "max_height": 102
+        },
+        {
+          "weight": 20,
+          "shape": "holed",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 24,
+          "max_radius": 34,
+          "min_height": 60,
+          "max_height": 108
+        },
+        {
+          "weight": 20,
+          "shape": "arch",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 20,
+          "max_radius": 30,
+          "min_above_sea": 27,
+          "max_above_sea": 44
+        },
+        {
+          "weight": 40,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 12,
+          "max_radius": 18,
+          "min_height": 96,
+          "max_height": 144
+        },
+        {
+          "weight": 30,
+          "shape": "legged",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 22,
+          "max_radius": 34,
+          "min_height": 72,
+          "max_height": 114
+        },
+        {
+          "weight": 15,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 24,
+          "max_radius": 34,
+          "min_height": 150,
+          "max_height": 215
+        },
+        {
+          "weight": 15,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 22,
+          "max_radius": 32,
+          "min_height": 150,
+          "max_height": 215
+        },
+        {
+          "weight": 10,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 12,
+          "max_radius": 16,
+          "min_height": 150,
+          "max_height": 215
+        }
+      ]
+    },
+    {
+      "chance": 0.8,
+      "min": 1,
+      "max": 3,
+      "min_dist": 0.3,
+      "max_dist": 0.95,
+      "spacing": 0.85,
+      "rocks": [
+        {
+          "template": "curseores:skarn_rock_medium_1.0fix",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_rock_medium_1.1",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_rock_medium_1.2",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_rock_medium_1.3",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_rock_medium_1.4",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_rock_medium_1.5",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_rock_medium_1.6",
+          "weight": 33
+        },
+        {
+          "template": "curseores:skarn_small_islands_1",
+          "weight": 33
+        }
+      ],
+      "procedural": [
+        {
+          "weight": 160,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 12,
+          "max_radius": 22,
+          "min_height": 66,
+          "max_height": 114
+        },
+        {
+          "weight": 120,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 12,
+          "max_radius": 20,
+          "min_height": 84,
+          "max_height": 120
+        },
+        {
+          "weight": 80,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 16,
+          "max_radius": 28,
+          "min_height": 48,
+          "max_height": 84
+        },
+        {
+          "weight": 80,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 12,
+          "max_radius": 20,
+          "min_height": 30,
+          "max_height": 48
+        },
+        {
+          "weight": 40,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 14,
+          "max_radius": 22,
+          "min_height": 48,
+          "max_height": 84
+        },
+        {
+          "weight": 40,
+          "shape": "holed",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 13,
+          "max_radius": 20,
+          "min_height": 60,
+          "max_height": 96
+        },
+        {
+          "weight": 40,
+          "shape": "arch",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 16,
+          "max_radius": 24,
+          "min_above_sea": 27,
+          "max_above_sea": 40
+        },
+        {
+          "weight": 80,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 8,
+          "max_radius": 14,
+          "min_height": 72,
+          "max_height": 120
+        },
+        {
+          "weight": 60,
+          "shape": "legged",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 14,
+          "max_radius": 22,
+          "min_height": 60,
+          "max_height": 96
+        },
+        {
+          "weight": 80,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 12,
+          "max_radius": 22,
+          "min_height": 66,
+          "max_height": 114
+        },
+        {
+          "weight": 60,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 12,
+          "max_radius": 20,
+          "min_height": 84,
+          "max_height": 120
+        },
+        {
+          "weight": 40,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 16,
+          "max_radius": 28,
+          "min_height": 48,
+          "max_height": 84
+        },
+        {
+          "weight": 40,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 12,
+          "max_radius": 20,
+          "min_height": 30,
+          "max_height": 48
+        },
+        {
+          "weight": 20,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 14,
+          "max_radius": 22,
+          "min_height": 48,
+          "max_height": 84
+        },
+        {
+          "weight": 20,
+          "shape": "holed",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 13,
+          "max_radius": 20,
+          "min_height": 60,
+          "max_height": 96
+        },
+        {
+          "weight": 20,
+          "shape": "arch",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 16,
+          "max_radius": 24,
+          "min_above_sea": 27,
+          "max_above_sea": 40
+        },
+        {
+          "weight": 40,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 8,
+          "max_radius": 14,
+          "min_height": 72,
+          "max_height": 120
+        },
+        {
+          "weight": 30,
+          "shape": "legged",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 14,
+          "max_radius": 22,
+          "min_height": 60,
+          "max_height": 96
+        }
+      ]
+    },
+    {
+      "chance": 0.9,
+      "min": 2,
+      "max": 4,
+      "min_dist": 0.3,
+      "max_dist": 1.0,
+      "spacing": 0.85,
+      "rocks": [
+        {
+          "template": "curseores:skarn_rock_small_1.0fix",
+          "weight": 32
+        },
+        {
+          "template": "curseores:skarn_rock_small_1.1",
+          "weight": 32
+        },
+        {
+          "template": "curseores:skarn_rock_small_1",
+          "weight": 32
+        }
+      ],
+      "procedural": [
+        {
+          "weight": 120,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 6,
+          "max_radius": 11,
+          "min_height": 72,
+          "max_height": 102
+        },
+        {
+          "weight": 80,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 6,
+          "max_radius": 10,
+          "min_height": 72,
+          "max_height": 108
+        },
+        {
+          "weight": 60,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 5,
+          "max_radius": 9,
+          "min_height": 72,
+          "max_height": 114
+        },
+        {
+          "weight": 60,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 6,
+          "max_radius": 11,
+          "min_height": 72,
+          "max_height": 102
+        },
+        {
+          "weight": 40,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 6,
+          "max_radius": 10,
+          "min_height": 72,
+          "max_height": 108
+        },
+        {
+          "weight": 30,
+          "shape": "lean",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 5,
+          "max_radius": 9,
+          "min_height": 72,
+          "max_height": 114
+        }
+      ]
+    },
+    {
+      "chance": 1.0,
+      "min": 3,
+      "max": 7,
+      "min_dist": 0.2,
+      "max_dist": 1.0,
+      "spacing": 0.8,
+      "rocks": [
+        {
+          "template": "curseores:skarn_rock_small_1.0fix",
+          "weight": 60
+        },
+        {
+          "template": "curseores:skarn_rock_small_1.1",
+          "weight": 60
+        },
+        {
+          "template": "curseores:skarn_rock_small_1",
+          "weight": 60
+        }
+      ],
+      "procedural": [
+        {
+          "weight": 160,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 5,
+          "max_radius": 12,
+          "min_above_sea": 7,
+          "max_above_sea": 14
+        },
+        {
+          "weight": 80,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 8,
+          "max_radius": 14,
+          "min_above_sea": 7,
+          "max_above_sea": 12
+        },
+        {
+          "weight": 120,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 10,
+          "max_radius": 18,
+          "min_above_sea": 7,
+          "max_above_sea": 13
+        },
+        {
+          "weight": 80,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 6,
+          "max_radius": 10,
+          "min_above_sea": 8,
+          "max_above_sea": 16
+        },
+        {
+          "weight": 40,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_overgrown_stone",
+          "accent_chance": 0.3,
+          "min_radius": 10,
+          "max_radius": 16,
+          "min_above_sea": 8,
+          "max_above_sea": 13
+        },
+        {
+          "weight": 80,
+          "shape": "mesa",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 5,
+          "max_radius": 12,
+          "min_above_sea": 7,
+          "max_above_sea": 14
+        },
+        {
+          "weight": 40,
+          "shape": "atoll",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 8,
+          "max_radius": 14,
+          "min_above_sea": 7,
+          "max_above_sea": 12
+        },
+        {
+          "weight": 60,
+          "shape": "ridge",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 10,
+          "max_radius": 18,
+          "min_above_sea": 7,
+          "max_above_sea": 13
+        },
+        {
+          "weight": 40,
+          "shape": "tiered",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 6,
+          "max_radius": 10,
+          "min_above_sea": 8,
+          "max_above_sea": 16
+        },
+        {
+          "weight": 20,
+          "shape": "crescent",
+          "block": "curseores:skarn_stone",
+          "accent": "curseores:skarn_stone",
+          "accent_chance": 0.0,
+          "min_radius": 10,
+          "max_radius": 16,
+          "min_above_sea": 8,
+          "max_above_sea": 13
+        }
+      ]
+    }
+  ],
+  "min_emerge": 4,
+  "far_radii": [
+    140,
+    210,
+    300
+  ],
+  "near_chance": 0.4
+}

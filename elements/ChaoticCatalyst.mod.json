@@ -5,6 +5,7 @@
     "renderType": 0,
     "texture": "chaotic_catalyst",
     "customModelName": "Normal",
+    "guiTexture": "",
     "customProperties": {},
     "states": [],
     "name": "Chaotic Catalyst",
@@ -29,9 +30,7 @@
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
     "specialInformation": {
-      "fixedValue": [
-        "§6Crafting Ingredient Tier 4"
-      ]
+      "fixedValue": []
     },
     "glowCondition": {
       "fixedValue": true

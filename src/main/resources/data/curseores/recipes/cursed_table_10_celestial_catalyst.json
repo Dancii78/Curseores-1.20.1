@@ -1,0 +1,28 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:koroit_metal_block"
+    },
+    "B": {
+      "item": "curseores:chaotic_catalyst",
+      "damage": 1
+    },
+    "C": {
+      "item": "curseores:synthelion_ingot"
+    },
+    "D": {
+      "item": "curseores:ancient_block"
+    }
+  },
+  "result": {
+    "item": "curseores:celestial_catalyst",
+    "count": 1
+  }
+}

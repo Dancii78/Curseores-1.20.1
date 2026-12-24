@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "curseores:block/crystallizedstone",
+    "bottom": "curseores:block/crystallizedstone",
+    "top": "curseores:block/crystallizedstone",
+    "side": "curseores:block/crystallizedstone"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,41 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "ABA",
+    "C C",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:synthelion_ingot"
+    },
+    "B": {
+      "item": "curseores:synthelion_core"
+    },
+    "C": {
+      "item": "curseores:synthelion_control_unit"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:celestial_catalyst",
+      "damage": 1
+    },
+    "1": {
+      "item": "curseores:chaotic_catalyst",
+      "damage": 1
+    },
+    "2": {
+      "item": "curseores:scroll_of_the_veiled_vaults",
+      "consume": false
+    },
+    "3": {
+      "item": "curseores:scorchite_leggings_base"
+    }
+  },
+  "result": {
+    "item": "curseores:synthelion_leggings",
+    "count": 1
+  }
+}

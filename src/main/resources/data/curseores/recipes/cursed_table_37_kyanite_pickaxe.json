@@ -1,0 +1,27 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:kyanite"
+    },
+    "B": {
+      "item": "curseores:azurite_shaft"
+    }
+  },
+  "extras": {
+    "0": {
+      "item": "curseores:ethernium_catalyst",
+      "damage": 1
+    }
+  },
+  "result": {
+    "item": "curseores:kyanite_pickaxe",
+    "count": 1
+  }
+}

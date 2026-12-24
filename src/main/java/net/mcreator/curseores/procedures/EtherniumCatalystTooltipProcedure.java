@@ -37,9 +37,11 @@ public class EtherniumCatalystTooltipProcedure {
 			if (Screen.hasShiftDown()) {
 				tooltip.remove(1);
 				tooltip.add(1, Component.literal("\u00A78Hold [\u00A7fShift\u00A78] for Summary"));
-				tooltip.add(2, Component.literal(""));
-				tooltip.add(3, Component.literal("\u00A77When craft with"));
-				tooltip.add(4, Component.literal("\u00A7dFits \u00A75level 1 \u00A7drequirements."));
+				tooltip.add(2, Component.literal("\u00A77Obtain"));
+				tooltip.add(3, Component.literal("\u00A75A \u00A7drare \u00A75component \u00A7dused in crafting\u00A75, found by \u00A7ddefeating bosses."));
+				tooltip.add(4, Component.literal(""));
+				tooltip.add(5, Component.literal("\u00A77When craft with"));
+				tooltip.add(6, Component.literal("\u00A7dFits \u00A75level 1 \u00A7drequirements."));
 			}
 		}
 	}

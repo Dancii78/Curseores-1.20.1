@@ -3,13 +3,13 @@
   "_type": "armor",
   "definition": {
     "enableHelmet": true,
-    "textureHelmet": "minecraft:barrier",
+    "textureHelmet": "eclipsium_helmet",
     "enableBody": true,
-    "textureBody": "minecraft:barrier",
+    "textureBody": "eclipsium_chestplate",
     "enableLeggings": true,
-    "textureLeggings": "minecraft:barrier",
+    "textureLeggings": "eclipsium_leggings",
     "enableBoots": true,
-    "textureBoots": "minecraft:barrier",
+    "textureBoots": "eclipsium_boots",
     "creativeTabs": [
       {
         "value": "CUSTOM:CurseOres"

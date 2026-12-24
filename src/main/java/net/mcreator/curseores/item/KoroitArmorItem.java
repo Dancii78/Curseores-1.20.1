@@ -1,17 +1,26 @@
 package net.mcreator.curseores.item;
 
+import java.util.function.Consumer;
+
+import net.minecraftforge.client.extensions.common.IClientItemExtensions;
 import net.minecraftforge.registries.ForgeRegistries;
 
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ArmorMaterial;
-import net.minecraft.world.item.ArmorItem;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.sounds.SoundEvent;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.model.HumanoidModel;
+import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.ArmorMaterial;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.Ingredient;
 
+import net.mcreator.curseores.client.armor.KoroitBootsModel;
+import net.mcreator.curseores.client.armor.KoroitLeggingsModel;
 import net.mcreator.curseores.init.CurseoresModItems;
 
 public abstract class KoroitArmorItem extends ArmorItem {
@@ -44,7 +53,7 @@ public abstract class KoroitArmorItem extends ArmorItem {
 
 			@Override
 			public String getName() {
-				return "koroit_armor";
+				return "koroit";
 			}
 
 			@Override
@@ -90,6 +99,22 @@ public abstract class KoroitArmorItem extends ArmorItem {
 		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
 			return "curseores:textures/models/armor/koroit_layer_2.png";
 		}
+
+		@Override
+		public void initializeClient(Consumer<IClientItemExtensions> consumer) {
+			consumer.accept(new IClientItemExtensions() {
+				@Override
+				public HumanoidModel<?> getHumanoidArmorModel(LivingEntity livingEntity,
+						ItemStack itemStack,
+						EquipmentSlot equipmentSlot,
+						HumanoidModel<?> original) {
+					ModelPart root = Minecraft.getInstance()
+							.getEntityModels()
+							.bakeLayer(KoroitLeggingsModel.LAYER_LOCATION);
+					return new KoroitLeggingsModel<>(root);
+				}
+			});
+		}
 	}
 
 	public static class Boots extends KoroitArmorItem {
@@ -99,7 +124,23 @@ public abstract class KoroitArmorItem extends ArmorItem {
 
 		@Override
 		public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot, String type) {
-			return "curseores:textures/models/armor/koroit_layer_1.png";
+			return "curseores:textures/models/armor/koroit_layer_2.png";
+		}
+
+		@Override
+		public void initializeClient(Consumer<IClientItemExtensions> consumer) {
+			consumer.accept(new IClientItemExtensions() {
+				@Override
+				public HumanoidModel<?> getHumanoidArmorModel(LivingEntity livingEntity,
+						ItemStack itemStack,
+						EquipmentSlot equipmentSlot,
+						HumanoidModel<?> original) {
+					ModelPart root = Minecraft.getInstance()
+							.getEntityModels()
+							.bakeLayer(KoroitBootsModel.LAYER_LOCATION);
+					return new KoroitBootsModel<>(root);
+				}
+			});
 		}
 	}
 }

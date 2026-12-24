@@ -1,0 +1,18 @@
+{
+  "type": "curseores:fluid_crafting",
+  "station": "cursed_table",
+  "pattern": [
+    "A A",
+    "A A",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "curseores:azurite_ingot"
+    }
+  },
+  "result": {
+    "item": "curseores:azurite_boots_base",
+    "count": 1
+  }
+}
